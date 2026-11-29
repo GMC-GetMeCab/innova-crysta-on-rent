@@ -1020,6 +1020,496 @@ $blogs = [
             </ul>
             <p class="photo-credit"><small>Cover photo: Shivam Kumar 766, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
         '
+    ],
+    [
+        'id' => 22,
+        'slug' => 'delhi-to-pushkar-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Pushkar',
+        'route_title' => 'Delhi to Pushkar & Ajmer by Innova Crysta: Temples, Ghats & Camel Fair',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/delhi-to-pushkar.jpg',
+        'distance' => '410 km',
+        'duration' => '7 - 8 hours',
+        'highway' => 'Via Jaipur & Ajmer (NH48)',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Plan a Delhi to Pushkar and Ajmer road trip by Innova Crysta: route via Jaipur, the Brahma temple, Pushkar Sarovar ghats, Ajmer Sharif, the camel fair and a 3-day plan.',
+        'highlights' => [
+            'Brahma temple and 52 ghats of Pushkar Sarovar',
+            'Ajmer Sharif Dargah, 15 km away',
+            'Savitri temple ropeway at sunset',
+            'Pushkar camel fair in Kartik month'
+        ],
+        'content' => '
+            <p class="lead">Pushkar is one of the oldest towns in India, built around a sacred lake with 52 ghats and the rare Brahma temple. Ajmer Sharif is just over the hill, so one Innova Crysta trip covers both.</p>
+
+            <h3>1. The Route</h3>
+            <p>Take NH48 or the Delhi–Mumbai Expressway towards Jaipur, continue via Kishangarh to Ajmer and cross the Nag Pahar hill to Pushkar.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 410 km</li>
+                    <li><strong>Drive time:</strong> 7 to 8 hours</li>
+                    <li><strong>Ajmer to Pushkar:</strong> about 15 km</li>
+                    <li><strong>Ideal trip:</strong> 3 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Brahma temple and evening aarti on the Pushkar ghats</li>
+                <li>Savitri temple ropeway for sunset views</li>
+                <li>Ajmer Sharif Dargah and Ana Sagar lake</li>
+                <li>Adhai Din Ka Jhonpra, one of the oldest mosques in India</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Felipe Skroski from Wellington, New Zealand, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Evening_lights_by_the_Pushkar_Lake%2C_Pushkar.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 23,
+        'slug' => 'delhi-to-dalhousie-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Dalhousie',
+        'route_title' => 'Delhi to Dalhousie & Khajjiar by Innova Crysta: Hill Road Trip Guide',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-dalhousie.jpg',
+        'distance' => '560 km',
+        'duration' => '11 - 12 hours',
+        'highway' => 'Via Jalandhar & Pathankot (NH44)',
+        'best_time' => 'March to June, September to November',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Dalhousie by Innova Crysta: route via Pathankot, Khajjiar meadow, Panchpula, Dainkund peak, a 4-day plan, stops and winter driving tips.',
+        'highlights' => [
+            'Khajjiar, the "Mini Switzerland of India"',
+            'Colonial churches and quiet forest walks',
+            'Dainkund peak views',
+            'Easy add-on to Dharamshala or Amritsar'
+        ],
+        'content' => '
+            <p class="lead">Dalhousie is a calm, old-world hill station spread over five hills. With Khajjiar’s meadow just 22 km away, it is a favourite with families who want quiet rather than crowds.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive NH44 through Panipat, Ambala, Ludhiana and Jalandhar to Pathankot, then climb via Nurpur and Banikhet to Dalhousie.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 560 km</li>
+                    <li><strong>Drive time:</strong> 11 to 12 hours</li>
+                    <li><strong>Khajjiar:</strong> 22 km from Dalhousie</li>
+                    <li><strong>Ideal trip:</strong> 4 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Khajjiar lake and meadow, Khajji Nag temple</li>
+                <li>St. John’s Church and Mall Road</li>
+                <li>Panchpula and Satdhara springs</li>
+                <li>Dainkund peak and Pohalani Mata temple</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Arkadeep Meta, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Dalhouise_1.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 24,
+        'slug' => 'delhi-to-auli-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Auli',
+        'route_title' => 'Delhi to Auli by Innova Crysta: Snow, Skiing & Himalayan Views',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-auli.jpg',
+        'distance' => '500 km',
+        'duration' => '12 - 13 hours',
+        'highway' => 'Via Rishikesh, Rudraprayag & Joshimath',
+        'best_time' => 'January to March (snow), April to June',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Auli by Innova Crysta: route along the Alaknanda via Joshimath, skiing season, the ropeway, Gorson Bugyal, winter driving tips and a 5-day plan.',
+        'highlights' => [
+            'India’s best-known ski slopes',
+            'Nanda Devi and Dronagiri views',
+            'Gorson Bugyal meadow walk',
+            'Joshimath and Narsingh temple'
+        ],
+        'content' => '
+            <p class="lead">Auli is Uttarakhand’s snow playground: ski slopes in winter, flower meadows in summer and some of the closest views of Nanda Devi you can get by road.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive to Rishikesh, then follow the Alaknanda through Devprayag, Srinagar, Rudraprayag and Chamoli to Joshimath, and up the hill road to Auli.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 500 km</li>
+                    <li><strong>Drive time:</strong> 12 to 13 hours, best split</li>
+                    <li><strong>Snow season:</strong> January to March</li>
+                    <li><strong>Ideal trip:</strong> 5 days</li>
+                </ul>
+            </div>
+
+            <h3>2. Things to Do</h3>
+            <ul>
+                <li>Skiing lessons for beginners in the snow season</li>
+                <li>Gorson Bugyal walk through oak forest</li>
+                <li>Auli artificial lake</li>
+                <li>Narsingh temple in Joshimath</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Vaibhav 369, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Auli_Himalayas.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 25,
+        'slug' => 'delhi-to-chopta-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Chopta',
+        'route_title' => 'Delhi to Chopta by Innova Crysta: Tungnath & Chandrashila Trek Trip',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-chopta.jpg',
+        'distance' => '440 km',
+        'duration' => '11 - 12 hours',
+        'highway' => 'Via Rishikesh, Rudraprayag & Ukhimath',
+        'best_time' => 'April to June, September to November',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Chopta by Innova Crysta: route via Ukhimath, the Tungnath temple trek, Chandrashila sunrise, Deoria Tal, best season and a 4-day plan.',
+        'highlights' => [
+            'Tungnath, the highest Shiva temple in the world',
+            'Sunrise from Chandrashila summit',
+            'Deoria Tal reflecting the Chaukhamba peaks',
+            'Rhododendron forests in spring'
+        ],
+        'content' => '
+            <p class="lead">Chopta is a meadow village at about 2,700 m and the start of the short, steep trail to Tungnath temple and Chandrashila peak. It is a perfect first Himalayan trek for families and friends.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive to Rishikesh, follow the Alaknanda to Rudraprayag, then the Mandakini valley to Ukhimath and the forest road up to Chopta.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 440 km</li>
+                    <li><strong>Drive time:</strong> 11 to 12 hours, best split</li>
+                    <li><strong>Tungnath trek:</strong> about 3.5 km one way</li>
+                    <li><strong>Ideal trip:</strong> 4 days</li>
+                </ul>
+            </div>
+
+            <h3>2. Things to Do</h3>
+            <ul>
+                <li>Tungnath temple, one of the Panch Kedar</li>
+                <li>Chandrashila summit for sunrise</li>
+                <li>Deoria Tal lake trek from Sari village</li>
+                <li>Birdwatching in the Kedarnath sanctuary</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Varun Shiv Kapur, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Tungnath_temple.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 26,
+        'slug' => 'delhi-to-prayagraj-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Prayagraj',
+        'route_title' => 'Delhi to Prayagraj by Innova Crysta: Triveni Sangam & Magh Mela Guide',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/delhi-to-prayagraj.jpg',
+        'distance' => '680 km',
+        'duration' => '10 - 11 hours',
+        'highway' => 'Via Yamuna & Agra–Lucknow Expressways',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Prayagraj by Innova Crysta: expressway route, Triveni Sangam snan, Bade Hanuman Ji, Anand Bhawan, the Magh Mela and an Ayodhya–Varanasi circuit.',
+        'highlights' => [
+            'Holy dip at the Triveni Sangam',
+            'Bade Hanuman Ji (reclining Hanuman)',
+            'Anand Bhawan museum',
+            'Easy add-on to Ayodhya and Varanasi'
+        ],
+        'content' => '
+            <p class="lead">Prayagraj sits where the Ganga and Yamuna meet the hidden Saraswati. A dip at the Triveni Sangam is a lifelong wish for many families, especially during the Magh Mela each winter.</p>
+
+            <h3>1. The Route</h3>
+            <p>Take the Yamuna Expressway to Agra and the Agra–Lucknow Expressway, then continue to Prayagraj via Lucknow or Kanpur.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 680 km</li>
+                    <li><strong>Drive time:</strong> 10 to 11 hours</li>
+                    <li><strong>Ayodhya:</strong> about 170 km away</li>
+                    <li><strong>Ideal trip:</strong> 3 to 6 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Triveni Sangam by boat</li>
+                <li>Bade Hanuman Ji temple near the Sangam</li>
+                <li>Anand Bhawan and Swaraj Bhawan</li>
+                <li>Alopi Devi temple</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: L1CENSET0K1LL at English Wikipedia, Public domain, via <a href="https://commons.wikimedia.org/wiki/File:NorthIndiaCircuit_250.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 27,
+        'slug' => 'delhi-to-lucknow-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Lucknow',
+        'route_title' => 'Delhi to Lucknow by Innova Crysta: Expressway Drive, Monuments & Food Trail',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-lucknow.jpg',
+        'distance' => '550 km',
+        'duration' => '7 - 8 hours',
+        'highway' => 'Via Yamuna & Agra–Lucknow Expressways',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Lucknow by Innova Crysta on the expressways: Bara Imambara, Bhool Bhulaiya, Rumi Darwaza, the kebab trail, chikankari shopping and a 3-day plan.',
+        'highlights' => [
+            'Bara Imambara and Bhool Bhulaiya',
+            'Rumi Darwaza and the Clock Tower',
+            'Tunday kebabs and Lucknowi biryani',
+            'Chikankari shopping in Aminabad and Chowk'
+        ],
+        'content' => '
+            <p class="lead">Lucknow, the city of Nawabs, is one of the smoothest long drives from Delhi thanks to the expressways. It is perfect for a food-and-heritage weekend or a family function.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive the Yamuna Expressway to Agra and the Agra–Lucknow Expressway straight into the city.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 550 km</li>
+                    <li><strong>Drive time:</strong> 7 to 8 hours</li>
+                    <li><strong>Road:</strong> expressway almost all the way</li>
+                    <li><strong>Ideal trip:</strong> 3 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See and Eat</h3>
+            <ul>
+                <li>Bara Imambara and its maze, the Bhool Bhulaiya</li>
+                <li>Rumi Darwaza, Clock Tower and Chhota Imambara</li>
+                <li>Kebabs and biryani in Aminabad and Chowk</li>
+                <li>Hazratganj evening walk</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Rishabhgpt, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Rumi_Darwaza_-_DSC2797-01.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 28,
+        'slug' => 'delhi-to-ranthambore-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Ranthambore',
+        'route_title' => 'Delhi to Ranthambore by Innova Crysta: Tiger Safari Weekend Guide',
+        'category' => 'Wildlife',
+        'category_slug' => 'wildlife',
+        'image' => 'images/blogs/delhi-to-ranthambore.jpg',
+        'distance' => '380 km',
+        'duration' => '6 - 7 hours',
+        'highway' => 'Via Delhi–Mumbai Expressway',
+        'best_time' => 'October to June (park closed in monsoon)',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Ranthambore by Innova Crysta: Delhi–Mumbai Expressway route, safari zones and booking, Ranthambore Fort, Trinetra Ganesh and a 3-day plan.',
+        'highlights' => [
+            'Tiger safaris in jeep or canter',
+            'Ranthambore Fort (UNESCO site)',
+            'Trinetra Ganesh temple',
+            'Fast drive on the new expressway'
+        ],
+        'content' => '
+            <p class="lead">Ranthambore is one of the best places in India to see a tiger in the wild, set among the ruins of a thousand-year-old fort. The new Delhi–Mumbai Expressway makes it an easy weekend trip.</p>
+
+            <h3>1. The Route</h3>
+            <p>Take the Delhi–Mumbai Expressway south and exit towards Sawai Madhopur. The resorts and park gates are on the Ranthambore road.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 380 km</li>
+                    <li><strong>Drive time:</strong> 6 to 7 hours</li>
+                    <li><strong>Park season:</strong> October to June</li>
+                    <li><strong>Ideal trip:</strong> 3 days</li>
+                </ul>
+            </div>
+
+            <h3>2. Things to Do</h3>
+            <ul>
+                <li>Morning and afternoon jeep or canter safaris</li>
+                <li>Ranthambore Fort and Trinetra Ganesh temple</li>
+                <li>Padam Talao and Jogi Mahal views</li>
+                <li>Village and craft visits around Sawai Madhopur</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Giles Laurent, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:080_Bengal_tiger_in_Ranthambore_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 29,
+        'slug' => 'delhi-to-kasol-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Kasol',
+        'route_title' => 'Delhi to Kasol by Innova Crysta: Parvati Valley Road Trip',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-kasol.jpg',
+        'distance' => '520 km',
+        'duration' => '11 - 12 hours',
+        'highway' => 'Via Chandigarh, Mandi & Bhuntar',
+        'best_time' => 'March to June, September to November',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Kasol by Innova Crysta: route via Mandi and Bhuntar, Manikaran Sahib, Kheerganga trek, Tosh, best season and a 4-day Parvati Valley plan.',
+        'highlights' => [
+            'Riverside cafes on the Parvati',
+            'Manikaran Sahib hot springs',
+            'Kheerganga trek',
+            'Tosh and Chalal villages'
+        ],
+        'content' => '
+            <p class="lead">Kasol sits on the Parvati river in Kullu district, surrounded by pine forests and small villages. It is a favourite with friends and young families looking for easy treks and river views.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive to Chandigarh and Kiratpur, then via Bilaspur and Mandi to Bhuntar, where the Parvati valley road branches off to Kasol.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 520 km</li>
+                    <li><strong>Drive time:</strong> 11 to 12 hours</li>
+                    <li><strong>Manikaran:</strong> 4 km from Kasol</li>
+                    <li><strong>Ideal trip:</strong> 4 days</li>
+                </ul>
+            </div>
+
+            <h3>2. Things to Do</h3>
+            <ul>
+                <li>Manikaran Sahib gurudwara and hot springs</li>
+                <li>Kheerganga trek from Barshaini</li>
+                <li>Tosh and Chalal village walks</li>
+                <li>Riverside cafes and walks</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Pinakpani, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Parvati_valley_near_Kasol,_Kullu_district_in_Himachal_04.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 30,
+        'slug' => 'delhi-to-badrinath-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Badrinath',
+        'route_title' => 'Delhi to Badrinath by Innova Crysta: Yatra Route, Mana Village & Tips',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/delhi-to-badrinath.jpg',
+        'distance' => '525 km',
+        'duration' => '13 - 14 hours',
+        'highway' => 'Via Rishikesh, Rudraprayag & Joshimath',
+        'best_time' => 'May to June, September to October',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Badrinath by Innova Crysta: route along the Alaknanda, registration, darshan and Tapt Kund, Mana village, Vasudhara falls and a 5-day yatra plan.',
+        'highlights' => [
+            'Badrinath temple darshan and Tapt Kund',
+            'Mana, the last village before the border',
+            'Panch Prayag confluences on the way',
+            'No trek: the road reaches the temple'
+        ],
+        'content' => '
+            <p class="lead">Badrinath, the abode of Lord Vishnu, is one of the Char Dham and the easiest to reach: the road goes all the way to the temple town. An Innova Crysta with a hill chauffeur makes the long Alaknanda valley drive comfortable for elders.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive to Rishikesh, then along the Alaknanda through Devprayag, Rudraprayag, Karnaprayag and Chamoli to Joshimath and Badrinath.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 525 km</li>
+                    <li><strong>Drive time:</strong> best split over 2 days</li>
+                    <li><strong>Registration:</strong> compulsory</li>
+                    <li><strong>Ideal trip:</strong> 5 days</li>
+                </ul>
+            </div>
+
+            <h3>2. Yatra Essentials</h3>
+            <ul>
+                <li>Register on the Uttarakhand yatra portal before leaving</li>
+                <li>Take a dip in Tapt Kund before darshan</li>
+                <li>Visit Mana village and Vyas Gufa</li>
+                <li>Check temple opening and closing dates for the year</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Anubha khare, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Badrinath_Temple_%2C_Uttarakhand.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 31,
+        'slug' => 'delhi-to-mount-abu-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Mount Abu',
+        'route_title' => 'Delhi to Mount Abu by Innova Crysta: Dilwara Temples & Rajasthan Hill Trip',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-mount-abu.jpg',
+        'distance' => '750 km',
+        'duration' => '12 - 13 hours',
+        'highway' => 'Via Jaipur & Ajmer, or via Udaipur',
+        'best_time' => 'October to March, monsoon',
+        'read_time' => '5 min read',
+        'date' => 'November 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Mount Abu by Innova Crysta: route via Ajmer or Udaipur, the Dilwara temples, Nakki Lake, Guru Shikhar, best season and a 5-day Rajasthan loop.',
+        'highlights' => [
+            'Marble carving of the Dilwara temples',
+            'Boating on Nakki Lake',
+            'Guru Shikhar, highest point of the Aravallis',
+            'Combine with Udaipur'
+        ],
+        'content' => '
+            <p class="lead">Mount Abu is Rajasthan’s only hill station, cool and green above the desert plains. Its Dilwara Jain temples hold some of the finest marble carving in India.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Jaipur and Ajmer to Abu Road and up the hill, or combine with Udaipur and approach from the south.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 750 km</li>
+                    <li><strong>Drive time:</strong> 12 to 13 hours, best split</li>
+                    <li><strong>Udaipur:</strong> about 165 km away</li>
+                    <li><strong>Ideal trip:</strong> 5 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Dilwara temples (check visiting hours and dress code)</li>
+                <li>Nakki Lake and Toad Rock</li>
+                <li>Sunset Point and Honeymoon Point</li>
+                <li>Guru Shikhar and Achalgarh fort</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Malaiya at en.wikipedia, GFDL, via <a href="https://commons.wikimedia.org/wiki/File:Delwada.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
     ]
 ];
 

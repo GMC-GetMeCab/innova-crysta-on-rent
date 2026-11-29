@@ -557,4 +557,263 @@ $blog_extras = [
             ['q' => 'Can the car go up to Kedarnath?', 'a' => 'No. Private vehicles stop at Sonprayag; from there you take a shared jeep to Gaurikund and then trek, ride a pony or take a helicopter.'],
         ],
     ],
+    'delhi-to-pushkar-road-trip-guide' => [
+        'route_page' => 'delhi-to-pushkar.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Pushkar', 'time' => 'Day 1', 'text' => 'Morning drive via Jaipur; evening aarti at Varaha or Gau Ghat.'],
+            ['title' => 'Pushkar & Ajmer', 'time' => 'Day 2', 'text' => 'Brahma temple and the ropeway in the morning, Ajmer Sharif and Ana Sagar in the afternoon.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 3', 'text' => 'Breakfast in Pushkar and drive back, with an optional stop in Jaipur.'],
+        ],
+        'stops' => [
+            ['name' => 'Neemrana Fort Palace', 'note' => 'Brunch stop about 2 hours from Delhi.'],
+            ['name' => 'Kishangarh', 'note' => 'Known for marble markets and the Gundolav lake.'],
+            ['name' => 'Jaipur', 'note' => 'Lunch and a quick visit to Amer if time allows.'],
+        ],
+        'tips' => [
+            'Pushkar is a vegetarian, alcohol-free town.',
+            'Leather goods are not allowed in the Brahma temple; leave them in the car.',
+            'Book stays months ahead for the camel fair (October–November).',
+            'Agree on prices for puja at the ghats before starting.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Pushkar from Delhi?', 'a' => 'About 410 km, a 7 to 8 hour drive via Jaipur and Ajmer.'],
+            ['q' => 'Can we do Ajmer and Pushkar together?', 'a' => 'Yes. They are only about 15 km apart.'],
+            ['q' => 'When is the Pushkar fair?', 'a' => 'In the Kartik month, usually October–November, ending on Kartik Purnima.'],
+        ],
+    ],
+
+    'delhi-to-dalhousie-road-trip-guide' => [
+        'route_page' => 'delhi-to-dalhousie.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Dalhousie', 'time' => 'Day 1', 'text' => 'Early start; lunch near Ludhiana and an evening arrival.'],
+            ['title' => 'Khajjiar', 'time' => 'Day 2', 'text' => 'Day trip to the meadow and lake; zorbing and horse rides.'],
+            ['title' => 'Dalhousie sightseeing', 'time' => 'Day 3', 'text' => 'Panchpula, Satdhara, Dainkund and Mall Road.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 4', 'text' => 'Drive back via Pathankot.'],
+        ],
+        'stops' => [
+            ['name' => 'Murthal', 'note' => 'Famous paratha dhabas just outside Delhi.'],
+            ['name' => 'Pathankot', 'note' => 'Last big town before the climb; fuel and snacks.'],
+            ['name' => 'Chamera Lake (detour)', 'note' => 'A reservoir with boating, near Banikhet.'],
+        ],
+        'tips' => [
+            'The Banikhet–Khajjiar road is narrow; drive in daylight.',
+            'Snow from December to February can block the Dainkund road.',
+            'Carry warm layers in all seasons.',
+            'Combine with Dharamshala for a 6-day Himachal loop.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Dalhousie from Delhi?', 'a' => 'About 560 km, 11 to 12 hours by road.'],
+            ['q' => 'Is Khajjiar worth visiting?', 'a' => 'Yes. The meadow ringed by deodar trees is the highlight of most trips.'],
+            ['q' => 'Does it snow in Dalhousie?', 'a' => 'Usually from late December to February.'],
+        ],
+    ],
+
+    'delhi-to-auli-road-trip-guide' => [
+        'route_page' => 'delhi-to-auli.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Rishikesh', 'time' => 'Day 1', 'text' => 'Short first day; evening aarti at Triveni Ghat.'],
+            ['title' => 'Rishikesh to Auli', 'time' => 'Day 2', 'text' => 'Long scenic drive via Devprayag and Rudraprayag.'],
+            ['title' => 'Auli', 'time' => 'Day 3', 'text' => 'Skiing or snow play, ropeway views.'],
+            ['title' => 'Gorson Bugyal', 'time' => 'Day 4', 'text' => 'Meadow walk, then drive down to Rudraprayag.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 5', 'text' => 'Drive back via Rishikesh.'],
+        ],
+        'stops' => [
+            ['name' => 'Devprayag', 'note' => 'Confluence of the Alaknanda and Bhagirathi.'],
+            ['name' => 'Rudraprayag', 'note' => 'Confluence of the Alaknanda and Mandakini.'],
+            ['name' => 'Chamoli', 'note' => 'Good lunch halt before Joshimath.'],
+        ],
+        'tips' => [
+            'Keep a buffer day for snow closures above Joshimath.',
+            'Snow chains may be needed in winter.',
+            'Carry sunglasses; snow glare is strong.',
+            'Book ski courses in advance in peak season.',
+        ],
+        'faqs' => [
+            ['q' => 'When does it snow in Auli?', 'a' => 'Usually from late December to March, with the best skiing in January and February.'],
+            ['q' => 'How far is Auli from Delhi?', 'a' => 'About 500 km; most travellers split the drive with a night in Rishikesh.'],
+            ['q' => 'Can an Innova Crysta go up to Auli?', 'a' => 'Yes, when the road is open; in heavy snow, local vehicles or the ropeway may be needed.'],
+        ],
+    ],
+
+    'delhi-to-chopta-road-trip-guide' => [
+        'route_page' => 'delhi-to-chopta.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Rishikesh', 'time' => 'Day 1', 'text' => 'Drive to Rishikesh and rest.'],
+            ['title' => 'Rishikesh to Chopta', 'time' => 'Day 2', 'text' => 'Mountain drive via Rudraprayag and Ukhimath.'],
+            ['title' => 'Tungnath & Chandrashila', 'time' => 'Day 3', 'text' => 'Pre-dawn start for the trek and sunrise, then Deoria Tal or rest.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 4', 'text' => 'Long drive back via Rishikesh.'],
+        ],
+        'stops' => [
+            ['name' => 'Devprayag', 'note' => 'The Ganga begins here at the confluence.'],
+            ['name' => 'Ukhimath', 'note' => 'Omkareshwar temple, the winter seat of Kedarnath.'],
+            ['name' => 'Sari village', 'note' => 'Base for the Deoria Tal trek.'],
+        ],
+        'tips' => [
+            'Stays in Chopta are basic camps and lodges.',
+            'Mobile network is weak; carry cash.',
+            'In winter the road beyond Chopta can close with snow.',
+            'Start treks early; weather changes after noon.',
+        ],
+        'faqs' => [
+            ['q' => 'How difficult is the Tungnath trek?', 'a' => 'About 3.5 km uphill on a paved path; slow and steady works for most people.'],
+            ['q' => 'Is Chopta open in winter?', 'a' => 'Yes, but snow can block the road and the Tungnath deity moves to Makkumath.'],
+            ['q' => 'How far is Chopta from Delhi?', 'a' => 'About 440 km, usually split over two days.'],
+        ],
+    ],
+
+    'delhi-to-prayagraj-road-trip-guide' => [
+        'route_page' => 'delhi-to-prayagraj.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Prayagraj', 'time' => 'Day 1', 'text' => 'Long expressway drive; evening at the Sangam ghats.'],
+            ['title' => 'Sangam & temples', 'time' => 'Day 2', 'text' => 'Early boat to the Sangam for the dip, Bade Hanuman Ji, Anand Bhawan.'],
+            ['title' => 'Onward or return', 'time' => 'Day 3', 'text' => 'Continue to Varanasi or Ayodhya, or drive back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Yamuna Expressway plazas', 'note' => 'Breakfast stops near Jewar and Mathura.'],
+            ['name' => 'Lucknow', 'note' => 'Lunch break for kebabs and biryani.'],
+            ['name' => 'Kanpur', 'note' => 'Alternative route stop.'],
+        ],
+        'tips' => [
+            'Fix the boat fare before boarding at the Sangam.',
+            'Carry a change of clothes and a towel for the dip.',
+            'Magh Mela (January–February) is busy; book stays early.',
+            'Winter fog slows the expressway early in the morning.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Prayagraj from Delhi?', 'a' => 'About 680 km, 10 to 11 hours via the expressways.'],
+            ['q' => 'When is the Magh Mela?', 'a' => 'Every year in January–February on the Sangam banks.'],
+            ['q' => 'Can we add Ayodhya and Varanasi?', 'a' => 'Yes. Ayodhya is about 170 km and Varanasi about 120 km from Prayagraj.'],
+        ],
+    ],
+
+    'delhi-to-lucknow-road-trip-guide' => [
+        'route_page' => 'delhi-to-lucknow.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Lucknow', 'time' => 'Day 1', 'text' => 'Expressway drive; evening in Hazratganj.'],
+            ['title' => 'Old Lucknow', 'time' => 'Day 2', 'text' => 'Imambaras, Rumi Darwaza and the food trail in Chowk.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 3', 'text' => 'Chikankari shopping and drive back.'],
+        ],
+        'stops' => [
+            ['name' => 'Agra', 'note' => 'A short Taj Mahal detour if you leave early.'],
+            ['name' => 'Expressway food plazas', 'note' => 'Clean breaks every 80–100 km.'],
+            ['name' => 'Kannauj (detour)', 'note' => 'The perfume town of India.'],
+        ],
+        'tips' => [
+            'Hire a licensed guide for the Bhool Bhulaiya.',
+            'Old city lanes are narrow; the chauffeur drops you near the monuments.',
+            'Add Ayodhya (about 135 km) for a pilgrimage extension.',
+            'Summers are very hot; travel October to March.',
+        ],
+        'faqs' => [
+            ['q' => 'How long is the Delhi to Lucknow drive?', 'a' => 'About 7 to 8 hours on the expressways.'],
+            ['q' => 'What food should we try in Lucknow?', 'a' => 'Galouti and seekh kebabs, Lucknowi biryani, nihari and the famous kulfi.'],
+            ['q' => 'Can we combine Lucknow with Ayodhya?', 'a' => 'Yes, Ayodhya is about 135 km away.'],
+        ],
+    ],
+
+    'delhi-to-ranthambore-road-trip-guide' => [
+        'route_page' => 'delhi-to-ranthambore.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Ranthambore', 'time' => 'Day 1', 'text' => 'Expressway drive; afternoon at the fort.'],
+            ['title' => 'Safaris', 'time' => 'Day 2', 'text' => 'Morning and afternoon safaris in different zones.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 3', 'text' => 'Optional early safari, then drive back.'],
+        ],
+        'stops' => [
+            ['name' => 'Expressway service areas', 'note' => 'Modern stops with food courts.'],
+            ['name' => 'Sohna', 'note' => 'Breakfast stop near the start of the expressway.'],
+            ['name' => 'Sawai Madhopur', 'note' => 'Fuel and supplies before the park.'],
+        ],
+        'tips' => [
+            'Book safaris early on the official Rajasthan forest booking site.',
+            'Carry ID; it is checked at the gate.',
+            'Wear muted colours and keep quiet in the park.',
+            'The core zones close in the monsoon (July–September).',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Ranthambore from Delhi?', 'a' => 'About 380 km, 6 to 7 hours via the Delhi–Mumbai Expressway.'],
+            ['q' => 'When is the park open?', 'a' => 'Generally from October to June; core zones close in the monsoon.'],
+            ['q' => 'Can our Innova go on the safari?', 'a' => 'No. Safaris use registered gypsies or canters; your Innova waits at the resort.'],
+        ],
+    ],
+
+    'delhi-to-kasol-road-trip-guide' => [
+        'route_page' => 'delhi-to-kasol.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Kasol', 'time' => 'Day 1', 'text' => 'Overnight or early start via Mandi.'],
+            ['title' => 'Manikaran & Chalal', 'time' => 'Day 2', 'text' => 'Gurudwara, hot springs and a forest walk.'],
+            ['title' => 'Tosh or Kheerganga', 'time' => 'Day 3', 'text' => 'A village day or the full-day trek.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 4', 'text' => 'Drive back via Mandi.'],
+        ],
+        'stops' => [
+            ['name' => 'Kiratpur Sahib', 'note' => 'Gurudwara and lunch stop.'],
+            ['name' => 'Pandoh Dam', 'note' => 'Viewpoint on the Beas before Mandi.'],
+            ['name' => 'Bhuntar', 'note' => 'Last big market before the valley.'],
+        ],
+        'tips' => [
+            'The Bhuntar–Kasol road is narrow in parts; drive in daylight.',
+            'Mobile network is patchy higher up.',
+            'Monsoon (July–August) brings landslides.',
+            'Carry cash; ATMs are few.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Kasol from Delhi?', 'a' => 'About 520 km, 11 to 12 hours.'],
+            ['q' => 'Is Kheerganga hard?', 'a' => 'It is a full-day moderate trek of about 12 km one way from Barshaini.'],
+            ['q' => 'Best time to visit Kasol?', 'a' => 'March to June and September to November.'],
+        ],
+    ],
+
+    'delhi-to-badrinath-road-trip-guide' => [
+        'route_page' => 'delhi-to-badrinath.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Rishikesh', 'time' => 'Day 1', 'text' => 'Drive and evening aarti at Triveni Ghat.'],
+            ['title' => 'Rishikesh to Joshimath', 'time' => 'Day 2', 'text' => 'Long drive past the Panch Prayag.'],
+            ['title' => 'Badrinath & Mana', 'time' => 'Day 3', 'text' => 'Darshan, Tapt Kund and Mana village.'],
+            ['title' => 'Badrinath to Rudraprayag', 'time' => 'Day 4', 'text' => 'Morning darshan and drive down.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 5', 'text' => 'Drive back via Rishikesh.'],
+        ],
+        'stops' => [
+            ['name' => 'Devprayag', 'note' => 'Where the Ganga is born at the confluence.'],
+            ['name' => 'Karnaprayag', 'note' => 'Confluence of the Alaknanda and Pindar.'],
+            ['name' => 'Joshimath', 'note' => 'Narsingh temple, the winter seat of Badri Vishal.'],
+        ],
+        'tips' => [
+            'The temple usually opens in late April or May and closes around Diwali.',
+            'Avoid July–August due to landslides.',
+            'Carry warm clothes; nights are cold even in June.',
+            'Keep a buffer day for road delays.',
+        ],
+        'faqs' => [
+            ['q' => 'Is there a trek to Badrinath?', 'a' => 'No. The road goes to the temple town.'],
+            ['q' => 'How far is Badrinath from Delhi?', 'a' => 'About 525 km; most travellers split the drive.'],
+            ['q' => 'Is registration needed?', 'a' => 'Yes, registration with Uttarakhand Tourism is compulsory.'],
+        ],
+    ],
+
+    'delhi-to-mount-abu-road-trip-guide' => [
+        'route_page' => 'delhi-to-mount-abu.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Ajmer', 'time' => 'Day 1', 'text' => 'Drive and evening at Ajmer Sharif or Pushkar.'],
+            ['title' => 'Ajmer to Mount Abu', 'time' => 'Day 2', 'text' => 'Drive via Beawar; evening at Nakki Lake.'],
+            ['title' => 'Mount Abu', 'time' => 'Day 3', 'text' => 'Dilwara temples, Guru Shikhar and Sunset Point.'],
+            ['title' => 'Udaipur', 'time' => 'Day 4', 'text' => 'Drive to Udaipur for the lakes.'],
+            ['title' => 'Return to Delhi', 'time' => 'Day 5', 'text' => 'Long drive back via the expressway.'],
+        ],
+        'stops' => [
+            ['name' => 'Ajmer & Pushkar', 'note' => 'Pilgrimage stop on the way.'],
+            ['name' => 'Ranakpur (detour)', 'note' => 'Another famous Jain temple near Udaipur.'],
+            ['name' => 'Abu Road', 'note' => 'Base town before the climb.'],
+        ],
+        'tips' => [
+            'Photography is not allowed inside the Dilwara temples.',
+            'Nights are cool even in summer.',
+            'Weekends bring crowds from Gujarat; weekdays are calmer.',
+            'Plan the long route over two days.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Mount Abu from Delhi?', 'a' => 'About 750 km, best split over two days.'],
+            ['q' => 'What is Mount Abu famous for?', 'a' => 'The Dilwara Jain temples, Nakki Lake and cool weather.'],
+            ['q' => 'Can we add Udaipur?', 'a' => 'Yes, Udaipur is about 165 km away.'],
+        ],
+    ],
+
 ];
