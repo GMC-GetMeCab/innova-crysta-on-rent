@@ -1510,6 +1510,937 @@ $blogs = [
             </ul>
             <p class="photo-credit"><small>Cover photo: Malaiya at en.wikipedia, GFDL, via <a href="https://commons.wikimedia.org/wiki/File:Delwada.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
         '
+    ],
+    [
+        'id' => 32,
+        'slug' => 'delhi-to-jaisalmer-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Jaisalmer',
+        'route_title' => 'Delhi to Jaisalmer by Innova Crysta: Golden Fort & Desert Camp Road Trip',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-jaisalmer.jpg',
+        'distance' => '780 km',
+        'duration' => '13 - 14 hours',
+        'highway' => 'Via Bikaner or Jodhpur',
+        'best_time' => 'October to February',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Jaisalmer by Innova Crysta: route via Bikaner or Jodhpur, Jaisalmer Fort, the havelis, Sam Sand Dunes desert camp and a 6-day plan.',
+        'highlights' => [
+            'A living golden fort with homes and shops inside',
+            'Camel rides and sunset at the Sam Sand Dunes',
+            'Carved Patwon ki Haveli',
+            'Kuldhara abandoned village'
+        ],
+        'content' => '
+            <p class="lead">Jaisalmer rises out of the Thar desert like a golden mirage. It is a long drive, but in an Innova Crysta the journey through Bikaner or Jodhpur becomes part of the adventure.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Rohtak and Hisar to Bikaner, then west to Jaisalmer; or take NH48 to Jaipur and continue via Ajmer and Jodhpur. Most families break the drive for a night.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 780 km</li>
+                    <li><strong>Drive time:</strong> 13 to 14 hours</li>
+                    <li><strong>Night halt:</strong> Bikaner or Jodhpur</li>
+                    <li><strong>Ideal trip:</strong> 6 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Jaisalmer Fort (Sonar Quila) and its Jain temples</li>
+                <li>Patwon ki Haveli and Salim Singh ki Haveli</li>
+                <li>Gadisar Lake at sunrise</li>
+                <li>Sam Sand Dunes, Kuldhara and a desert camp night</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Gérard Janot, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Jaisalmer_forteresse.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 33,
+        'slug' => 'delhi-to-jodhpur-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Jodhpur',
+        'route_title' => 'Delhi to Jodhpur by Innova Crysta: Blue City & Mehrangarh Road Trip',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-jodhpur.jpg',
+        'distance' => '600 km',
+        'duration' => '10 - 11 hours',
+        'highway' => 'Via Jaipur & Ajmer (NH48)',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Jodhpur by Innova Crysta: route via Jaipur and Ajmer, Mehrangarh Fort, the Blue City, Umaid Bhawan, Osian and a 4-day plan.',
+        'highlights' => [
+            'Mehrangarh, one of India’s grandest forts',
+            'Blue lanes of the old city',
+            'Umaid Bhawan Palace museum',
+            'Osian temples and dunes'
+        ],
+        'content' => '
+            <p class="lead">Jodhpur combines a dramatic fort, a blue-painted old city and some of the best street food in Rajasthan. It is a comfortable long weekend by Innova Crysta.</p>
+
+            <h3>1. The Route</h3>
+            <p>Take NH48 to Jaipur, then via Kishangarh and Ajmer to Jodhpur.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 600 km</li>
+                    <li><strong>Drive time:</strong> 10 to 11 hours</li>
+                    <li><strong>Osian:</strong> about 65 km from Jodhpur</li>
+                    <li><strong>Ideal trip:</strong> 4 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Mehrangarh Fort and its museum (with a lift)</li>
+                <li>Jaswant Thada marble memorial</li>
+                <li>Ghanta Ghar and Sardar Market</li>
+                <li>Umaid Bhawan Palace and Mandore Gardens</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Sanhitasinha, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 34,
+        'slug' => 'delhi-to-bikaner-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Bikaner',
+        'route_title' => 'Delhi to Bikaner by Innova Crysta: Junagarh Fort, Karni Mata & Bhujia',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-bikaner.jpg',
+        'distance' => '450 km',
+        'duration' => '8 hours',
+        'highway' => 'Via Rohtak & Hisar',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Bikaner by Innova Crysta: route via Hisar, Junagarh Fort, Karni Mata temple at Deshnok, the camel research farm, havelis and a 3-day plan.',
+        'highlights' => [
+            'Junagarh Fort, never conquered',
+            'Karni Mata temple at Deshnok',
+            'Camel research farm',
+            'Famous Bikaneri bhujia and sweets'
+        ],
+        'content' => '
+            <p class="lead">Bikaner is a proud desert city of red sandstone forts and painted havelis, and a perfect first stop for a Jaisalmer trip.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Bahadurgarh, Rohtak and Hisar, then Rajgarh to Bikaner.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 450 km</li>
+                    <li><strong>Drive time:</strong> about 8 hours</li>
+                    <li><strong>Deshnok:</strong> about 30 km from Bikaner</li>
+                    <li><strong>Ideal trip:</strong> 3 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Junagarh Fort and museum</li>
+                <li>Lalgarh Palace</li>
+                <li>Rampuria havelis in the old city</li>
+                <li>National Research Centre on Camel</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: user:Flicka, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:India_Bikaner_Junagarh_Fort.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 35,
+        'slug' => 'delhi-to-chittorgarh-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Chittorgarh',
+        'route_title' => 'Delhi to Chittorgarh by Innova Crysta: India’s Largest Fort Road Trip',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-chittorgarh.jpg',
+        'distance' => '580 km',
+        'duration' => '10 hours',
+        'highway' => 'Via Jaipur & Bhilwara',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Chittorgarh by Innova Crysta: route via Jaipur and Bhilwara, the fort, Vijay Stambh, Padmini Palace, the light show and Udaipur add-on.',
+        'highlights' => [
+            'A UNESCO hill fort',
+            'Vijay Stambh, the Tower of Victory',
+            'Padmini Palace and Meera temple',
+            'Easy add-on to Udaipur'
+        ],
+        'content' => '
+            <p class="lead">Chittorgarh Fort spreads across a whole hilltop and holds centuries of Rajput history. In an Innova Crysta you can drive the fort road from monument to monument.</p>
+
+            <h3>1. The Route</h3>
+            <p>Take NH48 to Jaipur, then via Kishangarh and Bhilwara to Chittorgarh. Udaipur is another 115 km.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 580 km</li>
+                    <li><strong>Drive time:</strong> about 10 hours</li>
+                    <li><strong>Udaipur:</strong> 115 km further</li>
+                    <li><strong>Ideal trip:</strong> 4 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Vijay Stambh and Kirti Stambh</li>
+                <li>Rana Kumbha Palace</li>
+                <li>Padmini Palace and lotus pool</li>
+                <li>Evening light and sound show</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Ssjoshi111, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Chittorgarh_fort.JPG" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 36,
+        'slug' => 'delhi-to-kumbhalgarh-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Kumbhalgarh',
+        'route_title' => 'Delhi to Kumbhalgarh & Ranakpur by Innova Crysta: The Great Wall Trip',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-kumbhalgarh.jpg',
+        'distance' => '650 km',
+        'duration' => '11 - 12 hours',
+        'highway' => 'Via Jaipur, Ajmer & Udaipur road',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Kumbhalgarh by Innova Crysta: the fort with one of the world’s longest walls, Ranakpur Jain temple, the light show and a 5-day Udaipur combination.',
+        'highlights' => [
+            'A fort wall about 36 km long',
+            'Ranakpur’s carved marble pillars',
+            'Light and sound show',
+            'Wildlife sanctuary safaris'
+        ],
+        'content' => '
+            <p class="lead">Kumbhalgarh’s walls wind over the Aravalli hills for about 36 km. With the Ranakpur Jain temple nearby, it is one of Rajasthan’s most rewarding road trips.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive NH48 to Jaipur and Ajmer, then towards Rajsamand and into the Aravallis to Kumbhalgarh. Most families stay a night on the way or in Udaipur.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 650 km</li>
+                    <li><strong>Drive time:</strong> 11 to 12 hours</li>
+                    <li><strong>Ranakpur:</strong> about 50 km away</li>
+                    <li><strong>Ideal trip:</strong> 5 days with Udaipur</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Kumbhalgarh Fort and Badal Mahal</li>
+                <li>A walk along the great wall</li>
+                <li>Ranakpur Jain temple</li>
+                <li>Kumbhalgarh wildlife sanctuary</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Rajesh Kapoor, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Kumbhalgarh_055.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 37,
+        'slug' => 'delhi-to-khajuraho-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Khajuraho',
+        'route_title' => 'Delhi to Khajuraho by Innova Crysta: Temples, Orchha & Gwalior Road Trip',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-khajuraho.jpg',
+        'distance' => '620 km',
+        'duration' => '11 - 12 hours',
+        'highway' => 'Via Agra, Gwalior & Jhansi',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Khajuraho by Innova Crysta: route via Agra, Gwalior, Jhansi and Orchha, the UNESCO temples, light show, Panna safaris and a 5-day plan.',
+        'highlights' => [
+            'UNESCO-listed carved temples',
+            'Gwalior Fort on the way',
+            'Orchha’s riverside chhatris',
+            'Panna National Park safaris'
+        ],
+        'content' => '
+            <p class="lead">Khajuraho’s thousand-year-old temples are among India’s finest art. The road passes Agra, Gwalior and Orchha, so the whole route is a heritage trail.</p>
+
+            <h3>1. The Route</h3>
+            <p>Take the Yamuna Expressway to Agra, then NH44 via Gwalior and Jhansi, and on via Chhatarpur to Khajuraho.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 620 km</li>
+                    <li><strong>Drive time:</strong> 11 to 12 hours</li>
+                    <li><strong>Night halt:</strong> Gwalior or Orchha</li>
+                    <li><strong>Ideal trip:</strong> 5 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Western group of temples</li>
+                <li>Eastern and Southern groups</li>
+                <li>Evening light and sound show</li>
+                <li>Panna National Park and Raneh Falls</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: PLBechly, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:1_Khajuraho.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 38,
+        'slug' => 'delhi-to-sariska-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Sariska',
+        'route_title' => 'Delhi to Sariska by Innova Crysta: Tiger Reserve & Bhangarh Weekend',
+        'category' => 'Wildlife',
+        'category_slug' => 'wildlife',
+        'image' => 'images/blogs/delhi-to-sariska.jpg',
+        'distance' => '200 km',
+        'duration' => '4 - 5 hours',
+        'highway' => 'Via Gurgaon & Alwar',
+        'best_time' => 'October to June',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Sariska by Innova Crysta: route via Alwar, tiger safaris, Bhangarh Fort, Siliserh Lake and a 2-day weekend plan.',
+        'highlights' => [
+            'The closest tiger reserve to Delhi',
+            'Bhangarh, India’s famous haunted fort',
+            'Siliserh lake palace',
+            'Alwar’s Bala Quila'
+        ],
+        'content' => '
+            <p class="lead">Sariska is a quick jungle weekend from Delhi, with tiger safaris, the mysterious Bhangarh Fort and a lake palace close by.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Gurgaon and Sohna or NH48 to Alwar, then south to Sariska.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 200 km</li>
+                    <li><strong>Drive time:</strong> 4 to 5 hours</li>
+                    <li><strong>Bhangarh:</strong> about 50 km from Sariska</li>
+                    <li><strong>Ideal trip:</strong> 2 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Morning or afternoon jeep safari</li>
+                <li>Bhangarh Fort (sunrise to sunset only)</li>
+                <li>Siliserh Lake</li>
+                <li>Neelkanth temples</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Shivalir, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Sariska_Tiger_Reserve%2C_Alwar.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 39,
+        'slug' => 'delhi-to-mehandipur-balaji-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Mehandipur Balaji',
+        'route_title' => 'Delhi to Mehandipur Balaji by Innova Crysta: Darshan Trip Guide',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/delhi-to-mehandipur-balaji.jpg',
+        'distance' => '250 km',
+        'duration' => '5 - 6 hours',
+        'highway' => 'Via Delhi–Mumbai Expressway / Dausa',
+        'best_time' => 'All year',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Mehandipur Balaji by Innova Crysta: route, darshan tips, busy days, and how to add Khatu Shyam ji or Salasar Balaji.',
+        'highlights' => [
+            'Shri Balaji, Pretraj Sarkar and Bhairav Baba',
+            'One-day or two-day trip',
+            'Easy add-on to Khatu Shyam ji',
+            'Salasar Balaji circuit'
+        ],
+        'content' => '
+            <p class="lead">Shri Mehandipur Balaji in Dausa district is one of the most visited temples near Delhi. An Innova Crysta makes an early-morning darshan trip comfortable for the whole family.</p>
+
+            <h3>1. The Route</h3>
+            <p>Take the Delhi–Mumbai Expressway or NH48 towards Dausa, then on to Mehandipur.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 250 km</li>
+                    <li><strong>Drive time:</strong> 5 to 6 hours</li>
+                    <li><strong>Khatu Shyam ji:</strong> about 190 km from here</li>
+                    <li><strong>Ideal trip:</strong> 1 to 2 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Balaji temple darshan</li>
+                <li>Pretraj Sarkar and Bhairav Baba</li>
+                <li>Khatu Shyam ji (add-on)</li>
+                <li>Salasar Balaji (add-on)</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Unknown, Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Mehandipur_Balaji_idol.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 40,
+        'slug' => 'delhi-to-ujjain-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Ujjain',
+        'route_title' => 'Delhi to Ujjain by Innova Crysta: Mahakal & Omkareshwar Jyotirlinga Yatra',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/delhi-to-ujjain.jpg',
+        'distance' => '780 km',
+        'duration' => '13 - 14 hours',
+        'highway' => 'Via Jaipur & Kota',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Ujjain by Innova Crysta: route via Kota, Mahakaleshwar darshan and Bhasma Aarti booking, Omkareshwar, Indore and a 6-day plan.',
+        'highlights' => [
+            'Mahakaleshwar Jyotirlinga',
+            'Bhasma Aarti at dawn',
+            'Mahakal Lok corridor',
+            'Omkareshwar on the Narmada'
+        ],
+        'content' => '
+            <p class="lead">Two jyotirlingas in one trip: Mahakaleshwar in Ujjain and Omkareshwar on the Narmada. An Innova Crysta makes the long drive restful for elders.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive NH48 to Jaipur, then via Kota and Jhalawar to Ujjain; or go via Agra and Gwalior. Most families stop a night in Kota.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 780 km</li>
+                    <li><strong>Drive time:</strong> 13 to 14 hours</li>
+                    <li><strong>Omkareshwar:</strong> about 140 km from Ujjain</li>
+                    <li><strong>Ideal trip:</strong> 6 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Mahakaleshwar and the Mahakal Lok</li>
+                <li>Kaal Bhairav and Harsiddhi temples</li>
+                <li>Ram Ghat on the Kshipra</li>
+                <li>Omkareshwar and Indore’s Sarafa market</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Ashverse, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple%2C_Ujjain.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 41,
+        'slug' => 'delhi-to-kurukshetra-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Kurukshetra',
+        'route_title' => 'Delhi to Kurukshetra by Innova Crysta: One-Day Gita Yatra',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/delhi-to-kurukshetra.jpg',
+        'distance' => '160 km',
+        'duration' => '3 hours',
+        'highway' => 'Via NH44 (Sonipat, Panipat, Karnal)',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Kurukshetra by Innova Crysta: a one-day trip to Brahma Sarovar, Jyotisar, the Sri Krishna Museum and Pehowa, with Gita Mahotsav tips.',
+        'highlights' => [
+            'Brahma Sarovar',
+            'Jyotisar, where the Gita was spoken',
+            'Sri Krishna Museum and Panorama',
+            'International Gita Mahotsav'
+        ],
+        'content' => '
+            <p class="lead">Kurukshetra, the land of the Bhagavad Gita, is an easy day trip from Delhi and a meaningful outing for elders and children alike.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive on NH44 through Sonipat, Panipat and Karnal; turn off at Pipli for Kurukshetra.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 160 km</li>
+                    <li><strong>Drive time:</strong> about 3 hours</li>
+                    <li><strong>Pehowa:</strong> about 25 km from Kurukshetra</li>
+                    <li><strong>Ideal trip:</strong> 1 day</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Brahma Sarovar and evening aarti</li>
+                <li>Sannihit Sarovar</li>
+                <li>Jyotisar</li>
+                <li>Sri Krishna Museum and Panorama</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Sid Sharma5911, CC BY 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Holy_pic_kkr.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 42,
+        'slug' => 'delhi-to-chintpurni-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Chintpurni',
+        'route_title' => 'Delhi to Chintpurni & Jwala Ji by Innova Crysta: Himachal Devi Yatra',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/delhi-to-chintpurni.jpg',
+        'distance' => '410 km',
+        'duration' => '8 - 9 hours',
+        'highway' => 'Via Chandigarh & Una',
+        'best_time' => 'All year',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Chintpurni by Innova Crysta: Himachal Devi yatra covering Chintpurni, Jwala Ji, Kangra Devi, Chamunda Devi and Naina Devi in 4 days.',
+        'highlights' => [
+            'Chintpurni Mata temple',
+            'Jwala Ji’s eternal flames',
+            'Brajeshwari Devi, Kangra',
+            'Chamunda Devi and Naina Devi'
+        ],
+        'content' => '
+            <p class="lead">The Himachal Devi yatra is a family tradition for many in Delhi. The temples sit close together, so an Innova Crysta covers several in a few days.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Ambala and Chandigarh to Una and up to Chintpurni, or via Jalandhar and Hoshiarpur.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 410 km</li>
+                    <li><strong>Drive time:</strong> 8 to 9 hours</li>
+                    <li><strong>Jwala Ji:</strong> about 35 km from Chintpurni</li>
+                    <li><strong>Ideal trip:</strong> 4 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Chintpurni (Chhinnamastika) temple</li>
+                <li>Jwala Ji temple</li>
+                <li>Brajeshwari Devi, Kangra</li>
+                <li>Chamunda Devi near Palampur</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Hemant banswal, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Chintpurni.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 43,
+        'slug' => 'delhi-to-kasauli-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Kasauli',
+        'route_title' => 'Delhi to Kasauli by Innova Crysta: The Easiest Hill Weekend',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-kasauli.jpg',
+        'distance' => '300 km',
+        'duration' => '6 - 7 hours',
+        'highway' => 'Via Chandigarh & Parwanoo',
+        'best_time' => 'All year',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Kasauli by Innova Crysta: route via Chandigarh and Parwanoo, Monkey Point, Christ Church, the Gilbert Trail and a 2-day plan.',
+        'highlights' => [
+            'Quiet colonial hill town',
+            'Monkey Point Hanuman temple',
+            'Gilbert Trail forest walk',
+            'Add Chail or Shimla'
+        ],
+        'content' => '
+            <p class="lead">Kasauli is the nearest calm hill station from Delhi, with pine forests, old churches and easy walks. Perfect for a quick Innova Crysta weekend.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive NH44 to Ambala and Zirakpur, then via Parwanoo and the Dharampur road to Kasauli.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 300 km</li>
+                    <li><strong>Drive time:</strong> 6 to 7 hours</li>
+                    <li><strong>Chail:</strong> about 60 km away</li>
+                    <li><strong>Ideal trip:</strong> 2 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Monkey Point (Air Force area, carry ID)</li>
+                <li>Christ Church</li>
+                <li>Gilbert Trail</li>
+                <li>Sunset Point</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Vijitgrover77, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Kasauli_hills.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 44,
+        'slug' => 'delhi-to-palampur-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Palampur',
+        'route_title' => 'Delhi to Palampur by Innova Crysta: Tea Gardens & Dhauladhar Views',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-palampur.jpg',
+        'distance' => '500 km',
+        'duration' => '10 - 11 hours',
+        'highway' => 'Via Chandigarh, Una & Kangra',
+        'best_time' => 'March to June, September to November',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Palampur by Innova Crysta: tea gardens, Baijnath, Chamunda Devi, Andretta and Bir Billing nearby, with a 5-day Kangra valley plan.',
+        'highlights' => [
+            'Tea estates of the Kangra valley',
+            'Snowy Dhauladhar views',
+            'Baijnath Shiva temple',
+            'Bir Billing paragliding nearby'
+        ],
+        'content' => '
+            <p class="lead">Palampur is a quiet tea town under the snowy Dhauladhar range, and a great base for Bir, Baijnath and Dharamshala.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive to Chandigarh, then via Kiratpur, Una and Kangra; or via Pathankot. Many families drive overnight.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 500 km</li>
+                    <li><strong>Drive time:</strong> 10 to 11 hours</li>
+                    <li><strong>Bir:</strong> about 35 km away</li>
+                    <li><strong>Ideal trip:</strong> 5 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Tea gardens and tea factory</li>
+                <li>Baijnath temple</li>
+                <li>Andretta artists’ village</li>
+                <li>Chamunda Devi temple</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Sumeet Jain from San Francisco, USA, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:A_view_of_Palampur_Himachal_Pradesh_India.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 45,
+        'slug' => 'delhi-to-kausani-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Kausani',
+        'route_title' => 'Delhi to Kausani by Innova Crysta: Himalayan Sunrise Road Trip',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-kausani.jpg',
+        'distance' => '410 km',
+        'duration' => '10 - 11 hours',
+        'highway' => 'Via Haldwani & Almora',
+        'best_time' => 'October to June',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Kausani by Innova Crysta: route via Haldwani and Almora, Himalayan sunrise views, Anasakti Ashram, tea estate, Baijnath and a 5-day Kumaon plan.',
+        'highlights' => [
+            'A 300 km line of Himalayan peaks',
+            'Anasakti Ashram',
+            'Kausani tea estate',
+            'Baijnath temple group'
+        ],
+        'content' => '
+            <p class="lead">On a clear morning Kausani shows a wide line of Himalayan peaks including Trishul and Nanda Devi. It is the jewel of a Kumaon road trip.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Moradabad and Haldwani to Kathgodam, then up through Bhowali and Almora to Kausani.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 410 km</li>
+                    <li><strong>Drive time:</strong> 10 to 11 hours</li>
+                    <li><strong>Almora:</strong> about 50 km before Kausani</li>
+                    <li><strong>Ideal trip:</strong> 5 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Sunrise over Trishul and Nanda Devi</li>
+                <li>Anasakti Ashram</li>
+                <li>Tea estate walks</li>
+                <li>Baijnath temples and Rudradhari Falls</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Abhijit Kar Gupta from Kolkata, India, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Sunrise_from_Kausani%2C_Almora%2C_Uttarakhand%2C_India.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 46,
+        'slug' => 'delhi-to-ranikhet-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Ranikhet',
+        'route_title' => 'Delhi to Ranikhet by Innova Crysta: Quiet Kumaon Cantonment Trip',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-ranikhet.jpg',
+        'distance' => '360 km',
+        'duration' => '9 hours',
+        'highway' => 'Via Haldwani & Bhowali',
+        'best_time' => 'March to June, September to December',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Ranikhet by Innova Crysta: route via Haldwani, Jhula Devi temple, Chaubatia gardens, the golf course and a 3-day plan.',
+        'highlights' => [
+            'Pine forests and Himalayan views',
+            'Jhula Devi temple of bells',
+            'Chaubatia apple orchards',
+            'Upat golf course'
+        ],
+        'content' => '
+            <p class="lead">Ranikhet is a calm cantonment town with pine forests and orchards, quieter than Nainital and ideal for a slow family break.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Moradabad and Haldwani, then via Bhowali and Khairna to Ranikhet.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 360 km</li>
+                    <li><strong>Drive time:</strong> about 9 hours</li>
+                    <li><strong>Nainital:</strong> about 60 km away</li>
+                    <li><strong>Ideal trip:</strong> 3 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Jhula Devi temple</li>
+                <li>Chaubatia gardens</li>
+                <li>Upat golf course</li>
+                <li>Kumaon Regimental museum</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Official Twitter account of Central Command, Indian Army., GODL-India, via <a href="https://commons.wikimedia.org/wiki/File:Kumaon_Regimental_Centre.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 47,
+        'slug' => 'delhi-to-binsar-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Binsar',
+        'route_title' => 'Delhi to Binsar by Innova Crysta: Forest Sanctuary & Zero Point Views',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-binsar.jpg',
+        'distance' => '400 km',
+        'duration' => '10 hours',
+        'highway' => 'Via Haldwani & Almora',
+        'best_time' => 'October to June',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Binsar by Innova Crysta: Binsar wildlife sanctuary, Zero Point, birdwatching, Jageshwar Dham and forest stays near Almora.',
+        'highlights' => [
+            'Oak and rhododendron forest',
+            'Zero Point Himalayan view',
+            'Over 200 bird species',
+            'Jageshwar temples nearby'
+        ],
+        'content' => '
+            <p class="lead">Binsar is a forest sanctuary near Almora with one of the widest Himalayan views in Kumaon. It suits families who love nature and quiet.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Haldwani, Bhowali and Almora, then into the sanctuary.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 400 km</li>
+                    <li><strong>Drive time:</strong> about 10 hours</li>
+                    <li><strong>Jageshwar:</strong> about 35 km away</li>
+                    <li><strong>Ideal trip:</strong> 4 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Zero Point walk</li>
+                <li>Birdwatching trails</li>
+                <li>Jageshwar Dham</li>
+                <li>Almora and Kasar Devi</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: SudiptoDutta, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Binsar_Oak_Forests.JPG" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 48,
+        'slug' => 'delhi-to-mukteshwar-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Mukteshwar',
+        'route_title' => 'Delhi to Mukteshwar by Innova Crysta: Orchards, Temple & Cliff Views',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-mukteshwar.jpg',
+        'distance' => '340 km',
+        'duration' => '8 - 9 hours',
+        'highway' => 'Via Haldwani & Bhowali',
+        'best_time' => 'March to June, October to December',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Mukteshwar by Innova Crysta: Mukteshwar Dham, Chauli ki Jali, orchards, Ramgarh and a 3-day plan near Nainital.',
+        'highlights' => [
+            'Old Shiva temple on a ridge',
+            'Chauli ki Jali cliffs',
+            'Fruit orchards of Ramgarh',
+            'Himalayan views'
+        ],
+        'content' => '
+            <p class="lead">Mukteshwar is a quiet ridge-top village with an old Shiva temple, orchards and wide Himalayan views, about 50 km beyond Nainital.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Moradabad and Haldwani to Bhowali, then via Ramgarh to Mukteshwar.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 340 km</li>
+                    <li><strong>Drive time:</strong> 8 to 9 hours</li>
+                    <li><strong>Nainital:</strong> about 50 km away</li>
+                    <li><strong>Ideal trip:</strong> 3 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Mukteshwar Dham</li>
+                <li>Chauli ki Jali</li>
+                <li>Ramgarh orchards</li>
+                <li>Bhalu Gaad waterfall</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: ParthaPratimNath, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Chauli_Ki_Jali%2C_Mukteshwar.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 49,
+        'slug' => 'delhi-to-bhimtal-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Bhimtal',
+        'route_title' => 'Delhi to Bhimtal by Innova Crysta: Lakes Without the Crowds',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/delhi-to-bhimtal.jpg',
+        'distance' => '300 km',
+        'duration' => '7 - 8 hours',
+        'highway' => 'Via Moradabad & Haldwani',
+        'best_time' => 'March to June, September to December',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Bhimtal by Innova Crysta: Bhimtal, Naukuchiatal and Sattal lakes, boating, lake-side stays and Nainital as a day trip.',
+        'highlights' => [
+            'The largest lake near Nainital',
+            'Naukuchiatal and Sattal',
+            'Kayaking and boating',
+            'Nainital as an easy day trip'
+        ],
+        'content' => '
+            <p class="lead">Bhimtal is a calm alternative to busy Nainital, with three lakes nearby and quiet lake-side stays.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive via Moradabad, Rampur and Haldwani to Kathgodam, then up to Bhimtal.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 300 km</li>
+                    <li><strong>Drive time:</strong> 7 to 8 hours</li>
+                    <li><strong>Nainital:</strong> about 20 km away</li>
+                    <li><strong>Ideal trip:</strong> 3 days</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Bhimtal lake and island aquarium</li>
+                <li>Naukuchiatal</li>
+                <li>Sattal forest lakes</li>
+                <li>Nainital Mall Road</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: Ccchatty12, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Lake_Bhimtal.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
+    ],
+    [
+        'id' => 50,
+        'slug' => 'delhi-to-neemrana-road-trip-guide',
+        'from_city' => 'Delhi',
+        'to_city' => 'Neemrana',
+        'route_title' => 'Delhi to Neemrana by Innova Crysta: One-Day Fort & Zipline Trip',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-to-neemrana.jpg',
+        'distance' => '120 km',
+        'duration' => '2.5 - 3 hours',
+        'highway' => 'Via NH48',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Delhi to Neemrana by Innova Crysta: a one-day trip to Neemrana Fort Palace, the zipline and the stepwell, with booking tips.',
+        'highlights' => [
+            'Heritage fort palace',
+            'Flying Fox zipline',
+            'Neemrana stepwell',
+            'Perfect one-day outing'
+        ],
+        'content' => '
+            <p class="lead">Neemrana is just over two hours from Delhi, which makes it ideal for a family day out, a birthday lunch or a small office outing in an Innova Crysta.</p>
+
+            <h3>1. The Route</h3>
+            <p>Drive on NH48 via Gurgaon and Manesar to Neemrana.</p>
+
+            <div class="blog-callout">
+                <h4><i class="fas fa-route"></i> Route Quick Facts</h4>
+                <ul>
+                    <li><strong>Distance:</strong> about 120 km</li>
+                    <li><strong>Drive time:</strong> 2.5 to 3 hours</li>
+                    <li><strong>Booking:</strong> day visits need a hotel booking</li>
+                    <li><strong>Ideal trip:</strong> 1 day</li>
+                </ul>
+            </div>
+
+            <h3>2. What to See</h3>
+            <ul>
+                <li>Neemrana Fort Palace</li>
+                <li>Flying Fox zipline</li>
+                <li>Neemrana baori (stepwell)</li>
+                <li>Brunch on the highway</li>
+            </ul>
+            <p class="photo-credit"><small>Cover photo: RunningToddler, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Neemrana_Fort_Palace_terrace_and_the_town_below.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
+        '
     ]
 ];
 
