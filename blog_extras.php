@@ -1306,4 +1306,1220 @@ $blog_extras = [
         ],
     ],
 
+    'delhi-to-munsiyari-road-trip-guide' => [
+        'route_page' => 'delhi-to-munsiyari.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Almora', 'time' => 'Day 1', 'text' => 'Drive to Almora or Kausani; evening rest.'],
+            ['title' => 'To Munsiyari', 'time' => 'Day 2', 'text' => 'Via Bageshwar and Thal; stop at Birthi Falls.'],
+            ['title' => 'Khaliya Top', 'time' => 'Day 3', 'text' => 'Meadow trek or a gentle village day.'],
+            ['title' => 'Munsiyari', 'time' => 'Day 4', 'text' => 'Nanda Devi Temple, museum and Darkot village.'],
+            ['title' => 'Return', 'time' => 'Day 5–6', 'text' => 'Back via Almora or Nainital to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Almora', 'note' => 'Bal mithai and Kasar Devi.'],
+            ['name' => 'Bageshwar', 'note' => 'Bagnath temple at the river confluence.'],
+            ['name' => 'Thal', 'note' => 'Last big town; fuel and cash.'],
+            ['name' => 'Birthi Falls', 'note' => 'Tall waterfall beside the road.'],
+        ],
+        'tips' => [
+            'Drive only in daylight on the last 100 km.',
+            'Avoid the monsoon months for landslides.',
+            'Mobile signal is weak after Thal.',
+            'Carry cash; ATMs are few.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Munsiyari from Delhi by road?', 'a' => 'About 600 km. Plan two days of driving each way.'],
+            ['q' => 'Is the road to Munsiyari good for an Innova Crysta?', 'a' => 'Yes, with an experienced hill driver and daylight driving.'],
+            ['q' => 'When is the best time to visit Munsiyari?', 'a' => 'March to June and October to November.'],
+        ],
+    ],
+
+    'delhi-to-chakrata-road-trip-guide' => [
+        'route_page' => 'delhi-to-chakrata.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Chakrata', 'time' => 'Day 1', 'text' => 'Drive via Dehradun and Kalsi.'],
+            ['title' => 'Sightseeing', 'time' => 'Day 2', 'text' => 'Tiger Falls, Deoban and Chilmiri Neck.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Morning walk, then back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Dehradun', 'note' => 'Breakfast and supplies.'],
+            ['name' => 'Kalsi', 'note' => 'Ashoka rock edict.'],
+            ['name' => 'Sahiya', 'note' => 'Small market on the way up.'],
+        ],
+        'tips' => [
+            'It is an army area: foreigners need permission and some spots do not allow photos.',
+            'Stays are few; book ahead.',
+            'The walk back up from Tiger Falls is steep.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Chakrata from Delhi?', 'a' => 'About 330 km, 8 to 9 hours by road.'],
+            ['q' => 'Is Chakrata crowded?', 'a' => 'No, it is one of the quietest hill towns near Delhi.'],
+            ['q' => 'Can foreigners visit Chakrata?', 'a' => 'They need special permission as it is a cantonment.'],
+        ],
+    ],
+
+    'delhi-to-dhanaulti-road-trip-guide' => [
+        'route_page' => 'delhi-to-dhanaulti.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Dhanaulti', 'time' => 'Day 1', 'text' => 'Drive via Mussoorie.'],
+            ['title' => 'Sightseeing', 'time' => 'Day 2', 'text' => 'Surkanda Devi, Eco Park and Kanatal.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Tehri Lake, then back via Rishikesh.'],
+        ],
+        'stops' => [
+            ['name' => 'Mussoorie', 'note' => 'Mall Road stop.'],
+            ['name' => 'Kanatal', 'note' => 'Camps and forest walks.'],
+            ['name' => 'Chamba', 'note' => 'Apple orchards.'],
+        ],
+        'tips' => [
+            'Leave early on weekends to beat Mussoorie traffic.',
+            'Carry jackets even in April.',
+            'Tehri water sports depend on lake level.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Dhanaulti from Mussoorie?', 'a' => 'About 25 km, under an hour.'],
+            ['q' => 'Is Dhanaulti good for a family weekend?', 'a' => 'Yes, it is calm, green and close to Delhi.'],
+            ['q' => 'Does it snow in Dhanaulti?', 'a' => 'Often in January and February.'],
+        ],
+    ],
+
+    'delhi-to-almora-road-trip-guide' => [
+        'route_page' => 'delhi-to-almora.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Almora', 'time' => 'Day 1', 'text' => 'Drive to Almora; Mall Road walk.'],
+            ['title' => 'Temples', 'time' => 'Day 2', 'text' => 'Kasar Devi, Chitai and Bright End Corner.'],
+            ['title' => 'Jageshwar', 'time' => 'Day 3', 'text' => 'Jageshwar Dham and Vriddh Jageshwar.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Bhowali', 'note' => 'Fruit market.'],
+            ['name' => 'Kainchi Dham', 'note' => 'Neem Karoli Baba ashram on the way.'],
+            ['name' => 'Khairna', 'note' => 'Riverside tea stop.'],
+        ],
+        'tips' => [
+            'Old town lanes are pedestrian.',
+            'Buy bal mithai at Lala Bazaar.',
+            'Add Kausani or Binsar for a longer trip.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Almora from Delhi?', 'a' => 'About 370 km, 9 to 10 hours.'],
+            ['q' => 'Is Kainchi Dham on the way to Almora?', 'a' => 'Yes, it is on the Bhowali–Almora road.'],
+            ['q' => 'How far is Jageshwar from Almora?', 'a' => 'About 36 km.'],
+        ],
+    ],
+
+    'delhi-to-narkanda-road-trip-guide' => [
+        'route_page' => 'delhi-to-narkanda.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Shimla', 'time' => 'Day 1', 'text' => 'Drive to Shimla; Mall Road.'],
+            ['title' => 'To Narkanda', 'time' => 'Day 2', 'text' => 'Kufri on the way; evening in Narkanda.'],
+            ['title' => 'Hatu Peak', 'time' => 'Day 3', 'text' => 'Hatu Peak and the lake; skiing in season.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Kufri', 'note' => 'Mahasu Peak and snow play.'],
+            ['name' => 'Theog', 'note' => 'Apple town on the highway.'],
+            ['name' => 'Shimla', 'note' => 'Mall Road and the Ridge.'],
+        ],
+        'tips' => [
+            'After heavy snow, local 4x4s may be needed for a few days.',
+            'Drive in daylight in winter.',
+            'September is apple season.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Narkanda from Shimla?', 'a' => 'About 60 km, 2 hours.'],
+            ['q' => 'When does Narkanda get snow?', 'a' => 'Usually late December to February.'],
+            ['q' => 'Can beginners ski at Narkanda?', 'a' => 'Yes, there are beginner slopes and short courses in season.'],
+        ],
+    ],
+
+    'delhi-to-chail-road-trip-guide' => [
+        'route_page' => 'delhi-to-chail.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Chail', 'time' => 'Day 1', 'text' => 'Drive via Kandaghat.'],
+            ['title' => 'Chail', 'time' => 'Day 2', 'text' => 'Palace, cricket ground and Kali ka Tibba.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Back via Solan or Kasauli.'],
+        ],
+        'stops' => [
+            ['name' => 'Pinjore', 'note' => 'Mughal gardens near Kalka.'],
+            ['name' => 'Solan', 'note' => 'Shoolini Mata temple.'],
+            ['name' => 'Sadhupul', 'note' => 'Riverside picnic spot.'],
+        ],
+        'tips' => [
+            'The Kandaghat road is narrow.',
+            'Stay in the palace for the experience.',
+            'Combine with Shimla or Kasauli.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Chail from Shimla?', 'a' => 'About 45 km.'],
+            ['q' => 'What is special about Chail?', 'a' => 'Its palace and one of the world’s highest cricket grounds.'],
+            ['q' => 'Is Chail crowded?', 'a' => 'Much less than Shimla.'],
+        ],
+    ],
+
+    'delhi-to-tirthan-valley-road-trip-guide' => [
+        'route_page' => 'delhi-to-tirthan-valley.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Tirthan', 'time' => 'Day 1', 'text' => 'Long drive via Mandi.'],
+            ['title' => 'River day', 'time' => 'Day 2', 'text' => 'Village walks and the river.'],
+            ['title' => 'Jibhi', 'time' => 'Day 3', 'text' => 'Waterfall and Chehni Kothi.'],
+            ['title' => 'Jalori', 'time' => 'Day 4', 'text' => 'Jalori Pass and Serolsar Lake.'],
+            ['title' => 'Return', 'time' => 'Day 5', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Bilaspur', 'note' => 'Gobind Sagar views.'],
+            ['name' => 'Mandi', 'note' => 'Lunch and temples.'],
+            ['name' => 'Banjar', 'note' => 'Market for supplies.'],
+        ],
+        'tips' => [
+            'Jalori may close after snow.',
+            'Some stays need a footbridge walk.',
+            'Mobile signal is patchy.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Tirthan Valley from Delhi?', 'a' => 'About 490 km.'],
+            ['q' => 'Is Jalori Pass open in winter?', 'a' => 'It often closes after heavy snow.'],
+            ['q' => 'Tirthan or Jibhi?', 'a' => 'Both are close; Tirthan is by the river, Jibhi near Jalori.'],
+        ],
+    ],
+
+    'delhi-to-bir-biling-road-trip-guide' => [
+        'route_page' => 'delhi-to-bir-biling.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Bir', 'time' => 'Day 1', 'text' => 'Overnight or early drive.'],
+            ['title' => 'Fly', 'time' => 'Day 2', 'text' => 'Paragliding and the Tibetan colony.'],
+            ['title' => 'Valley', 'time' => 'Day 3', 'text' => 'Baijnath and Palampur.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Una', 'note' => 'Chintpurni temple nearby.'],
+            ['name' => 'Baijnath', 'note' => 'Old Shiva temple.'],
+            ['name' => 'Palampur', 'note' => 'Tea gardens.'],
+        ],
+        'tips' => [
+            'Fly only with registered operators.',
+            'Flying stops in the monsoon.',
+            'Keep a spare morning for wind.',
+        ],
+        'faqs' => [
+            ['q' => 'When is paragliding season in Bir?', 'a' => 'Mainly October–November and March–May.'],
+            ['q' => 'How far is Bir from Delhi?', 'a' => 'About 500 km.'],
+            ['q' => 'Is it safe for beginners?', 'a' => 'Tandem flights with certified pilots are made for beginners.'],
+        ],
+    ],
+
+    'delhi-to-spiti-valley-road-trip-guide' => [
+        'route_page' => 'delhi-to-spiti-valley.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Narkanda', 'time' => 'Day 1', 'text' => 'Via Shimla.'],
+            ['title' => 'Kinnaur', 'time' => 'Day 2–3', 'text' => 'Sangla or Kalpa, then Nako.'],
+            ['title' => 'Kaza', 'time' => 'Day 4–6', 'text' => 'Key, Kibber, Hikkim, Dhankar and Pin Valley.'],
+            ['title' => 'Return', 'time' => 'Day 7–9', 'text' => 'Via Chandratal and Manali, or back via Kinnaur.'],
+        ],
+        'stops' => [
+            ['name' => 'Kalpa', 'note' => 'Kinner Kailash views.'],
+            ['name' => 'Nako', 'note' => 'Lake village.'],
+            ['name' => 'Tabo', 'note' => 'Thousand-year-old monastery.'],
+        ],
+        'tips' => [
+            'Go slowly and drink water to avoid altitude sickness.',
+            'Kunzum opens only in summer.',
+            'Carry cash and medicines.',
+        ],
+        'faqs' => [
+            ['q' => 'How many days for Spiti from Delhi?', 'a' => 'At least 8 to 9 days.'],
+            ['q' => 'Can an Innova Crysta go to Spiti?', 'a' => 'Yes, with an experienced mountain driver.'],
+            ['q' => 'Best time for Spiti?', 'a' => 'June to September.'],
+        ],
+    ],
+
+    'delhi-to-kalpa-road-trip-guide' => [
+        'route_page' => 'delhi-to-kalpa.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Narkanda', 'time' => 'Day 1', 'text' => 'Via Shimla.'],
+            ['title' => 'To Sangla', 'time' => 'Day 2', 'text' => 'Via Rampur.'],
+            ['title' => 'Chitkul', 'time' => 'Day 3', 'text' => 'Chitkul and Sangla.'],
+            ['title' => 'Kalpa', 'time' => 'Day 4', 'text' => 'Roghi and sunset.'],
+            ['title' => 'Return', 'time' => 'Day 5–6', 'text' => 'Back via Shimla.'],
+        ],
+        'stops' => [
+            ['name' => 'Rampur Bushahr', 'note' => 'Padam Palace.'],
+            ['name' => 'Sarahan', 'note' => 'Bhimakali temple.'],
+            ['name' => 'Reckong Peo', 'note' => 'Fuel and market.'],
+        ],
+        'tips' => [
+            'Drive only in daylight.',
+            'Carry ID for checks.',
+            'September is apple season.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Kalpa from Delhi?', 'a' => 'About 600 km.'],
+            ['q' => 'Is Chitkul near Kalpa?', 'a' => 'About 60 km via Sangla.'],
+            ['q' => 'Best time for Kinnaur?', 'a' => 'April–June and September–October.'],
+        ],
+    ],
+
+    'delhi-to-barog-road-trip-guide' => [
+        'route_page' => 'delhi-to-barog.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Barog', 'time' => 'Day 1', 'text' => 'Drive and walk to Barog station.'],
+            ['title' => 'Return', 'time' => 'Day 2', 'text' => 'Dagshai and Solan, back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Murthal', 'note' => 'Paratha breakfast.'],
+            ['name' => 'Pinjore', 'note' => 'Gardens near Kalka.'],
+            ['name' => 'Dharampur', 'note' => 'Turn-off for Kasauli.'],
+        ],
+        'tips' => [
+            'Check toy train timings.',
+            'Avoid Sunday evening traffic.',
+            'Good first hill trip with kids.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Barog from Delhi?', 'a' => 'About 310 km.'],
+            ['q' => 'What is Barog famous for?', 'a' => 'Its railway tunnel on the Kalka–Shimla line.'],
+            ['q' => 'Is Barog good for two days?', 'a' => 'Yes, it is an easy short trip.'],
+        ],
+    ],
+
+    'delhi-to-patnitop-road-trip-guide' => [
+        'route_page' => 'delhi-to-patnitop.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Katra', 'time' => 'Day 1', 'text' => 'Drive to Katra.'],
+            ['title' => 'Darshan', 'time' => 'Day 2', 'text' => 'Vaishno Devi.'],
+            ['title' => 'Patnitop', 'time' => 'Day 3–4', 'text' => 'Nathatop and Sanasar.'],
+            ['title' => 'Return', 'time' => 'Day 5–6', 'text' => 'Back via Jammu.'],
+        ],
+        'stops' => [
+            ['name' => 'Ludhiana', 'note' => 'Lunch stop.'],
+            ['name' => 'Pathankot', 'note' => 'Gateway to J&K.'],
+            ['name' => 'Kud', 'note' => 'Patisa sweets.'],
+        ],
+        'tips' => [
+            'Carry ID for J&K checks.',
+            'Use the old road up from Chenani.',
+            'Snow may need local vehicles.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Patnitop from Katra?', 'a' => 'About 3 hours.'],
+            ['q' => 'When does it snow?', 'a' => 'December to February.'],
+            ['q' => 'Can we combine with Vaishno Devi?', 'a' => 'Yes, most families do.'],
+        ],
+    ],
+
+    'delhi-to-pahalgam-road-trip-guide' => [
+        'route_page' => 'delhi-to-pahalgam.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Jammu', 'time' => 'Day 1', 'text' => 'Drive to Jammu.'],
+            ['title' => 'To Pahalgam', 'time' => 'Day 2', 'text' => 'Via Banihal tunnel.'],
+            ['title' => 'Valleys', 'time' => 'Day 3–4', 'text' => 'Betaab, Aru, Baisaran.'],
+            ['title' => 'Srinagar', 'time' => 'Day 5', 'text' => 'Optional day trip.'],
+            ['title' => 'Return', 'time' => 'Day 6–7', 'text' => 'Back via Jammu.'],
+        ],
+        'stops' => [
+            ['name' => 'Patnitop', 'note' => 'Pine forests.'],
+            ['name' => 'Qazigund', 'note' => 'First view of the valley.'],
+            ['name' => 'Anantnag', 'note' => 'Martand Sun Temple nearby.'],
+        ],
+        'tips' => [
+            'Outside vehicles cannot enter Betaab, Aru and Chandanwari.',
+            'Keep a spare day for highway closures.',
+            'Carry ID.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Pahalgam from Delhi?', 'a' => 'About 900 km.'],
+            ['q' => 'Can our Innova go to Betaab Valley?', 'a' => 'No, local union cabs are used.'],
+            ['q' => 'Best time to visit?', 'a' => 'April to October.'],
+        ],
+    ],
+
+    'delhi-to-tehri-garhwal-road-trip-guide' => [
+        'route_page' => 'delhi-to-tehri-garhwal.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Tehri', 'time' => 'Day 1', 'text' => 'Drive via Rishikesh.'],
+            ['title' => 'Lake', 'time' => 'Day 2', 'text' => 'Water sports and Kanatal.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Back via Mussoorie.'],
+        ],
+        'stops' => [
+            ['name' => 'Rishikesh', 'note' => 'Ganga aarti.'],
+            ['name' => 'Chamba', 'note' => 'Orchards.'],
+            ['name' => 'Kanatal', 'note' => 'Camps.'],
+        ],
+        'tips' => [
+            'Wear life jackets.',
+            'Check water sports timings.',
+            'Lake levels vary by season.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Tehri from Delhi?', 'a' => 'About 320 km.'],
+            ['q' => 'What can we do at Tehri Lake?', 'a' => 'Jet skis, boats, kayaking and lake camps.'],
+            ['q' => 'Best time?', 'a' => 'October to June.'],
+        ],
+    ],
+
+    'delhi-to-kullu-road-trip-guide' => [
+        'route_page' => 'delhi-to-kullu.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Kullu', 'time' => 'Day 1', 'text' => 'Long drive via Mandi.'],
+            ['title' => 'Kullu', 'time' => 'Day 2', 'text' => 'Rafting and shawl shops.'],
+            ['title' => 'Bijli Mahadev', 'time' => 'Day 3', 'text' => 'Temple trek.'],
+            ['title' => 'Manikaran', 'time' => 'Day 4', 'text' => 'Hot springs.'],
+            ['title' => 'Return', 'time' => 'Day 5', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Bilaspur', 'note' => 'Gobind Sagar.'],
+            ['name' => 'Mandi', 'note' => 'Temple town.'],
+            ['name' => 'Bhuntar', 'note' => 'Airport town.'],
+        ],
+        'tips' => [
+            'Rafting closes in the monsoon.',
+            'Book early for Dussehra.',
+            'Combine with Manali.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Kullu from Delhi?', 'a' => 'About 510 km.'],
+            ['q' => 'When is Kullu Dussehra?', 'a' => 'In October.'],
+            ['q' => 'How far is Manali from Kullu?', 'a' => 'About 40 km.'],
+        ],
+    ],
+
+    'delhi-to-naldehra-road-trip-guide' => [
+        'route_page' => 'delhi-to-naldehra.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Naldehra', 'time' => 'Day 1', 'text' => 'Drive via Shimla.'],
+            ['title' => 'Explore', 'time' => 'Day 2', 'text' => 'Golf course and Tattapani.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Shimla Mall Road, then Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Shimla', 'note' => 'Mall Road.'],
+            ['name' => 'Mashobra', 'note' => 'Forest walks.'],
+            ['name' => 'Tattapani', 'note' => 'Hot springs.'],
+        ],
+        'tips' => [
+            'Fix pony rates first.',
+            'Leave early to avoid Shimla traffic.',
+            'Carry swimwear for Tattapani.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Naldehra from Shimla?', 'a' => 'About 22 km.'],
+            ['q' => 'What is Naldehra known for?', 'a' => 'Its old golf course in a deodar forest.'],
+            ['q' => 'Are there hot springs nearby?', 'a' => 'Yes, at Tattapani.'],
+        ],
+    ],
+
+    'delhi-to-chamba-hp-road-trip-guide' => [
+        'route_page' => 'delhi-to-chamba-hp.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Dalhousie', 'time' => 'Day 1', 'text' => 'Long drive via Pathankot.'],
+            ['title' => 'Khajjiar', 'time' => 'Day 2', 'text' => 'Meadow and lake.'],
+            ['title' => 'Chamba', 'time' => 'Day 3', 'text' => 'Temples and museum.'],
+            ['title' => 'Return', 'time' => 'Day 4–5', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Pathankot', 'note' => 'Gateway town.'],
+            ['name' => 'Banikhet', 'note' => 'Turn-off for Dalhousie.'],
+            ['name' => 'Khajjiar', 'note' => 'Mini Switzerland.'],
+        ],
+        'tips' => [
+            'Roads are slow after Banikhet.',
+            'Buy Chamba rumals and chappals.',
+            'Minjar fair is in July–August.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Chamba from Dalhousie?', 'a' => 'About 50 km.'],
+            ['q' => 'What is Chamba famous for?', 'a' => 'Old temples, the Chaugan and Pahari art.'],
+            ['q' => 'Is Khajjiar on the way?', 'a' => 'Yes, between Dalhousie and Chamba.'],
+        ],
+    ],
+
+    'delhi-to-hemkunt-sahib-road-trip-guide' => [
+        'route_page' => 'delhi-to-hemkunt-sahib.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Rishikesh', 'time' => 'Day 1', 'text' => 'First halt.'],
+            ['title' => 'Govindghat', 'time' => 'Day 2', 'text' => 'Drive via Joshimath.'],
+            ['title' => 'Ghangaria', 'time' => 'Day 3', 'text' => 'Trek from Pulna.'],
+            ['title' => 'Hemkunt Sahib', 'time' => 'Day 4', 'text' => 'Darshan and back to Ghangaria.'],
+            ['title' => 'Valley of Flowers / down', 'time' => 'Day 5–6', 'text' => 'Optional valley, then trek down.'],
+            ['title' => 'Return', 'time' => 'Day 7', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Rishikesh', 'note' => 'Aarti and rest.'],
+            ['name' => 'Rudraprayag', 'note' => 'River confluence.'],
+            ['name' => 'Joshimath', 'note' => 'Last big town.'],
+        ],
+        'tips' => [
+            'Register for the yatra and carry ID.',
+            'Helicopter is weather dependent.',
+            'Return from the lake by early afternoon.',
+        ],
+        'faqs' => [
+            ['q' => 'When does Hemkunt Sahib open?', 'a' => 'Usually from late May or June to early October.'],
+            ['q' => 'Can vehicles go to Ghangaria?', 'a' => 'No, it is reached on foot, pony or helicopter.'],
+            ['q' => 'How long is the trek?', 'a' => 'About 16 km over two days.'],
+        ],
+    ],
+
+    'delhi-to-gangotri-road-trip-guide' => [
+        'route_page' => 'delhi-to-gangotri.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Uttarkashi', 'time' => 'Day 1–2', 'text' => 'Via Rishikesh.'],
+            ['title' => 'Gangotri', 'time' => 'Day 3', 'text' => 'Darshan and Harsil.'],
+            ['title' => 'Return', 'time' => 'Day 4–5', 'text' => 'Back via Rishikesh.'],
+        ],
+        'stops' => [
+            ['name' => 'Rishikesh', 'note' => 'Last big stop.'],
+            ['name' => 'Chamba', 'note' => 'Hill town.'],
+            ['name' => 'Harsil', 'note' => 'Orchards.'],
+        ],
+        'tips' => [
+            'Register before travel.',
+            'Avoid July–August.',
+            'Keep warm clothes.',
+        ],
+        'faqs' => [
+            ['q' => 'Is there a trek at Gangotri?', 'a' => 'No, the temple is by the road.'],
+            ['q' => 'When is Gangotri open?', 'a' => 'From Akshaya Tritiya to around Diwali.'],
+            ['q' => 'How far is Gangotri from Delhi?', 'a' => 'About 480 km.'],
+        ],
+    ],
+
+    'delhi-to-yamunotri-road-trip-guide' => [
+        'route_page' => 'delhi-to-yamunotri.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Barkot', 'time' => 'Day 1', 'text' => 'Drive via Dehradun.'],
+            ['title' => 'Yamunotri', 'time' => 'Day 2', 'text' => 'Trek and darshan.'],
+            ['title' => 'Return', 'time' => 'Day 3–4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Dehradun', 'note' => 'Breakfast.'],
+            ['name' => 'Mussoorie', 'note' => 'Scenic route.'],
+            ['name' => 'Barkot', 'note' => 'Base town.'],
+        ],
+        'tips' => [
+            'Ponies and palkis are available.',
+            'Register before travel.',
+            'Start the trek early.',
+        ],
+        'faqs' => [
+            ['q' => 'How long is the Yamunotri trek?', 'a' => 'About 6 km from Janki Chatti.'],
+            ['q' => 'Where to stay?', 'a' => 'Barkot or Janki Chatti.'],
+            ['q' => 'Is Yamunotri open all year?', 'a' => 'No, from about April/May to Diwali.'],
+        ],
+    ],
+
+    'delhi-to-naina-devi-road-trip-guide' => [
+        'route_page' => 'delhi-to-naina-devi.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Naina Devi', 'time' => 'Day 1', 'text' => 'Drive and evening darshan.'],
+            ['title' => 'Return', 'time' => 'Day 2', 'text' => 'Anandpur Sahib, then Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Ropar', 'note' => 'Sutlej crossing.'],
+            ['name' => 'Kiratpur Sahib', 'note' => 'Gurdwara.'],
+            ['name' => 'Anandpur Sahib', 'note' => 'Takht.'],
+        ],
+        'tips' => [
+            'Use the ropeway for elders.',
+            'Navratri is very crowded.',
+            'Leave early on Sundays.',
+        ],
+        'faqs' => [
+            ['q' => 'Is there a ropeway at Naina Devi?', 'a' => 'Yes.'],
+            ['q' => 'How far is Anandpur Sahib?', 'a' => 'About 20 km.'],
+            ['q' => 'Best time?', 'a' => 'All year; Navratri is busiest.'],
+        ],
+    ],
+
+    'delhi-to-salasar-road-trip-guide' => [
+        'route_page' => 'delhi-to-salasar.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Khatu', 'time' => 'Day 1', 'text' => 'Khatu Shyam darshan.'],
+            ['title' => 'Salasar', 'time' => 'Day 2', 'text' => 'Darshan and return.'],
+        ],
+        'stops' => [
+            ['name' => 'Rewari', 'note' => 'Highway stop.'],
+            ['name' => 'Jhunjhunu', 'note' => 'Rani Sati temple.'],
+            ['name' => 'Sikar', 'note' => 'Town on the way.'],
+        ],
+        'tips' => [
+            'Tuesdays and Saturdays are busy.',
+            'Book stays for Purnima.',
+            'Summer afternoons are hot.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Salasar from Khatu Shyam?', 'a' => 'About 100 km.'],
+            ['q' => 'When are the fairs?', 'a' => 'Chaitra and Ashwin Purnima.'],
+            ['q' => 'How far from Delhi?', 'a' => 'About 330 km.'],
+        ],
+    ],
+
+    'delhi-to-nathdwara-road-trip-guide' => [
+        'route_page' => 'delhi-to-nathdwara.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Nathdwara', 'time' => 'Day 1', 'text' => 'Drive.'],
+            ['title' => 'Darshan', 'time' => 'Day 2', 'text' => 'Mangla darshan, statue, Eklingji.'],
+            ['title' => 'Udaipur', 'time' => 'Day 3', 'text' => 'Lakes and palace.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Jaipur', 'note' => 'Lunch.'],
+            ['name' => 'Ajmer', 'note' => 'Dargah.'],
+            ['name' => 'Bhilwara', 'note' => 'Highway town.'],
+        ],
+        'tips' => [
+            'Phones not allowed in the haveli.',
+            'Darshans are short slots.',
+            'Buy pichwai art.',
+        ],
+        'faqs' => [
+            ['q' => 'How many darshans at Shrinathji?', 'a' => 'Eight a day.'],
+            ['q' => 'How far is Udaipur?', 'a' => 'About 50 km.'],
+            ['q' => 'Best time?', 'a' => 'September to March.'],
+        ],
+    ],
+
+    'delhi-to-govardhan-road-trip-guide' => [
+        'route_page' => 'delhi-to-govardhan.php',
+        'itinerary' => [
+            ['title' => 'Evening', 'time' => 'Night', 'text' => 'Leave Delhi after work.'],
+            ['title' => 'Parikrama', 'time' => 'Night', 'text' => 'Walk 21 km.'],
+            ['title' => 'Morning', 'time' => 'Next day', 'text' => 'Rest, Barsana or Vrindavan, back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Mathura', 'note' => 'Janmabhoomi.'],
+            ['name' => 'Radha Kund', 'note' => 'Holy pond.'],
+            ['name' => 'Barsana', 'note' => 'Radha Rani temple.'],
+        ],
+        'tips' => [
+            'Carry water and a torch.',
+            'E-rickshaws help elders.',
+            'Mudiya Purnima crowds are huge.',
+        ],
+        'faqs' => [
+            ['q' => 'How long is the parikrama?', 'a' => 'About 21 km.'],
+            ['q' => 'Can elders do it?', 'a' => 'Yes, with e-rickshaws.'],
+            ['q' => 'How far from Delhi?', 'a' => 'About 160 km.'],
+        ],
+    ],
+
+    'delhi-to-chitrakoot-road-trip-guide' => [
+        'route_page' => 'delhi-to-chitrakoot.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Chitrakoot', 'time' => 'Day 1', 'text' => 'Drive.'],
+            ['title' => 'Parikrama', 'time' => 'Day 2', 'text' => 'Kamadgiri and Ramghat.'],
+            ['title' => 'Caves', 'time' => 'Day 3', 'text' => 'Gupt Godavari and ashram.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back or to Prayagraj.'],
+        ],
+        'stops' => [
+            ['name' => 'Kanpur', 'note' => 'Lunch.'],
+            ['name' => 'Banda', 'note' => 'Town on the way.'],
+            ['name' => 'Karwi', 'note' => 'Rail town near Chitrakoot.'],
+        ],
+        'tips' => [
+            'Wear sandals in the caves.',
+            'Amavasya is crowded.',
+            'Ropeway at Hanuman Dhara.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 640 km.'],
+            ['q' => 'What is Kamadgiri?', 'a' => 'A sacred hill with a 5 km parikrama.'],
+            ['q' => 'How far is Prayagraj?', 'a' => 'About 125 km.'],
+        ],
+    ],
+
+    'delhi-to-naimisaradya-road-trip-guide' => [
+        'route_page' => 'delhi-to-naimisaradya.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Naimisharanya', 'time' => 'Day 1', 'text' => 'Drive.'],
+            ['title' => 'Darshan', 'time' => 'Day 2', 'text' => 'Snan and temples.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Back or via Lucknow.'],
+        ],
+        'stops' => [
+            ['name' => 'Bareilly', 'note' => 'Highway stop.'],
+            ['name' => 'Sitapur', 'note' => 'Nearest town.'],
+            ['name' => 'Misrikh', 'note' => 'Dadhichi Kund.'],
+        ],
+        'tips' => [
+            'Stays are simple ashrams.',
+            'Amavasya is busy.',
+            'Carry clothes for the snan.',
+        ],
+        'faqs' => [
+            ['q' => 'What is Chakra Tirth?', 'a' => 'A sacred circular pool for a holy dip.'],
+            ['q' => 'How far from Lucknow?', 'a' => 'About 95 km.'],
+            ['q' => 'Best time?', 'a' => 'October to March.'],
+        ],
+    ],
+
+    'delhi-to-garh-mukteshwar-road-trip-guide' => [
+        'route_page' => 'delhi-to-garh-mukteshwar.php',
+        'itinerary' => [
+            ['title' => 'Morning', 'time' => 'Day 1', 'text' => 'Drive and snan.'],
+            ['title' => 'Midday', 'time' => 'Day 1', 'text' => 'Temples and lunch.'],
+            ['title' => 'Afternoon', 'time' => 'Day 1', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Hapur', 'note' => 'Town stop.'],
+            ['name' => 'Highway dhabas', 'note' => 'Food.'],
+            ['name' => 'Brajghat', 'note' => 'Main ghats.'],
+        ],
+        'tips' => [
+            'Bathe in railed areas.',
+            'Expect diversions at the mela.',
+            'Carry towels.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 100 km.'],
+            ['q' => 'When is the mela?', 'a' => 'Around Kartik Purnima in November.'],
+            ['q' => 'Is Brajghat the same place?', 'a' => 'It is the main ghat area of Garh Mukteshwar.'],
+        ],
+    ],
+
+    'delhi-to-ramdevra-road-trip-guide' => [
+        'route_page' => 'delhi-to-ramdevra.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Bikaner', 'time' => 'Day 1', 'text' => 'Drive.'],
+            ['title' => 'Ramdevra', 'time' => 'Day 2', 'text' => 'Darshan.'],
+            ['title' => 'Jaisalmer', 'time' => 'Day 3–4', 'text' => 'Fort and dunes.'],
+            ['title' => 'Return', 'time' => 'Day 5', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Bikaner', 'note' => 'Bhujia.'],
+            ['name' => 'Phalodi', 'note' => 'Desert town.'],
+            ['name' => 'Pokhran', 'note' => 'Fort.'],
+        ],
+        'tips' => [
+            'Book early for the mela.',
+            'Carry water and caps.',
+            'Break the drive both ways.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 720 km.'],
+            ['q' => 'When is the mela?', 'a' => 'Bhadrapad, August–September.'],
+            ['q' => 'How far is Jaisalmer?', 'a' => 'About 125 km.'],
+        ],
+    ],
+
+    'delhi-to-paonta-sahib-himachal-pradesh-road-trip-guide' => [
+        'route_page' => 'delhi-to-paonta-sahib-himachal-pradesh.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Paonta', 'time' => 'Day 1', 'text' => 'Drive and darshan.'],
+            ['title' => 'Renuka Ji', 'time' => 'Day 2', 'text' => 'Lake, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Karnal', 'note' => 'Highway stop.'],
+            ['name' => 'Yamunanagar', 'note' => 'Town.'],
+            ['name' => 'Nahan', 'note' => 'Hill town.'],
+        ],
+        'tips' => [
+            'Cover heads at the gurdwara.',
+            'Renuka road is narrow.',
+            'Renuka fair is in November.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 270 km.'],
+            ['q' => 'How far is Renuka Ji?', 'a' => 'About 45 km.'],
+            ['q' => 'Best time?', 'a' => 'All year.'],
+        ],
+    ],
+
+    'delhi-to-anandpur-sahib-road-trip-guide' => [
+        'route_page' => 'delhi-to-anandpur-sahib.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Anandpur', 'time' => 'Day 1', 'text' => 'Drive and darshan.'],
+            ['title' => 'Museum', 'time' => 'Day 2', 'text' => 'Virasat-e-Khalsa, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Ambala', 'note' => 'Highway stop.'],
+            ['name' => 'Ropar', 'note' => 'Sutlej.'],
+            ['name' => 'Kiratpur', 'note' => 'Gurdwara.'],
+        ],
+        'tips' => [
+            'Plan 2–3 hours for the museum.',
+            'Hola Mohalla is crowded.',
+            'Cover heads.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 330 km.'],
+            ['q' => 'When is Hola Mohalla?', 'a' => 'The day after Holi.'],
+            ['q' => 'Is the museum open daily?', 'a' => 'Usually closed on Mondays.'],
+        ],
+    ],
+
+    'delhi-to-mathura-road-trip-guide' => [
+        'route_page' => 'delhi-to-mathura.php',
+        'itinerary' => [
+            ['title' => 'Morning', 'time' => 'Day 1', 'text' => 'Drive and Janmabhoomi.'],
+            ['title' => 'Afternoon', 'time' => 'Day 1', 'text' => 'Dwarkadhish and Vrindavan.'],
+            ['title' => 'Evening', 'time' => 'Day 1', 'text' => 'Vishram Ghat aarti, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Kosi', 'note' => 'Highway town.'],
+            ['name' => 'Vrindavan', 'note' => 'Banke Bihari.'],
+            ['name' => 'Gokul', 'note' => 'Nand Bhawan.'],
+        ],
+        'tips' => [
+            'No phones in Janmabhoomi.',
+            'Use e-rickshaws in old lanes.',
+            'Buy Mathura pedas.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 180 km.'],
+            ['q' => 'Can we do Mathura and Vrindavan in a day?', 'a' => 'Yes, with an early start.'],
+            ['q' => 'Best festival?', 'a' => 'Janmashtami and Holi.'],
+        ],
+    ],
+
+    'delhi-to-barsana-road-trip-guide' => [
+        'route_page' => 'delhi-to-barsana.php',
+        'itinerary' => [
+            ['title' => 'Morning', 'time' => 'Day 1', 'text' => 'Drive and darshan.'],
+            ['title' => 'Afternoon', 'time' => 'Day 1', 'text' => 'Nandgaon and Kirti Mandir.'],
+            ['title' => 'Evening', 'time' => 'Day 1', 'text' => 'Vrindavan, then Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Palwal', 'note' => 'Highway.'],
+            ['name' => 'Kosi Kalan', 'note' => 'Turn-off.'],
+            ['name' => 'Govardhan', 'note' => 'Nearby.'],
+        ],
+        'tips' => [
+            'Lathmar Holi is very crowded.',
+            'Use the ropeway for elders.',
+            'Combine with Govardhan.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 125 km.'],
+            ['q' => 'When is Lathmar Holi?', 'a' => 'About a week before Holi.'],
+            ['q' => 'Is there a ropeway?', 'a' => 'Yes.'],
+        ],
+    ],
+
+    'delhi-to-devprayag-road-trip-guide' => [
+        'route_page' => 'delhi-to-devprayag.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Rishikesh', 'time' => 'Day 1', 'text' => 'Aarti.'],
+            ['title' => 'Devprayag', 'time' => 'Day 2', 'text' => 'Sangam and temple.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Haridwar', 'note' => 'Har Ki Pauri.'],
+            ['name' => 'Rishikesh', 'note' => 'Laxman Jhula.'],
+            ['name' => 'Byasi', 'note' => 'River camps.'],
+        ],
+        'tips' => [
+            'Steps to the sangam are steep.',
+            'Start early.',
+            'Avoid heavy rain days.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Devprayag from Rishikesh?', 'a' => 'About 70 km.'],
+            ['q' => 'Why is Devprayag holy?', 'a' => 'The Ganga begins here at the river meeting.'],
+            ['q' => 'Best time?', 'a' => 'All year except heavy monsoon.'],
+        ],
+    ],
+
+    'delhi-to-udaipur-road-trip-guide' => [
+        'route_page' => 'delhi-to-udaipur.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Udaipur', 'time' => 'Day 1', 'text' => 'Drive; evening at the lake.'],
+            ['title' => 'City', 'time' => 'Day 2', 'text' => 'City Palace, boat ride, Ambrai Ghat.'],
+            ['title' => 'Lakes', 'time' => 'Day 3', 'text' => 'Fateh Sagar, gardens, Sajjangarh.'],
+            ['title' => 'Day trip', 'time' => 'Day 4', 'text' => 'Kumbhalgarh and Ranakpur.'],
+            ['title' => 'Return', 'time' => 'Day 5', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Jaipur', 'note' => 'Lunch or a night.'],
+            ['name' => 'Ajmer', 'note' => 'Dargah.'],
+            ['name' => 'Nathdwara', 'note' => 'Shrinathji, 50 km before Udaipur.'],
+        ],
+        'tips' => [
+            'Old city lanes are narrow.',
+            'Book lake-view stays early.',
+            'Carry light woollens in winter.',
+        ],
+        'faqs' => [
+            ['q' => 'How far is Udaipur from Delhi?', 'a' => 'About 660 km by road.'],
+            ['q' => 'How many days for Udaipur?', 'a' => 'Five days is comfortable.'],
+            ['q' => 'Can we add Nathdwara?', 'a' => 'Yes, it is on the way.'],
+        ],
+    ],
+
+    'delhi-to-mandawa-road-trip-guide' => [
+        'route_page' => 'delhi-to-mandawa.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Mandawa', 'time' => 'Day 1', 'text' => 'Drive and haveli walk.'],
+            ['title' => 'Nawalgarh', 'time' => 'Day 2', 'text' => 'Museum, Fatehpur, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Rewari', 'note' => 'Highway.'],
+            ['name' => 'Jhunjhunu', 'note' => 'Rani Sati temple.'],
+            ['name' => 'Nawalgarh', 'note' => 'Havelis.'],
+        ],
+        'tips' => [
+            'Go with a local guide.',
+            'Small entry fees apply.',
+            'Combine with Salasar or Khatu.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 260 km.'],
+            ['q' => 'What is Shekhawati known for?', 'a' => 'Painted havelis.'],
+            ['q' => 'Good for a weekend?', 'a' => 'Yes.'],
+        ],
+    ],
+
+    'delhi-to-bundi-road-trip-guide' => [
+        'route_page' => 'delhi-to-bundi.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Bundi', 'time' => 'Day 1', 'text' => 'Drive.'],
+            ['title' => 'Bundi', 'time' => 'Day 2', 'text' => 'Palace, fort, stepwells.'],
+            ['title' => 'Kota', 'time' => 'Day 3', 'text' => 'Riverfront and palace.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Jaipur', 'note' => 'Lunch.'],
+            ['name' => 'Tonk', 'note' => 'Sunehri Kothi.'],
+            ['name' => 'Kota', 'note' => 'Chambal riverfront.'],
+        ],
+        'tips' => [
+            'Monkeys at Taragarh.',
+            'Park outside the old town.',
+            'Bundi Utsav is in November.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 470 km.'],
+            ['q' => 'How far is Kota?', 'a' => 'About 40 km.'],
+            ['q' => 'What is Bundi famous for?', 'a' => 'Stepwells and murals.'],
+        ],
+    ],
+
+    'delhi-to-kota-road-trip-guide' => [
+        'route_page' => 'delhi-to-kota.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Kota', 'time' => 'Day 1', 'text' => 'Drive; evening riverfront.'],
+            ['title' => 'Kota', 'time' => 'Day 2', 'text' => 'Palace, parks, gorge.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Via Bundi.'],
+        ],
+        'stops' => [
+            ['name' => 'Expressway stops', 'note' => 'Food plazas.'],
+            ['name' => 'Bundi', 'note' => 'Stepwells.'],
+            ['name' => 'Kishore Sagar', 'note' => 'Lake in the city.'],
+        ],
+        'tips' => [
+            'Riverfront has timings and tickets.',
+            'Combine with Bundi.',
+            'Evenings are best on the river.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 500 km.'],
+            ['q' => 'Best place in Kota?', 'a' => 'The Chambal Riverfront.'],
+            ['q' => 'Can we add Bundi?', 'a' => 'Yes, it is 40 km away.'],
+        ],
+    ],
+
+    'delhi-to-bhangarh-road-trip-guide' => [
+        'route_page' => 'delhi-to-bhangarh.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Sariska', 'time' => 'Day 1', 'text' => 'Drive and safari.'],
+            ['title' => 'Bhangarh', 'time' => 'Day 2', 'text' => 'Fort, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Alwar', 'note' => 'Kalakand.'],
+            ['name' => 'Sariska', 'note' => 'Tiger reserve.'],
+            ['name' => 'Thanagazi', 'note' => 'Village on the way.'],
+        ],
+        'tips' => [
+            'Entry only in daylight.',
+            'Wear walking shoes.',
+            'Book safaris online.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 240 km.'],
+            ['q' => 'Is it open at night?', 'a' => 'No.'],
+            ['q' => 'Can we add Sariska?', 'a' => 'Yes.'],
+        ],
+    ],
+
+    'delhi-to-orchha-road-trip-guide' => [
+        'route_page' => 'delhi-to-orchha.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Orchha', 'time' => 'Day 1', 'text' => 'Drive; evening aarti.'],
+            ['title' => 'Orchha', 'time' => 'Day 2', 'text' => 'Palaces and cenotaphs.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Via Jhansi Fort.'],
+        ],
+        'stops' => [
+            ['name' => 'Agra', 'note' => 'Taj.'],
+            ['name' => 'Gwalior', 'note' => 'Fort.'],
+            ['name' => 'Jhansi', 'note' => 'Rani’s fort.'],
+        ],
+        'tips' => [
+            'Temple closes in the afternoon.',
+            'Stay for the sound show.',
+            'Combine with Khajuraho.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 440 km.'],
+            ['q' => 'Why is Ram Raja temple special?', 'a' => 'Ram is worshipped as a king.'],
+            ['q' => 'How far from Jhansi?', 'a' => '16 km.'],
+        ],
+    ],
+
+    'delhi-to-gwalior-road-trip-guide' => [
+        'route_page' => 'delhi-to-gwalior.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Gwalior', 'time' => 'Day 1', 'text' => 'Drive; palace and sound show.'],
+            ['title' => 'Fort', 'time' => 'Day 2', 'text' => 'Fort, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Agra', 'note' => 'Taj.'],
+            ['name' => 'Morena', 'note' => 'Gajak.'],
+            ['name' => 'Dholpur', 'note' => 'Chambal crossing.'],
+        ],
+        'tips' => [
+            'Vehicles can drive up to the fort.',
+            'Check the museum closing day.',
+            'December has a music festival.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 330 km.'],
+            ['q' => 'Famous for?', 'a' => 'Fort and Jai Vilas Palace.'],
+            ['q' => 'Add Agra?', 'a' => 'Yes.'],
+        ],
+    ],
+
+    'delhi-to-fatehpur-sikri-road-trip-guide' => [
+        'route_page' => 'delhi-to-fatehpur-sikri.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Agra', 'time' => 'Day 1', 'text' => 'Taj and Agra Fort.'],
+            ['title' => 'Fatehpur Sikri', 'time' => 'Day 2', 'text' => 'Then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Agra', 'note' => 'Petha.'],
+            ['name' => 'Mathura', 'note' => 'On the way.'],
+            ['name' => 'Bharatpur', 'note' => 'Bird park nearby.'],
+        ],
+        'tips' => [
+            'Hire an approved guide.',
+            'Shuttles go up from the parking.',
+            'Mornings are cooler.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Agra?', 'a' => '37 km.'],
+            ['q' => 'Is it a UNESCO site?', 'a' => 'Yes.'],
+            ['q' => 'Can we do it with Agra?', 'a' => 'Yes.'],
+        ],
+    ],
+
+    'delhi-to-alwar-road-trip-guide' => [
+        'route_page' => 'delhi-to-alwar.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Alwar', 'time' => 'Day 1', 'text' => 'Palace and lake.'],
+            ['title' => 'Sariska', 'time' => 'Day 2', 'text' => 'Safari, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Sohna', 'note' => 'Hot springs town.'],
+            ['name' => 'Nuh', 'note' => 'Highway.'],
+            ['name' => 'Siliserh', 'note' => 'Lake palace.'],
+        ],
+        'tips' => [
+            'Check Bala Qila timings.',
+            'Buy Alwar kalakand.',
+            'Combine with Bhangarh.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 165 km.'],
+            ['q' => 'Best place in Alwar?', 'a' => 'Siliserh Lake and the City Palace.'],
+            ['q' => 'Add Sariska?', 'a' => 'Yes.'],
+        ],
+    ],
+
+    'delhi-to-wagah-border-road-trip-guide' => [
+        'route_page' => 'delhi-to-wagah-border.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Amritsar', 'time' => 'Day 1', 'text' => 'Drive; night at the Golden Temple.'],
+            ['title' => 'Wagah', 'time' => 'Day 2', 'text' => 'City sights, then the ceremony.'],
+            ['title' => 'Return', 'time' => 'Day 3', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Murthal', 'note' => 'Parathas.'],
+            ['name' => 'Ludhiana', 'note' => 'Lunch.'],
+            ['name' => 'Jalandhar', 'note' => 'Highway.'],
+        ],
+        'tips' => [
+            'No bags allowed.',
+            'Carry ID.',
+            'Walk the last 1 km from parking.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Amritsar?', 'a' => 'About 30 km.'],
+            ['q' => 'What time is the ceremony?', 'a' => 'Late afternoon, around 4:15–5:15 pm.'],
+            ['q' => 'Entry fee?', 'a' => 'Free.'],
+        ],
+    ],
+
+    'delhi-to-ranakpur-road-trip-guide' => [
+        'route_page' => 'delhi-to-ranakpur.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Udaipur', 'time' => 'Day 1–2', 'text' => 'Drive and city.'],
+            ['title' => 'Kumbhalgarh', 'time' => 'Day 3', 'text' => 'Fort and sound show.'],
+            ['title' => 'Ranakpur', 'time' => 'Day 4', 'text' => 'Temple, then north.'],
+            ['title' => 'Return', 'time' => 'Day 5', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Ajmer', 'note' => 'Dargah.'],
+            ['name' => 'Pali', 'note' => 'Town.'],
+            ['name' => 'Kumbhalgarh', 'note' => 'Great wall.'],
+        ],
+        'tips' => [
+            'Cover shoulders and knees.',
+            'No leather.',
+            'Audio guides available.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Udaipur?', 'a' => 'About 90 km.'],
+            ['q' => 'What is special?', 'a' => 'Its carved marble pillars.'],
+            ['q' => 'Visiting hours?', 'a' => 'Non-Jain visitors usually from noon.'],
+        ],
+    ],
+
+    'delhi-to-osian-road-trip-guide' => [
+        'route_page' => 'delhi-to-osian.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Jodhpur', 'time' => 'Day 1', 'text' => 'Drive.'],
+            ['title' => 'Jodhpur', 'time' => 'Day 2', 'text' => 'Mehrangarh.'],
+            ['title' => 'Osian', 'time' => 'Day 3', 'text' => 'Temples and camp.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Jaipur', 'note' => 'Lunch.'],
+            ['name' => 'Ajmer', 'note' => 'Dargah.'],
+            ['name' => 'Jodhpur', 'note' => 'Blue City.'],
+        ],
+        'tips' => [
+            'Nights are cold in winter.',
+            'Carry caps.',
+            'Combine with Jaisalmer.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Jodhpur?', 'a' => 'About 65 km.'],
+            ['q' => 'Why visit Osian?', 'a' => 'Old temples and dunes.'],
+            ['q' => 'Best time?', 'a' => 'October to March.'],
+        ],
+    ],
+
+    'delhi-to-kangra-road-trip-guide' => [
+        'route_page' => 'delhi-to-kangra.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Kangra', 'time' => 'Day 1', 'text' => 'Drive.'],
+            ['title' => 'Kangra', 'time' => 'Day 2', 'text' => 'Fort and temple.'],
+            ['title' => 'Masroor', 'time' => 'Day 3', 'text' => 'Rock temples.'],
+            ['title' => 'Return', 'time' => 'Day 4', 'text' => 'Back to Delhi.'],
+        ],
+        'stops' => [
+            ['name' => 'Una', 'note' => 'Chintpurni.'],
+            ['name' => 'Jwalamukhi', 'note' => 'Flame temple.'],
+            ['name' => 'Dharamshala', 'note' => 'McLeodganj.'],
+        ],
+        'tips' => [
+            'Check toy train timings.',
+            'Wear walking shoes.',
+            'Combine with Palampur.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Dharamshala?', 'a' => 'About 20 km.'],
+            ['q' => 'What are Masroor temples?', 'a' => 'Rock-cut monolithic temples.'],
+            ['q' => 'Best time?', 'a' => 'March–June, September–November.'],
+        ],
+    ],
+
+    'delhi-to-deeg-road-trip-guide' => [
+        'route_page' => 'delhi-to-deeg.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Deeg', 'time' => 'Day 1', 'text' => 'Palaces and gardens.'],
+            ['title' => 'Braj', 'time' => 'Day 2', 'text' => 'Govardhan or Bharatpur, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Palwal', 'note' => 'Highway.'],
+            ['name' => 'Kosi Kalan', 'note' => 'Turn-off.'],
+            ['name' => 'Govardhan', 'note' => 'Parikrama.'],
+        ],
+        'tips' => [
+            'Check fountain show dates.',
+            'Carry water.',
+            'Combine with Bharatpur.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 150 km.'],
+            ['q' => 'When do fountains run?', 'a' => 'On special festival days.'],
+            ['q' => 'How far is Govardhan?', 'a' => 'About 15 km.'],
+        ],
+    ],
+
+    'delhi-to-rajaji-national-park-road-trip-guide' => [
+        'route_page' => 'delhi-to-rajaji-national-park.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Haridwar', 'time' => 'Day 1', 'text' => 'Aarti.'],
+            ['title' => 'Safari', 'time' => 'Day 2', 'text' => 'Morning safari, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Meerut', 'note' => 'Highway.'],
+            ['name' => 'Roorkee', 'note' => 'IIT town.'],
+            ['name' => 'Haridwar', 'note' => 'Ghats.'],
+        ],
+        'tips' => [
+            'Book safari jeeps early.',
+            'Morning safaris are best.',
+            'Wear dull colours.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 230 km.'],
+            ['q' => 'When is it open?', 'a' => 'Mid-November to mid-June.'],
+            ['q' => 'Best zone?', 'a' => 'Chilla.'],
+        ],
+    ],
+
+    'delhi-to-bharatpur-road-trip-guide' => [
+        'route_page' => 'delhi-to-bharatpur.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Bharatpur', 'time' => 'Day 1', 'text' => 'Afternoon birding.'],
+            ['title' => 'Morning', 'time' => 'Day 2', 'text' => 'Early birding, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Mathura', 'note' => 'Temples.'],
+            ['name' => 'Deeg', 'note' => 'Palaces.'],
+            ['name' => 'Govardhan', 'note' => 'Parikrama.'],
+        ],
+        'tips' => [
+            'Hire a trained rickshaw guide.',
+            'Mornings are best.',
+            'Carry binoculars.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 185 km.'],
+            ['q' => 'Best season?', 'a' => 'October to March.'],
+            ['q' => 'Can vehicles enter?', 'a' => 'No, rickshaws and cycles inside.'],
+        ],
+    ],
+
+    'delhi-to-national-chambal-wildlife-sanctuary-road-trip-guide' => [
+        'route_page' => 'delhi-to-national-chambal-wildlife-sanctuary.php',
+        'itinerary' => [
+            ['title' => 'Delhi to Agra', 'time' => 'Day 1', 'text' => 'Taj, then Chambal lodge.'],
+            ['title' => 'Safari', 'time' => 'Day 2', 'text' => 'Morning boat ride, then back.'],
+        ],
+        'stops' => [
+            ['name' => 'Agra', 'note' => 'Taj.'],
+            ['name' => 'Bah', 'note' => 'Safari base.'],
+            ['name' => 'Bateshwar', 'note' => 'Temples.'],
+        ],
+        'tips' => [
+            'Winter mornings are best.',
+            'Carry binoculars.',
+            'Avoid summer heat.',
+        ],
+        'faqs' => [
+            ['q' => 'How far from Delhi?', 'a' => 'About 300 km.'],
+            ['q' => 'What can we see?', 'a' => 'Gharials, dolphins and birds.'],
+            ['q' => 'Best time?', 'a' => 'November to March.'],
+        ],
+    ],
+
 ];
