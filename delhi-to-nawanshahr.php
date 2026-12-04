@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Nawanshahr";
 $sourceCity = "Delhi";
-$distance = 300; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-6 hours";
+$distance = 370; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 740 km (going + returning)
+$travelTime = "6-7 hours";
 $state = "North India";
 $popularFor = "Nawanshahr Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Nawanshahr Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Nawanshahr cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 300 km, 24/7 service. Visit Nawanshahr Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Nawanshahr cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 370 km, 24/7 service. Visit Nawanshahr Fort & Historical Sites.";
 $keywords = "Delhi to Nawanshahr cab, Nawanshahr taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nawanshahr, HyCross rental, Nawanshahr Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chirawa";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 500 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 200; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 400 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "Rajasthan";
 $popularFor = "Chirawa Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chirawa Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chirawa cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Chirawa Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Chirawa cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 200 km, 24/7 service. Visit Chirawa Fort & Historical Sites.";
 $keywords = "Delhi to Chirawa cab, Chirawa taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chirawa, HyCross rental, Chirawa Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

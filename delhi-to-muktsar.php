@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Muktsar";
 $sourceCity = "Delhi";
-$distance = 270; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
+$distance = 340; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 680 km (going + returning)
 $travelTime = "5-6 hours";
 $state = "North India";
 $popularFor = "Muktsar Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Muktsar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Muktsar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Muktsar Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Muktsar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 340 km, 24/7 service. Visit Muktsar Fort & Historical Sites.";
 $keywords = "Delhi to Muktsar cab, Muktsar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Muktsar, HyCross rental, Muktsar Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

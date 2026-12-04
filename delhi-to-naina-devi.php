@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Naina Devi";
 $sourceCity = "Delhi";
-$distance = 300; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-6 hours";
+$distance = 360; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 720 km (going + returning)
+$travelTime = "8-9 hours";
 $state = "North India";
 $popularFor = "Naina Devi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Naina Devi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Naina Devi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 300 km, 24/7 service. Visit Naina Devi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Naina Devi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 360 km, 24/7 service. Visit Naina Devi Fort & Historical Sites.";
 $keywords = "Delhi to Naina Devi cab, Naina Devi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Naina Devi, HyCross rental, Naina Devi Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

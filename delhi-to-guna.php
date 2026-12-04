@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Guna";
 $sourceCity = "Delhi";
-$distance = 240; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "4-5 hours";
+$distance = 560; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1120 km (going + returning)
+$travelTime = "9-10 hours";
 $state = "North India";
 $popularFor = "Guna Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Guna Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Guna cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 240 km, 24/7 service. Visit Guna Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Guna cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 560 km, 24/7 service. Visit Guna Fort & Historical Sites.";
 $keywords = "Delhi to Guna cab, Guna taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Guna, HyCross rental, Guna Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

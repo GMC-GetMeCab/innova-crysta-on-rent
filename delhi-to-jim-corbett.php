@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Jim Corbett";
 $sourceCity = "Delhi";
-$distance = 310; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 250; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 500 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "North India";
 $popularFor = "Jim Corbett Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Jim Corbett Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Jim Corbett cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Jim Corbett Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Jim Corbett cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Jim Corbett Fort & Historical Sites.";
 $keywords = "Delhi to Jim Corbett cab, Jim Corbett taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jim Corbett, HyCross rental, Jim Corbett Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

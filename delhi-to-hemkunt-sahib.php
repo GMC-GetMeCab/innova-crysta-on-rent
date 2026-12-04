@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Hemkunt Sahib";
 $sourceCity = "Delhi";
-$distance = 330; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 530; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1060 km (going + returning)
+$travelTime = "12-13 hours";
 $state = "North India";
 $popularFor = "Hemkunt Sahib Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Hemkunt Sahib Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Hemkunt Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Hemkunt Sahib Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Hemkunt Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 530 km, 24/7 service. Visit Hemkunt Sahib Fort & Historical Sites.";
 $keywords = "Delhi to Hemkunt Sahib cab, Hemkunt Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Hemkunt Sahib, HyCross rental, Hemkunt Sahib Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

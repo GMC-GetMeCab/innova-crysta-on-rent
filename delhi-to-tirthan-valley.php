@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Tirthan Valley";
 $sourceCity = "Delhi";
-$distance = 340; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 490; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 980 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "North India";
 $popularFor = "Tirthan Valley Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Tirthan Valley Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Tirthan Valley cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 340 km, 24/7 service. Visit Tirthan Valley Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Tirthan Valley cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 490 km, 24/7 service. Visit Tirthan Valley Fort & Historical Sites.";
 $keywords = "Delhi to Tirthan Valley cab, Tirthan Valley taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Tirthan Valley, HyCross rental, Tirthan Valley Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

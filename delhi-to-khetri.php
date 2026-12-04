@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Khetri";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 200; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 400 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "North India";
 $popularFor = "Khetri Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Khetri Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Khetri cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Khetri Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Khetri cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 200 km, 24/7 service. Visit Khetri Fort & Historical Sites.";
 $keywords = "Delhi to Khetri cab, Khetri taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Khetri, HyCross rental, Khetri Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

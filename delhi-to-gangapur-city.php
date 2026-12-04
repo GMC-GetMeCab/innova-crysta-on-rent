@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Gangapur City";
 $sourceCity = "Delhi";
-$distance = 330; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 280; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 560 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "North India";
 $popularFor = "Gangapur City Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Gangapur City Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Gangapur City cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Gangapur City Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Gangapur City cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 280 km, 24/7 service. Visit Gangapur City Fort & Historical Sites.";
 $keywords = "Delhi to Gangapur City cab, Gangapur City taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Gangapur City, HyCross rental, Gangapur City Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

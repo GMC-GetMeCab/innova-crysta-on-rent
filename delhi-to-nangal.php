@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Nangal";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 360; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 720 km (going + returning)
+$travelTime = "6-7 hours";
 $state = "North India";
 $popularFor = "Nangal Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Nangal Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Nangal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Nangal Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Nangal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 360 km, 24/7 service. Visit Nangal Fort & Historical Sites.";
 $keywords = "Delhi to Nangal cab, Nangal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nangal, HyCross rental, Nangal Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

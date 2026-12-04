@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Kashipur North India";
 $sourceCity = "Delhi";
-$distance = 400; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "8-8 hours";
+$distance = 220; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 440 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "North India";
 $popularFor = "Kashipur North India Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Kashipur North India Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Kashipur North India cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 400 km, 24/7 service. Visit Kashipur North India Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Kashipur North India cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 220 km, 24/7 service. Visit Kashipur North India Fort & Historical Sites.";
 $keywords = "Delhi to Kashipur North India cab, Kashipur North India taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kashipur North India, HyCross rental, Kashipur North India Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

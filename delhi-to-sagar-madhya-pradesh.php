@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Sagar Madhya Pradesh";
 $sourceCity = "Delhi";
-$distance = 400; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "8-8 hours";
+$distance = 720; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1440 km (going + returning)
+$travelTime = "12-13 hours";
 $state = "North India";
 $popularFor = "Sagar Madhya Pradesh Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Sagar Madhya Pradesh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Sagar Madhya Pradesh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 400 km, 24/7 service. Visit Sagar Madhya Pradesh Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Sagar Madhya Pradesh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 720 km, 24/7 service. Visit Sagar Madhya Pradesh Fort & Historical Sites.";
 $keywords = "Delhi to Sagar Madhya Pradesh cab, Sagar Madhya Pradesh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sagar Madhya Pradesh, HyCross rental, Sagar Madhya Pradesh Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

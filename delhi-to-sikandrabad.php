@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Sikandrabad";
 $sourceCity = "Delhi";
-$distance = 310; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 60; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 120 km (going + returning)
+$travelTime = "1-2 hours";
 $state = "North India";
 $popularFor = "Sikandrabad Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Sikandrabad Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Sikandrabad cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Sikandrabad Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Sikandrabad cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 60 km, 24/7 service. Visit Sikandrabad Fort & Historical Sites.";
 $keywords = "Delhi to Sikandrabad cab, Sikandrabad taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sikandrabad, HyCross rental, Sikandrabad Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

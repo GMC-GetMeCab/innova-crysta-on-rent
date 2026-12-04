@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Tanakpur";
 $sourceCity = "Delhi";
-$distance = 280; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
+$distance = 330; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 660 km (going + returning)
 $travelTime = "5-6 hours";
 $state = "North India";
 $popularFor = "Tanakpur Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Tanakpur Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Tanakpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 280 km, 24/7 service. Visit Tanakpur Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Tanakpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Tanakpur Fort & Historical Sites.";
 $keywords = "Delhi to Tanakpur cab, Tanakpur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Tanakpur, HyCross rental, Tanakpur Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

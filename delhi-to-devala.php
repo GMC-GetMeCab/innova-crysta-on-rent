@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Devala";
 $sourceCity = "Delhi";
-$distance = 280; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 560 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 450; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 900 km (going + returning)
+$travelTime = "10-11 hours";
 $state = "Uttarakhand";
 $popularFor = "Devala, Scenic Beauty, Nature Walks, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Devala Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Devala cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 280 km, 24/7 service. Visit Devala & Scenic Beauty.";
+$pageDesc = "Book Delhi to Devala cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 450 km, 24/7 service. Visit Devala & Scenic Beauty.";
 $keywords = "Delhi to Devala cab, Devala taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Devala, HyCross rental, Uttarakhand travel";
 ?>
 <!DOCTYPE html>

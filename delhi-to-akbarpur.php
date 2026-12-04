@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Akbarpur";
 $sourceCity = "Delhi";
-$distance = 210; // km (one way)
-$totalKm = $distance * 2; // 420 km (going + returning)
-$travelTime = "4-5 hours";
+$distance = 700; // km (one way)
+$totalKm = $distance * 2; // 1400 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Akbarpur Fort, Historical Monuments, Local Temples";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Akbarpur Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Akbarpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 210 km, 24/7 service.";
+$pageDesc = "Book Delhi to Akbarpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 700 km, 24/7 service.";
 $keywords = "Delhi to Akbarpur cab, Akbarpur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Akbarpur, HyCross rental, Akbarpur Fort tour";
 ?>
 <!DOCTYPE html>

@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Baran";
 $sourceCity = "Delhi";
-$distance = 480; // km (one way)
-$totalKm = $distance * 2; // 960 km (going + returning)
+$distance = 570; // km (one way)
+$totalKm = $distance * 2; // 1140 km (going + returning)
 $travelTime = "9-10 hours";
 $state = "Rajasthan";
 $popularFor = "Baran Fort, Historical Monuments, Temples, Parvati River, Local Handicrafts";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Baran Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Baran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 480 km, 24/7 service. Visit Baran Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Baran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 570 km, 24/7 service. Visit Baran Fort & Historical Monuments.";
 $keywords = "Delhi to Baran cab, Baran taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Baran, HyCross rental, Baran Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

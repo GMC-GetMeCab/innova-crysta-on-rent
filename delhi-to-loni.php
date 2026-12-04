@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Loni";
 $sourceCity = "Delhi";
-$distance = 240; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "4-5 hours";
+$distance = 25; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 50 km (going + returning)
+$travelTime = "1-2 hours";
 $state = "North India";
 $popularFor = "Loni Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Loni Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Loni cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 240 km, 24/7 service. Visit Loni Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Loni cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 25 km, 24/7 service. Visit Loni Fort & Historical Sites.";
 $keywords = "Delhi to Loni cab, Loni taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Loni, HyCross rental, Loni Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

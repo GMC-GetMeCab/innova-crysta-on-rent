@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Shahabad Markanda";
 $sourceCity = "Delhi";
-$distance = 370; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "7-8 hours";
+$distance = 190; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 380 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "North India";
 $popularFor = "Shahabad Markanda Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Shahabad Markanda Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Shahabad Markanda cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 370 km, 24/7 service. Visit Shahabad Markanda Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Shahabad Markanda cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 190 km, 24/7 service. Visit Shahabad Markanda Fort & Historical Sites.";
 $keywords = "Delhi to Shahabad Markanda cab, Shahabad Markanda taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Shahabad Markanda, HyCross rental, Shahabad Markanda Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

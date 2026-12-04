@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Karnaprayag";
 $sourceCity = "Delhi";
-$distance = 310; // km (one way) – actual road distance approx.
+$distance = 380; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$travelTime = "8-9 hours";
 $state = "North India";
 $popularFor = "Karnaprayag Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Karnaprayag Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Karnaprayag cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Karnaprayag Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Karnaprayag cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 380 km, 24/7 service. Visit Karnaprayag Fort & Historical Sites.";
 $keywords = "Delhi to Karnaprayag cab, Karnaprayag taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Karnaprayag, HyCross rental, Karnaprayag Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

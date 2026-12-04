@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Vaishno Devi";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 650; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1300 km (going + returning)
+$travelTime = "14-15 hours";
 $state = "North India";
 $popularFor = "Vaishno Devi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Vaishno Devi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Vaishno Devi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Vaishno Devi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Vaishno Devi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 650 km, 24/7 service. Visit Vaishno Devi Fort & Historical Sites.";
 $keywords = "Delhi to Vaishno Devi cab, Vaishno Devi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Vaishno Devi, HyCross rental, Vaishno Devi Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

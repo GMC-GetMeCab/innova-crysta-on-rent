@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Jaora";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-5 hours";
+$distance = 680; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1360 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "North India";
 $popularFor = "Jaora Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Jaora Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Jaora cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Jaora Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Jaora cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 680 km, 24/7 service. Visit Jaora Fort & Historical Sites.";
 $keywords = "Delhi to Jaora cab, Jaora taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jaora, HyCross rental, Jaora Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bawani Khera";
 $sourceCity = "Delhi";
-$distance = 280; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 560 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 140; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 280 km (going + returning)
+$travelTime = "2-3 hours";
 $state = "Haryana";
 $popularFor = "Bawani Khera Fort, Historical Monuments, Local Temples, Rural Heritage, Cultural Sites";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bawani Khera Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bawani Khera cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 280 km, 24/7 service. Visit Bawani Khera Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Bawani Khera cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 140 km, 24/7 service. Visit Bawani Khera Fort & Historical Sites.";
 $keywords = "Delhi to Bawani Khera cab, Bawani Khera taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bawani Khera, HyCross rental, Bawani Khera Fort tour, Haryana heritage travel";
 ?>
 <!DOCTYPE html>

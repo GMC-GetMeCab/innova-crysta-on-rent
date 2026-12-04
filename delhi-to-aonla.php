@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Aonla";
 $sourceCity = "Delhi";
-$distance = 310; // km (one way)
-$totalKm = $distance * 2; // 620 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 260; // km (one way)
+$totalKm = $distance * 2; // 520 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Aonla Fort, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Aonla Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Aonla cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Aonla Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Aonla cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Aonla Fort & Historical Monuments.";
 $keywords = "Delhi to Aonla cab, Aonla taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Aonla, HyCross rental, Aonla Fort tour, Aonla heritage travel";
 ?>
 <!DOCTYPE html>

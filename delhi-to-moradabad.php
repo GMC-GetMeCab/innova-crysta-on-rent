@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Moradabad";
 $sourceCity = "Delhi";
-$distance = 290; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 170; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 340 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "North India";
 $popularFor = "Moradabad Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Moradabad Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Moradabad cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Moradabad Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Moradabad cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 170 km, 24/7 service. Visit Moradabad Fort & Historical Sites.";
 $keywords = "Delhi to Moradabad cab, Moradabad taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Moradabad, HyCross rental, Moradabad Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

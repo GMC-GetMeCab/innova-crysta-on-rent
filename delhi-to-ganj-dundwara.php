@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Ganj Dundwara";
 $sourceCity = "Delhi";
-$distance = 330; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 260; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 520 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "North India";
 $popularFor = "Ganj Dundwara Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Ganj Dundwara Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Ganj Dundwara cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Ganj Dundwara Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Ganj Dundwara cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Ganj Dundwara Fort & Historical Sites.";
 $keywords = "Delhi to Ganj Dundwara cab, Ganj Dundwara taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Ganj Dundwara, HyCross rental, Ganj Dundwara Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Palia Kalan";
 $sourceCity = "Delhi";
-$distance = 310; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 430; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 860 km (going + returning)
+$travelTime = "7-8 hours";
 $state = "North India";
 $popularFor = "Palia Kalan Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Palia Kalan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Palia Kalan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Palia Kalan Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Palia Kalan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 430 km, 24/7 service. Visit Palia Kalan Fort & Historical Sites.";
 $keywords = "Delhi to Palia Kalan cab, Palia Kalan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Palia Kalan, HyCross rental, Palia Kalan Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

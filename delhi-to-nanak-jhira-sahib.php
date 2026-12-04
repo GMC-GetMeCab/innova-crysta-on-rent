@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Nanak Jhira Sahib";
 $sourceCity = "Delhi";
-$distance = 370; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "7-8 hours";
+$distance = 1700; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 3400 km (going + returning)
+$travelTime = "28-29 hours";
 $state = "North India";
 $popularFor = "Nanak Jhira Sahib Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Nanak Jhira Sahib Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Nanak Jhira Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 370 km, 24/7 service. Visit Nanak Jhira Sahib Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Nanak Jhira Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1700 km, 24/7 service. Visit Nanak Jhira Sahib Fort & Historical Sites.";
 $keywords = "Delhi to Nanak Jhira Sahib cab, Nanak Jhira Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nanak Jhira Sahib, HyCross rental, Nanak Jhira Sahib Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

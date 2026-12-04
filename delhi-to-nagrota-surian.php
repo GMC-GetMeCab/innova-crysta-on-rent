@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Nagrota Surian";
 $sourceCity = "Delhi";
-$distance = 340; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 470; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 940 km (going + returning)
+$travelTime = "10-11 hours";
 $state = "North India";
 $popularFor = "Nagrota Surian Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Nagrota Surian Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Nagrota Surian cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 340 km, 24/7 service. Visit Nagrota Surian Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Nagrota Surian cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 470 km, 24/7 service. Visit Nagrota Surian Fort & Historical Sites.";
 $keywords = "Delhi to Nagrota Surian cab, Nagrota Surian taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nagrota Surian, HyCross rental, Nagrota Surian Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

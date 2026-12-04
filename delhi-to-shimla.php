@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Shimla";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 350; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 700 km (going + returning)
+$travelTime = "7-8 hours";
 $state = "North India";
 $popularFor = "Shimla Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Shimla Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Shimla cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Shimla Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Shimla cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 350 km, 24/7 service. Visit Shimla Fort & Historical Sites.";
 $keywords = "Delhi to Shimla cab, Shimla taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Shimla, HyCross rental, Shimla Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

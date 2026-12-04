@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chhapi";
 $sourceCity = "Delhi";
-$distance = 850; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 1700 km (going + returning)
-$travelTime = "16-18 hours";
+$distance = 700; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1400 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "Gujarat";
 $popularFor = "Chhapi, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chhapi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chhapi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 850 km, 24/7 service. Visit Chhapi & Historical Sites.";
+$pageDesc = "Book Delhi to Chhapi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 700 km, 24/7 service. Visit Chhapi & Historical Sites.";
 $keywords = "Delhi to Chhapi cab, Chhapi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chhapi, HyCross rental, Gujarat travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bilaspur (Himachal Pradesh)";
 $sourceCity = "Delhi";
-$distance = 280; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 560 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 370; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 740 km (going + returning)
+$travelTime = "8-9 hours";
 $state = "Himachal Pradesh";
 $popularFor = "Bhakra Dam, Gobind Sagar Lake, Naina Devi Temple, Vyas Cave, Kandror Bridge";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bilaspur Himachal Pradesh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bilaspur (Himachal Pradesh) cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 280 km, 24/7 service. Visit Bhakra Dam & Gobind Sagar Lake.";
+$pageDesc = "Book Delhi to Bilaspur (Himachal Pradesh) cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 370 km, 24/7 service. Visit Bhakra Dam & Gobind Sagar Lake.";
 $keywords = "Delhi to Bilaspur cab, Bilaspur Himachal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bilaspur, HyCross rental, Bhakra Dam tour, Himachal Pradesh hill travel";
 ?>
 <!DOCTYPE html>

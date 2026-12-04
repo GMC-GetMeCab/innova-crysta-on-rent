@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Vrindavan";
 $sourceCity = "Delhi";
-$distance = 290; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 165; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 330 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "North India";
 $popularFor = "Vrindavan Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Vrindavan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Vrindavan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Vrindavan Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Vrindavan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 165 km, 24/7 service. Visit Vrindavan Fort & Historical Sites.";
 $keywords = "Delhi to Vrindavan cab, Vrindavan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Vrindavan, HyCross rental, Vrindavan Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

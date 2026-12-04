@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Reetha Sahib";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 450; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 900 km (going + returning)
+$travelTime = "10-11 hours";
 $state = "North India";
 $popularFor = "Reetha Sahib Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Reetha Sahib Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Reetha Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Reetha Sahib Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Reetha Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 450 km, 24/7 service. Visit Reetha Sahib Fort & Historical Sites.";
 $keywords = "Delhi to Reetha Sahib cab, Reetha Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Reetha Sahib, HyCross rental, Reetha Sahib Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

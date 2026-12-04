@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Mukundgarh";
 $sourceCity = "Delhi";
-$distance = 300; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-6 hours";
+$distance = 250; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 500 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "North India";
 $popularFor = "Mukundgarh Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Mukundgarh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Mukundgarh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 300 km, 24/7 service. Visit Mukundgarh Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Mukundgarh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Mukundgarh Fort & Historical Sites.";
 $keywords = "Delhi to Mukundgarh cab, Mukundgarh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Mukundgarh, HyCross rental, Mukundgarh Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

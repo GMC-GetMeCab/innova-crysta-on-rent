@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Atal Nagar";
 $sourceCity = "Delhi";
-$distance = 840; // km (one way)
-$totalKm = $distance * 2; // 1680 km (going + returning)
-$travelTime = "15-17 hours";
+$distance = 1230; // km (one way)
+$totalKm = $distance * 2; // 2460 km (going + returning)
+$travelTime = "20-21 hours";
 $state = "Chhattisgarh";
 $popularFor = "Atal Nagar (Naya Raipur), Swami Vivekanand Airport, Eco-friendly City, IT Park";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Atal Nagar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Atal Nagar (Naya Raipur) cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 840 km, 24/7 service.";
+$pageDesc = "Book Delhi to Atal Nagar (Naya Raipur) cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1230 km, 24/7 service.";
 $keywords = "Delhi to Atal Nagar cab, Atal Nagar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Atal Nagar, HyCross rental, Naya Raipur tour, Chhattisgarh travel";
 ?>
 <!DOCTYPE html>

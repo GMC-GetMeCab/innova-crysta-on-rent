@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Solan";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-5 hours";
+$distance = 310; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 620 km (going + returning)
+$travelTime = "7-8 hours";
 $state = "North India";
 $popularFor = "Solan Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Solan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Solan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Solan Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Solan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Solan Fort & Historical Sites.";
 $keywords = "Delhi to Solan cab, Solan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Solan, HyCross rental, Solan Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

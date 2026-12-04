@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Haridwar";
 $sourceCity = "Delhi";
-$distance = 280; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 220; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 440 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "North India";
 $popularFor = "Haridwar Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Haridwar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Haridwar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 280 km, 24/7 service. Visit Haridwar Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Haridwar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 220 km, 24/7 service. Visit Haridwar Fort & Historical Sites.";
 $keywords = "Delhi to Haridwar cab, Haridwar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Haridwar, HyCross rental, Haridwar Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

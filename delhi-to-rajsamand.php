@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Rajsamand";
 $sourceCity = "Delhi";
-$distance = 290; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 660; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1320 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "North India";
 $popularFor = "Rajsamand Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Rajsamand Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Rajsamand cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Rajsamand Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Rajsamand cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 660 km, 24/7 service. Visit Rajsamand Fort & Historical Sites.";
 $keywords = "Delhi to Rajsamand cab, Rajsamand taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Rajsamand, HyCross rental, Rajsamand Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

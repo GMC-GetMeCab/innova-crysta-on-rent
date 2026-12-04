@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Achhnera";
 $sourceCity = "Delhi";
-$distance = 270; // km (one way)
-$totalKm = $distance * 2; // 540 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 215; // km (one way)
+$totalKm = $distance * 2; // 430 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Achhnera Fort, Jain Temple, Historical Monuments";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Achhnera Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Achhnera cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service.";
+$pageDesc = "Book Delhi to Achhnera cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 215 km, 24/7 service.";
 $keywords = "Delhi to Achhnera cab, Achhnera taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Achhnera, HyCross rental, Achhnera Fort tour";
 ?>
 <!DOCTYPE html>
