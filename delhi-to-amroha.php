@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Amroha";
 $sourceCity = "Delhi";
-$distance = 150; // km (one way)
-$totalKm = $distance * 2; // 300 km (going + returning)
-$travelTime = "3-4 hours";
+$distance = 130; // km (one way)
+$totalKm = $distance * 2; // 260 km (going + returning)
+$travelTime = "2-3 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Amroha Fort, Historical Monuments, Local Markets, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Amroha Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Amroha cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 150 km, 24/7 service. Visit Amroha Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Amroha cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 130 km, 24/7 service. Visit Amroha Fort & Historical Monuments.";
 $keywords = "Delhi to Amroha cab, Amroha taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Amroha, HyCross rental, Amroha Fort tour, Amroha heritage travel";
 ?>
 <!DOCTYPE html>

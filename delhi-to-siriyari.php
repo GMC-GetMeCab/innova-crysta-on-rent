@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Siriyari";
 $sourceCity = "Delhi";
-$distance = 280; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 560; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1120 km (going + returning)
+$travelTime = "9-10 hours";
 $state = "North India";
 $popularFor = "Siriyari Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Siriyari Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Siriyari cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 280 km, 24/7 service. Visit Siriyari Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Siriyari cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 560 km, 24/7 service. Visit Siriyari Fort & Historical Sites.";
 $keywords = "Delhi to Siriyari cab, Siriyari taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Siriyari, HyCross rental, Siriyari Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Shamli";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 110; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 220 km (going + returning)
+$travelTime = "2-3 hours";
 $state = "North India";
 $popularFor = "Shamli Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Shamli Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Shamli cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Shamli Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Shamli cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 110 km, 24/7 service. Visit Shamli Fort & Historical Sites.";
 $keywords = "Delhi to Shamli cab, Shamli taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Shamli, HyCross rental, Shamli Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Palanpur Junction";
 $sourceCity = "Delhi";
-$distance = 370; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "7-8 hours";
+$distance = 680; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1360 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "North India";
 $popularFor = "Palanpur Junction Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Palanpur Junction Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Palanpur Junction cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 370 km, 24/7 service. Visit Palanpur Junction Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Palanpur Junction cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 680 km, 24/7 service. Visit Palanpur Junction Fort & Historical Sites.";
 $keywords = "Delhi to Palanpur Junction cab, Palanpur Junction taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Palanpur Junction, HyCross rental, Palanpur Junction Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

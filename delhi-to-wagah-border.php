@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Wagah Border";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 480; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 960 km (going + returning)
+$travelTime = "8-9 hours";
 $state = "North India";
 $popularFor = "Wagah Border Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Wagah Border Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Wagah Border cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Wagah Border Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Wagah Border cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 480 km, 24/7 service. Visit Wagah Border Fort & Historical Sites.";
 $keywords = "Delhi to Wagah Border cab, Wagah Border taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Wagah Border, HyCross rental, Wagah Border Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

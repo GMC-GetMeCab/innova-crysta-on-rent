@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Sandila";
 $sourceCity = "Delhi";
-$distance = 270; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 490; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 980 km (going + returning)
+$travelTime = "8-9 hours";
 $state = "North India";
 $popularFor = "Sandila Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Sandila Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Sandila cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Sandila Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Sandila cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 490 km, 24/7 service. Visit Sandila Fort & Historical Sites.";
 $keywords = "Delhi to Sandila cab, Sandila taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sandila, HyCross rental, Sandila Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chandausi";
 $sourceCity = "Delhi";
-$distance = 160; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 320 km (going + returning)
-$travelTime = "4-5 hours";
+$distance = 190; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 380 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Chandausi Fort, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chandausi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chandausi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 160 km, 24/7 service. Visit Chandausi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Chandausi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 190 km, 24/7 service. Visit Chandausi Fort & Historical Sites.";
 $keywords = "Delhi to Chandausi cab, Chandausi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chandausi, HyCross rental, Chandausi Fort tour, Uttar Pradesh travel";
 ?>
 <!DOCTYPE html>

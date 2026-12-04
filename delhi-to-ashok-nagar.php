@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Ashok Nagar";
 $sourceCity = "Delhi";
-$distance = 850; // km (one way)
-$totalKm = $distance * 2; // 1700 km (going + returning)
-$travelTime = "15-17 hours";
+$distance = 560; // km (one way)
+$totalKm = $distance * 2; // 1120 km (going + returning)
+$travelTime = "9-10 hours";
 $state = "Madhya Pradesh";
 $popularFor = "Ashoknagar Fort, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Ashok Nagar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Ashok Nagar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 850 km, 24/7 service. Visit Ashoknagar Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Ashok Nagar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 560 km, 24/7 service. Visit Ashoknagar Fort & Historical Monuments.";
 $keywords = "Delhi to Ashok Nagar cab, Ashok Nagar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Ashok Nagar, HyCross rental, Ashoknagar Fort tour, Madhya Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

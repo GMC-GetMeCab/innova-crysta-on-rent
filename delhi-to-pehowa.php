@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Pehowa";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 180; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 360 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "North India";
 $popularFor = "Pehowa Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Pehowa Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Pehowa cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Pehowa Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Pehowa cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 180 km, 24/7 service. Visit Pehowa Fort & Historical Sites.";
 $keywords = "Delhi to Pehowa cab, Pehowa taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Pehowa, HyCross rental, Pehowa Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

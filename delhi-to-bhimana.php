@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bhimana";
 $sourceCity = "Delhi";
-$distance = 510; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 1020 km (going + returning)
+$distance = 620; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1240 km (going + returning)
 $travelTime = "10-11 hours";
 $state = "Rajasthan";
 $popularFor = "Bhimana Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bhimana Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bhimana cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 510 km, 24/7 service. Visit Bhimana Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Bhimana cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 620 km, 24/7 service. Visit Bhimana Fort & Historical Sites.";
 $keywords = "Delhi to Bhimana cab, Bhimana taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bhimana, HyCross rental, Bhimana Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

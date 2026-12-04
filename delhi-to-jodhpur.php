@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Jodhpur";
 $sourceCity = "Delhi";
-$distance = 270; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 600; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1200 km (going + returning)
+$travelTime = "10-11 hours";
 $state = "North India";
 $popularFor = "Jodhpur Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Jodhpur Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Jodhpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Jodhpur Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Jodhpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 600 km, 24/7 service. Visit Jodhpur Fort & Historical Sites.";
 $keywords = "Delhi to Jodhpur cab, Jodhpur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jodhpur, HyCross rental, Jodhpur Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

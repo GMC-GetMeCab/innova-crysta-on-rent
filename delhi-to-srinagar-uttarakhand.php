@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Srinagar North India";
 $sourceCity = "Delhi";
-$distance = 400; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "8-8 hours";
+$distance = 330; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 660 km (going + returning)
+$travelTime = "7-8 hours";
 $state = "North India";
 $popularFor = "Srinagar North India Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Srinagar North India Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Srinagar North India cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 400 km, 24/7 service. Visit Srinagar North India Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Srinagar North India cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Srinagar North India Fort & Historical Sites.";
 $keywords = "Delhi to Srinagar North India cab, Srinagar North India taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Srinagar North India, HyCross rental, Srinagar North India Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Jawalamukhi";
 $sourceCity = "Delhi";
-$distance = 310; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 460; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 920 km (going + returning)
+$travelTime = "10-11 hours";
 $state = "North India";
 $popularFor = "Jawalamukhi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Jawalamukhi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Jawalamukhi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Jawalamukhi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Jawalamukhi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 460 km, 24/7 service. Visit Jawalamukhi Fort & Historical Sites.";
 $keywords = "Delhi to Jawalamukhi cab, Jawalamukhi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jawalamukhi, HyCross rental, Jawalamukhi Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

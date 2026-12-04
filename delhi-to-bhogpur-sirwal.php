@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bhogpur Sirwal";
 $sourceCity = "Delhi";
-$distance = 480; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 960 km (going + returning)
-$travelTime = "10-11 hours";
+$distance = 400; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 800 km (going + returning)
+$travelTime = "6-7 hours";
 $state = "Punjab";
 $popularFor = "Historical Sites, Gurudwaras, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bhogpur Sirwal Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bhogpur Sirwal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 480 km, 24/7 service. Visit Historical Sites & Gurudwaras.";
+$pageDesc = "Book Delhi to Bhogpur Sirwal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 400 km, 24/7 service. Visit Historical Sites & Gurudwaras.";
 $keywords = "Delhi to Bhogpur Sirwal cab, Bhogpur Sirwal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bhogpur Sirwal, HyCross rental, Punjab heritage travel";
 ?>
 <!DOCTYPE html>

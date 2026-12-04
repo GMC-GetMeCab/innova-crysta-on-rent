@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Banasthali Niwai";
 $sourceCity = "Delhi";
-$distance = 390; // km (one way)
-$totalKm = $distance * 2; // 780 km (going + returning)
-$travelTime = "7-8 hours";
+$distance = 330; // km (one way)
+$totalKm = $distance * 2; // 660 km (going + returning)
+$travelTime = "5-6 hours";
 $state = "Rajasthan";
 $popularFor = "Banasthali Vidyapith, Banas River, Temples, Educational Hub, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Banasthali Niwai Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Banasthali Niwai cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 390 km, 24/7 service. Visit Banasthali Vidyapith & Temples.";
+$pageDesc = "Book Delhi to Banasthali Niwai cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Banasthali Vidyapith & Temples.";
 $keywords = "Delhi to Banasthali Niwai cab, Banasthali Niwai taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Banasthali Niwai, HyCross rental, Banasthali Vidyapith tour, Rajasthan travel";
 ?>
 <!DOCTYPE html>

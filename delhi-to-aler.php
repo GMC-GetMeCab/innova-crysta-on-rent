@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Aler";
 $sourceCity = "Delhi";
-$distance = 170; // km (one way)
-$totalKm = $distance * 2; // 340 km (going + returning)
-$travelTime = "3-4 hours";
+$distance = 1600; // km (one way)
+$totalKm = $distance * 2; // 3200 km (going + returning)
+$travelTime = "26-27 hours";
 $state = "Telangana";
 $popularFor = "Aler Fort, Historical Monuments, Local Temples, Heritage Sites";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Aler Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Aler cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 170 km, 24/7 service.";
+$pageDesc = "Book Delhi to Aler cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1600 km, 24/7 service.";
 $keywords = "Delhi to Aler cab, Aler taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Aler, HyCross rental, Aler Fort tour";
 ?>
 <!DOCTYPE html>

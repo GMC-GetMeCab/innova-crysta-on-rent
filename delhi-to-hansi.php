@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Hansi";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-5 hours";
+$distance = 150; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 300 km (going + returning)
+$travelTime = "2-3 hours";
 $state = "North India";
 $popularFor = "Hansi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Hansi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Hansi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Hansi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Hansi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 150 km, 24/7 service. Visit Hansi Fort & Historical Sites.";
 $keywords = "Delhi to Hansi cab, Hansi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Hansi, HyCross rental, Hansi Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

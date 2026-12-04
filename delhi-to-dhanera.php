@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Dhanera";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 700; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1400 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "India";
 $popularFor = "Dhanera Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Dhanera Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Dhanera cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Dhanera Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Dhanera cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 700 km, 24/7 service. Visit Dhanera Fort & Historical Sites.";
 $keywords = "Delhi to Dhanera cab, Dhanera taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Dhanera, HyCross rental, Dhanera Fort tour, India heritage travel";
 ?>
 <!DOCTYPE html>

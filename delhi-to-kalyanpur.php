@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Kalyanpur";
 $sourceCity = "Delhi";
-$distance = 290; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 490; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 980 km (going + returning)
+$travelTime = "8-9 hours";
 $state = "North India";
 $popularFor = "Kalyanpur Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Kalyanpur Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Kalyanpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Kalyanpur Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Kalyanpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 490 km, 24/7 service. Visit Kalyanpur Fort & Historical Sites.";
 $keywords = "Delhi to Kalyanpur cab, Kalyanpur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kalyanpur, HyCross rental, Kalyanpur Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Biyavra";
 $sourceCity = "Delhi";
-$distance = 490; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 980 km (going + returning)
+$distance = 640; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1280 km (going + returning)
 $travelTime = "10-11 hours";
 $state = "Rajasthan";
 $popularFor = "Biyavra Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Biyavra Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Biyavra cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 490 km, 24/7 service. Visit Biyavra Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Biyavra cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 640 km, 24/7 service. Visit Biyavra Fort & Historical Sites.";
 $keywords = "Delhi to Biyavra cab, Biyavra taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Biyavra, HyCross rental, Biyavra Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

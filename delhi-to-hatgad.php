@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Hatgad";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 1180; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 2360 km (going + returning)
+$travelTime = "26-27 hours";
 $state = "North India";
 $popularFor = "Hatgad Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Hatgad Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Hatgad cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Hatgad Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Hatgad cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1180 km, 24/7 service. Visit Hatgad Fort & Historical Sites.";
 $keywords = "Delhi to Hatgad cab, Hatgad taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Hatgad, HyCross rental, Hatgad Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Mehandipur Balaji";
 $sourceCity = "Delhi";
-$distance = 370; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "7-8 hours";
+$distance = 250; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 500 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "North India";
 $popularFor = "Mehandipur Balaji Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Mehandipur Balaji Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Mehandipur Balaji cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 370 km, 24/7 service. Visit Mehandipur Balaji Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Mehandipur Balaji cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Mehandipur Balaji Fort & Historical Sites.";
 $keywords = "Delhi to Mehandipur Balaji cab, Mehandipur Balaji taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Mehandipur Balaji, HyCross rental, Mehandipur Balaji Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

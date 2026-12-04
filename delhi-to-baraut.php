@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Baraut";
 $sourceCity = "Delhi";
-$distance = 120; // km (one way)
-$totalKm = $distance * 2; // 240 km (going + returning)
-$travelTime = "2-3 hours";
+$distance = 60; // km (one way)
+$totalKm = $distance * 2; // 120 km (going + returning)
+$travelTime = "1-2 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Baraut Fort, Historical Monuments, Local Temples, Yamuna River, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Baraut Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Baraut cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 120 km, 24/7 service. Visit Baraut Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Baraut cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 60 km, 24/7 service. Visit Baraut Fort & Historical Monuments.";
 $keywords = "Delhi to Baraut cab, Baraut taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Baraut, HyCross rental, Baraut Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

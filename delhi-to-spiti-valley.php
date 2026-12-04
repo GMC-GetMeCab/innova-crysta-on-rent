@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Spiti Valley";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 750; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1500 km (going + returning)
+$travelTime = "16-17 hours";
 $state = "North India";
 $popularFor = "Spiti Valley Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Spiti Valley Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Spiti Valley cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Spiti Valley Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Spiti Valley cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 750 km, 24/7 service. Visit Spiti Valley Fort & Historical Sites.";
 $keywords = "Delhi to Spiti Valley cab, Spiti Valley taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Spiti Valley, HyCross rental, Spiti Valley Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

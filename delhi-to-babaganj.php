@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Babaganj";
 $sourceCity = "Delhi";
-$distance = 490; // km (one way)
-$totalKm = $distance * 2; // 980 km (going + returning)
-$travelTime = "9-11 hours";
+$distance = 700; // km (one way)
+$totalKm = $distance * 2; // 1400 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Babaganj Fort, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Babaganj Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Babaganj cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 490 km, 24/7 service. Visit Babaganj Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Babaganj cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 700 km, 24/7 service. Visit Babaganj Fort & Historical Monuments.";
 $keywords = "Delhi to Babaganj cab, Babaganj taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Babaganj, HyCross rental, Babaganj Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

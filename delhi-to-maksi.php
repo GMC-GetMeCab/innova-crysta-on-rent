@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Maksi";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-5 hours";
+$distance = 760; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1520 km (going + returning)
+$travelTime = "12-13 hours";
 $state = "North India";
 $popularFor = "Maksi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Maksi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Maksi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Maksi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Maksi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 760 km, 24/7 service. Visit Maksi Fort & Historical Sites.";
 $keywords = "Delhi to Maksi cab, Maksi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Maksi, HyCross rental, Maksi Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

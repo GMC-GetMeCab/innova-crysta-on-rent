@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Kaithal";
 $sourceCity = "Delhi";
-$distance = 270; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 160; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 320 km (going + returning)
+$travelTime = "2-3 hours";
 $state = "North India";
 $popularFor = "Kaithal Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Kaithal Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Kaithal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Kaithal Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Kaithal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 160 km, 24/7 service. Visit Kaithal Fort & Historical Sites.";
 $keywords = "Delhi to Kaithal cab, Kaithal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kaithal, HyCross rental, Kaithal Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

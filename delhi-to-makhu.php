@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Makhu";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
+$distance = 380; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-5 hours";
+$travelTime = "6-7 hours";
 $state = "North India";
 $popularFor = "Makhu Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Makhu Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Makhu cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Makhu Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Makhu cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 380 km, 24/7 service. Visit Makhu Fort & Historical Sites.";
 $keywords = "Delhi to Makhu cab, Makhu taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Makhu, HyCross rental, Makhu Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

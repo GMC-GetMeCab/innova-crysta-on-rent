@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Barkot";
 $sourceCity = "Delhi";
-$distance = 480; // km (one way)
-$totalKm = $distance * 2; // 960 km (going + returning)
-$travelTime = "9-11 hours";
+$distance = 300; // km (one way)
+$totalKm = $distance * 2; // 600 km (going + returning)
+$travelTime = "6-7 hours";
 $state = "Uttarakhand";
 $popularFor = "Barkot Temple, Yamuna River, Himalayan Views, Yamunotri Gateway, Scenic Beauty";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Barkot Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Barkot cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 480 km, 24/7 service. Visit Barkot Temple & Yamuna River.";
+$pageDesc = "Book Delhi to Barkot cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 300 km, 24/7 service. Visit Barkot Temple & Yamuna River.";
 $keywords = "Delhi to Barkot cab, Barkot taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Barkot, HyCross rental, Barkot Temple tour, Yamunotri gateway package";
 ?>
 <!DOCTYPE html>

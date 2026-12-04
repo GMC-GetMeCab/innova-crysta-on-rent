@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chhibramau";
 $sourceCity = "Delhi";
-$distance = 240; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 480 km (going + returning)
+$distance = 330; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 660 km (going + returning)
 $travelTime = "5-6 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Chhibramau, Historical Monuments, Local Temples, Cultural Heritage";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chhibramau Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chhibramau cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 240 km, 24/7 service. Visit Chhibramau & Historical Sites.";
+$pageDesc = "Book Delhi to Chhibramau cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Chhibramau & Historical Sites.";
 $keywords = "Delhi to Chhibramau cab, Chhibramau taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chhibramau, HyCross rental, Uttar Pradesh travel";
 ?>
 <!DOCTYPE html>

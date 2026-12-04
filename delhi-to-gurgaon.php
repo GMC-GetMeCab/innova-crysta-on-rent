@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Gurgaon";
 $sourceCity = "Delhi";
-$distance = 270; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 30; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 60 km (going + returning)
+$travelTime = "1-2 hours";
 $state = "North India";
 $popularFor = "Gurgaon Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Gurgaon Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Gurgaon cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Gurgaon Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Gurgaon cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 30 km, 24/7 service. Visit Gurgaon Fort & Historical Sites.";
 $keywords = "Delhi to Gurgaon cab, Gurgaon taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Gurgaon, HyCross rental, Gurgaon Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

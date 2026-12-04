@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Mandi";
 $sourceCity = "Delhi";
-$distance = 250; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-5 hours";
+$distance = 430; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 860 km (going + returning)
+$travelTime = "9-10 hours";
 $state = "North India";
 $popularFor = "Mandi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Mandi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Mandi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Mandi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Mandi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 430 km, 24/7 service. Visit Mandi Fort & Historical Sites.";
 $keywords = "Delhi to Mandi cab, Mandi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Mandi, HyCross rental, Mandi Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Pratapgarh Uttar Pradesh";
 $sourceCity = "Delhi";
-$distance = 440; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "8-9 hours";
+$distance = 680; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1360 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "North India";
 $popularFor = "Pratapgarh Uttar Pradesh Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Pratapgarh Uttar Pradesh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Pratapgarh Uttar Pradesh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 440 km, 24/7 service. Visit Pratapgarh Uttar Pradesh Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Pratapgarh Uttar Pradesh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 680 km, 24/7 service. Visit Pratapgarh Uttar Pradesh Fort & Historical Sites.";
 $keywords = "Delhi to Pratapgarh Uttar Pradesh cab, Pratapgarh Uttar Pradesh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Pratapgarh Uttar Pradesh, HyCross rental, Pratapgarh Uttar Pradesh Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

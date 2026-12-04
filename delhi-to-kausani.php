@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Kausani";
 $sourceCity = "Delhi";
-$distance = 270; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 420; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 840 km (going + returning)
+$travelTime = "9-10 hours";
 $state = "North India";
 $popularFor = "Kausani Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Kausani Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Kausani cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Kausani Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Kausani cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 420 km, 24/7 service. Visit Kausani Fort & Historical Sites.";
 $keywords = "Delhi to Kausani cab, Kausani taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kausani, HyCross rental, Kausani Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

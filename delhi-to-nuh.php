@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Nuh";
 $sourceCity = "Delhi";
-$distance = 230; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "4-5 hours";
+$distance = 80; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 160 km (going + returning)
+$travelTime = "1-2 hours";
 $state = "North India";
 $popularFor = "Nuh Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Nuh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Nuh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 230 km, 24/7 service. Visit Nuh Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Nuh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 80 km, 24/7 service. Visit Nuh Fort & Historical Sites.";
 $keywords = "Delhi to Nuh cab, Nuh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nuh, HyCross rental, Nuh Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Hindaun City";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 270; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 540 km (going + returning)
+$travelTime = "4-5 hours";
 $state = "North India";
 $popularFor = "Hindaun City Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Hindaun City Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Hindaun City cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Hindaun City Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Hindaun City cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Hindaun City Fort & Historical Sites.";
 $keywords = "Delhi to Hindaun City cab, Hindaun City taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Hindaun City, HyCross rental, Hindaun City Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

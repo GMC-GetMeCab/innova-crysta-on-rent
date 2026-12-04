@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bhagega";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 640 km (going + returning)
-$travelTime = "7-8 hours";
+$distance = 180; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 360 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "Rajasthan";
 $popularFor = "Bhagega Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bhagega Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bhagega cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Bhagega Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Bhagega cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 180 km, 24/7 service. Visit Bhagega Fort & Historical Sites.";
 $keywords = "Delhi to Bhagega cab, Bhagega taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bhagega, HyCross rental, Bhagega Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

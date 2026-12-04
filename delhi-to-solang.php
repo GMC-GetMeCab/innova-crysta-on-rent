@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Solang";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 555; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1110 km (going + returning)
+$travelTime = "12-13 hours";
 $state = "North India";
 $popularFor = "Solang Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Solang Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Solang cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Solang Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Solang cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 555 km, 24/7 service. Visit Solang Fort & Historical Sites.";
 $keywords = "Delhi to Solang cab, Solang taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Solang, HyCross rental, Solang Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

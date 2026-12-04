@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Sirhind Fatehgarh Sahib";
 $sourceCity = "Delhi";
-$distance = 430; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "8-9 hours";
+$distance = 290; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 580 km (going + returning)
+$travelTime = "5-6 hours";
 $state = "North India";
 $popularFor = "Sirhind Fatehgarh Sahib Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Sirhind Fatehgarh Sahib Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Sirhind Fatehgarh Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 430 km, 24/7 service. Visit Sirhind Fatehgarh Sahib Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Sirhind Fatehgarh Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Sirhind Fatehgarh Sahib Fort & Historical Sites.";
 $keywords = "Delhi to Sirhind Fatehgarh Sahib cab, Sirhind Fatehgarh Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sirhind Fatehgarh Sahib, HyCross rental, Sirhind Fatehgarh Sahib Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Colonelganj";
 $sourceCity = "Delhi";
-$distance = 525; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 1050 km (going + returning)
-$travelTime = "9-10 hours";
+$distance = 650; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1300 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Saryu River, Jhali Dham, Prithvi Nathan Mahadeo Temple, Local Markets, Gonda District";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Colonelganj Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Colonelganj cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 525 km, 24/7 service. Visit Saryu River & Jhali Dham.";
+$pageDesc = "Book Delhi to Colonelganj cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 650 km, 24/7 service. Visit Saryu River & Jhali Dham.";
 $keywords = "Delhi to Colonelganj cab, Colonelganj taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Colonelganj, HyCross rental, Gonda travel, Saryu River, Uttar Pradesh travel";
 ?>
 <!DOCTYPE html>

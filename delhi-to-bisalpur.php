@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bisalpur";
 $sourceCity = "Delhi";
-$distance = 520; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 1040 km (going + returning)
-$travelTime = "11-12 hours";
+$distance = 400; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 800 km (going + returning)
+$travelTime = "6-7 hours";
 $state = "Rajasthan";
 $popularFor = "Bisalpur Dam, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bisalpur Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bisalpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 520 km, 24/7 service. Visit Bisalpur Dam & Historical Sites.";
+$pageDesc = "Book Delhi to Bisalpur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 400 km, 24/7 service. Visit Bisalpur Dam & Historical Sites.";
 $keywords = "Delhi to Bisalpur cab, Bisalpur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bisalpur, HyCross rental, Bisalpur Dam tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

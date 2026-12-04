@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chipyana Khurd Urf Tigri";
 $sourceCity = "Delhi";
-$distance = 55; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 110 km (going + returning)
-$travelTime = "1.5-2 hours";
+$distance = 30; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 60 km (going + returning)
+$travelTime = "1-2 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Chipyana Khurd, Tigri, Historical Sites, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chipyana Khurd Urf Tigri Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chipyana Khurd Urf Tigri cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 55 km, 24/7 service. Visit Chipyana Khurd & Tigri.";
+$pageDesc = "Book Delhi to Chipyana Khurd Urf Tigri cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 30 km, 24/7 service. Visit Chipyana Khurd & Tigri.";
 $keywords = "Delhi to Chipyana Khurd cab, Delhi to Tigri cab, Chipyana Khurd taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chipyana Khurd, Tigri taxi, Uttar Pradesh travel";
 ?>
 <!DOCTYPE html>

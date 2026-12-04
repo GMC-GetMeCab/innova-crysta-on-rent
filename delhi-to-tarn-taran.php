@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Tarn Taran";
 $sourceCity = "Delhi";
-$distance = 300; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-6 hours";
+$distance = 470; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 940 km (going + returning)
+$travelTime = "8-9 hours";
 $state = "North India";
 $popularFor = "Tarn Taran Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Tarn Taran Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Tarn Taran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 300 km, 24/7 service. Visit Tarn Taran Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Tarn Taran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 470 km, 24/7 service. Visit Tarn Taran Fort & Historical Sites.";
 $keywords = "Delhi to Tarn Taran cab, Tarn Taran taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Tarn Taran, HyCross rental, Tarn Taran Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

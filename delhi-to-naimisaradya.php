@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Naimisaradya";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 460; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 920 km (going + returning)
+$travelTime = "7-8 hours";
 $state = "North India";
 $popularFor = "Naimisaradya Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Naimisaradya Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Naimisaradya cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Naimisaradya Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Naimisaradya cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 460 km, 24/7 service. Visit Naimisaradya Fort & Historical Sites.";
 $keywords = "Delhi to Naimisaradya cab, Naimisaradya taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Naimisaradya, HyCross rental, Naimisaradya Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

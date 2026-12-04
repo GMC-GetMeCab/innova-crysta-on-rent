@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Awagarh";
 $sourceCity = "Delhi";
-$distance = 210; // km (one way)
-$totalKm = $distance * 2; // 420 km (going + returning)
+$distance = 250; // km (one way)
+$totalKm = $distance * 2; // 500 km (going + returning)
 $travelTime = "4-5 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Awagarh Fort, Historical Monuments, Local Temples, Cultural Heritage";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Awagarh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Awagarh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 210 km, 24/7 service. Visit Awagarh Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Awagarh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Awagarh Fort & Historical Monuments.";
 $keywords = "Delhi to Awagarh cab, Awagarh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Awagarh, HyCross rental, Awagarh Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

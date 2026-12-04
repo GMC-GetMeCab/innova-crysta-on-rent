@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chaubatia";
 $sourceCity = "Delhi";
-$distance = 290; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 580 km (going + returning)
-$travelTime = "7-8 hours";
+$distance = 370; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 740 km (going + returning)
+$travelTime = "8-9 hours";
 $state = "Uttarakhand";
 $popularFor = "Chaubatia Gardens, Fruit Orchards, Scenic Beauty, Nature Walks, Himalayan Views";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chaubatia Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chaubatia cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Explore Chaubatia Gardens & Fruit Orchards.";
+$pageDesc = "Book Delhi to Chaubatia cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 370 km, 24/7 service. Explore Chaubatia Gardens & Fruit Orchards.";
 $keywords = "Delhi to Chaubatia cab, Chaubatia taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chaubatia, HyCross rental, Chaubatia Gardens tour, Uttarakhand travel";
 ?>
 <!DOCTYPE html>

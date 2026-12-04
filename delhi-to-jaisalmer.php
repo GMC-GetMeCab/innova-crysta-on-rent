@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Jaisalmer";
 $sourceCity = "Delhi";
-$distance = 290; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 780; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1560 km (going + returning)
+$travelTime = "13-14 hours";
 $state = "North India";
 $popularFor = "Jaisalmer Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Jaisalmer Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Jaisalmer cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Jaisalmer Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Jaisalmer cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 780 km, 24/7 service. Visit Jaisalmer Fort & Historical Sites.";
 $keywords = "Delhi to Jaisalmer cab, Jaisalmer taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jaisalmer, HyCross rental, Jaisalmer Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

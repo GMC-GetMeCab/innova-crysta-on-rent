@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Ghoti Budruk";
 $sourceCity = "Delhi";
-$distance = 320; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
+$distance = 1250; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 2500 km (going + returning)
+$travelTime = "28-29 hours";
 $state = "North India";
 $popularFor = "Ghoti Budruk Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Ghoti Budruk Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Ghoti Budruk cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 320 km, 24/7 service. Visit Ghoti Budruk Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Ghoti Budruk cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1250 km, 24/7 service. Visit Ghoti Budruk Fort & Historical Sites.";
 $keywords = "Delhi to Ghoti Budruk cab, Ghoti Budruk taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Ghoti Budruk, HyCross rental, Ghoti Budruk Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

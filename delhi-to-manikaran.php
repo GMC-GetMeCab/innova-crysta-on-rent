@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Manikaran";
 $sourceCity = "Delhi";
-$distance = 290; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 520; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 1040 km (going + returning)
+$travelTime = "11-12 hours";
 $state = "North India";
 $popularFor = "Manikaran Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Manikaran Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Manikaran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Manikaran Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Manikaran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 520 km, 24/7 service. Visit Manikaran Fort & Historical Sites.";
 $keywords = "Delhi to Manikaran cab, Manikaran taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Manikaran, HyCross rental, Manikaran Fort tour, North India heritage travel";
 ?>
 <!DOCTYPE html>

@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bilgram";
 $sourceCity = "Delhi";
-$distance = 380; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 760 km (going + returning)
+$distance = 450; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 900 km (going + returning)
 $travelTime = "7-8 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Sufi Shrines, Bilgram Sharif, Local Markets, Historical Mosques, Cultural Heritage";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bilgram Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bilgram cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 380 km, 24/7 service. Visit Bilgram Sharif & Sufi Shrines.";
+$pageDesc = "Book Delhi to Bilgram cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 450 km, 24/7 service. Visit Bilgram Sharif & Sufi Shrines.";
 $keywords = "Delhi to Bilgram cab, Bilgram taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bilgram, HyCross rental, Bilgram Sharif tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

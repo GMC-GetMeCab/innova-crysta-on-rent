@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Atarra";
 $sourceCity = "Delhi";
-$distance = 750; // km (one way)
-$totalKm = $distance * 2; // 1500 km (going + returning)
-$travelTime = "13-15 hours";
+$distance = 580; // km (one way)
+$totalKm = $distance * 2; // 1160 km (going + returning)
+$travelTime = "9-10 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Atarra Fort, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Atarra Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Atarra cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 750 km, 24/7 service. Visit Atarra Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Atarra cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 580 km, 24/7 service. Visit Atarra Fort & Historical Monuments.";
 $keywords = "Delhi to Atarra cab, Atarra taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Atarra, HyCross rental, Atarra Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

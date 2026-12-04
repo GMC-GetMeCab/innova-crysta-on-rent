@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Adampur";
 $sourceCity = "Delhi";
-$distance = 210; // km (one way)
-$totalKm = $distance * 2; // 420 km (going + returning)
-$travelTime = "4-5 hours";
+$distance = 385; // km (one way)
+$totalKm = $distance * 2; // 770 km (going + returning)
+$travelTime = "6-7 hours";
 $state = "Punjab";
 $popularFor = "Adampur Fort, Historical Monuments, Local Markets";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Adampur Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Adampur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 210 km, 24/7 service.";
+$pageDesc = "Book Delhi to Adampur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 385 km, 24/7 service.";
 $keywords = "Delhi to Adampur cab, Adampur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Adampur, HyCross rental, Adampur Fort tour";
 ?>
 <!DOCTYPE html>

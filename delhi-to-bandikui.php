@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bandikui";
 $sourceCity = "Delhi";
-$distance = 260; // km (one way)
-$totalKm = $distance * 2; // 520 km (going + returning)
-$travelTime = "5-6 hours";
+$distance = 200; // km (one way)
+$totalKm = $distance * 2; // 400 km (going + returning)
+$travelTime = "3-4 hours";
 $state = "Rajasthan";
 $popularFor = "Bandikui Fort, Historical Monuments, Jain Temples, Cultural Heritage, Local Markets";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bandikui Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bandikui cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 260 km, 24/7 service. Visit Bandikui Fort & Jain Temples.";
+$pageDesc = "Book Delhi to Bandikui cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 200 km, 24/7 service. Visit Bandikui Fort & Jain Temples.";
 $keywords = "Delhi to Bandikui cab, Bandikui taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bandikui, HyCross rental, Bandikui Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

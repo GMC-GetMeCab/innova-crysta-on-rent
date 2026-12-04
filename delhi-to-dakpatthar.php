@@ -15,8 +15,8 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Dakpathar";
 $sourceCity = "Delhi";
-$distance = 240; // km (one way) – actual road distance approx.
-$totalKm = $distance * 2; // 480 km (going + returning)
+$distance = 300; // km (one way) – actual road distance approx.
+$totalKm = $distance * 2; // 600 km (going + returning)
 $travelTime = "5-6 hours";
 $state = "Uttarakhand";
 $popularFor = "Dakpathar Barrage, Yamuna River, Asan Barrage, Bird Watching, Water Sports";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Dakpathar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Dakpathar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 240 km, 24/7 service. Visit Dakpathar Barrage & Asan Barrage.";
+$pageDesc = "Book Delhi to Dakpathar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 300 km, 24/7 service. Visit Dakpathar Barrage & Asan Barrage.";
 $keywords = "Delhi to Dakpathar cab, Dakpathar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Dakpathar, HyCross rental, Dakpathar Barrage tour, Asan Barrage, Uttarakhand travel";
 ?>
 <!DOCTYPE html>
