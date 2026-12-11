@@ -59,12 +59,12 @@ $keywords = "Delhi to Ganj Dundwara cab, Ganj Dundwara taxi booking, Innova Crys
     <title><?php echo htmlspecialchars($pageTitle); ?></title>
     <meta name="description" content="<?php echo htmlspecialchars($pageDesc); ?>">
     <meta name="keywords" content="<?php echo htmlspecialchars($keywords); ?>">
-    <link rel="canonical" href="https://innovacrystaonrentdelhi.com/delhi-to-ganj-dundwara.php">
+    <link rel="canonical" href="https://innovacrystarent.com/delhi-to-ganj-dundwara.php">
     
     <!-- Open Graph -->
     <meta property="og:title" content="<?php echo htmlspecialchars($pageTitle); ?>">
     <meta property="og:description" content="<?php echo htmlspecialchars($pageDesc); ?>">
-    <meta property="og:url" content="https://innovacrystaonrentdelhi.com/delhi-to-ganj-dundwara.php">
+    <meta property="og:url" content="https://innovacrystarent.com/delhi-to-ganj-dundwara.php">
     <meta property="og:type" content="website">
     
     <!-- Schema.org Markup -->

@@ -59,12 +59,12 @@ $keywords = "Delhi to Prayagraj cab, Prayagraj taxi booking, Innova Crysta rent 
     <title><?php echo htmlspecialchars($pageTitle); ?></title>
     <meta name="description" content="<?php echo htmlspecialchars($pageDesc); ?>">
     <meta name="keywords" content="<?php echo htmlspecialchars($keywords); ?>">
-    <link rel="canonical" href="https://innovacrystaonrentdelhi.com/delhi-to-prayagraj.php">
+    <link rel="canonical" href="https://innovacrystarent.com/delhi-to-prayagraj.php">
     
     <!-- Open Graph -->
     <meta property="og:title" content="<?php echo htmlspecialchars($pageTitle); ?>">
     <meta property="og:description" content="<?php echo htmlspecialchars($pageDesc); ?>">
-    <meta property="og:url" content="https://innovacrystaonrentdelhi.com/delhi-to-prayagraj.php">
+    <meta property="og:url" content="https://innovacrystarent.com/delhi-to-prayagraj.php">
     <meta property="og:type" content="website">
     
     <!-- Schema.org Markup -->

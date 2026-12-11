@@ -6758,7 +6758,7 @@ foreach ($blogs as $b) {
 }
 $related = array_slice($related, 0, 3);
 
-$article_url = 'https://innovacrystaonrentdelhi.com/blog.php?slug=' . rawurlencode($single_blog['slug']);
+$article_url = 'https://innovacrystarent.com/blog.php?slug=' . rawurlencode($single_blog['slug']);
 $share_text = $single_blog['route_title'];
 $route_label = $single_blog['from_city'] . ' to ' . $single_blog['to_city'];
 $is_guide = !empty($single_blog['guide']); // topic guides (fares, safety, tours) that are not one city-to-city route
