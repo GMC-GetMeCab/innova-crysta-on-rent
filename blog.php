@@ -61,6 +61,1041 @@ $blogs = [
         '
     ],
     [
+        'id' => 101,
+        'slug' => 'one-way-vs-round-trip-cab-from-delhi',
+        'guide' => true,
+        'facts' => ['Topic' => 'Cab fares', 'Reading for' => 'All travellers', 'Vehicle' => 'Innova Crysta'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'One Way or Round Trip Cab from Delhi? How to Choose and Save Money',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/one-way-vs-round-trip-cab.jpg',
+        'distance' => 'Cab fares',
+        'duration' => 'All travellers',
+        'highway' => '',
+        'best_time' => 'Innova Crysta',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'One way or round trip cab from Delhi: which one is cheaper? Simple rules, real examples with Innova Crysta fares and questions to ask before you book.',
+        'highlights' => [
+            'A round trip keeps the cab with you',
+            'One way suits stays of four days or more',
+            'Always compare the total, not the per km rate',
+            'Ask who pays toll, parking and GST'
+        ],
+        'content' => '<p class="lead">You are going to Jaipur for a wedding and coming back after five days. Should you keep the cab, or book two one way drops? The wrong choice can cost thousands of rupees. The right one takes two minutes to work out.</p>
+
+<h3>What is the difference?</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Point</th><th>One way</th><th>Round trip</th></tr></thead>
+<tbody>
+<tr><td>Car after the drop</td><td>Goes back to Delhi</td><td>Stays with you</td></tr>
+<tr><td>You pay for</td><td>The drop, plus the driver\'s return</td><td>Days and kilometres</td></tr>
+<tr><td>Sightseeing</td><td>Usually not included</td><td>Included within your km</td></tr>
+<tr><td>Best when you stay</td><td>4 days or more</td><td>1 to 3 days</td></tr>
+</tbody>
+</table></div>
+
+<p><strong>Good to know:</strong> a one way fare is not half of a round trip. The car has to come back to Delhi, often empty, so the quote covers part of that journey.</p>
+
+<h3>How our round trip fare works</h3>
+
+<p>A 7 seater Innova Crysta is <strong>₹5,800 per day with 250 km per day included.</strong> Extra kilometres are ₹18 each. Fuel, toll and driver are included. GST is extra.</p>
+
+<p><strong>Example, Delhi to Jaipur and back in 2 days:</strong></p>
+
+<ul>
+  <li>Distance: 520 km. Included: 500 km.</li>
+  <li>Two days: ₹11,600. Extra 20 km: ₹360.</li>
+  <li><strong>Total: about ₹11,960,</strong> and the car is with you for sightseeing.</li>
+</ul>
+
+<h3>Three real situations</h3>
+
+<p><strong>1. Two days in Haridwar.</strong> Choose a <strong>round trip.</strong> It is 440 km, inside the 500 km included, so the estimate is ₹11,600, with temple visits by the same car.</p>
+
+<p><strong>2. Ten days at home in Chandigarh.</strong> Choose <strong>two one way drops.</strong> Paying for ten days of a parked car makes no sense.</p>
+
+<p><strong>3. Four days in Manali.</strong> Compare both. You will need local taxis to Solang and Naggar if you release the car, and that adds up quickly for a family.</p>
+
+<h3>A simple rule</h3>
+
+<p>Add up these two numbers:</p>
+
+<ul>
+  <li><strong>A:</strong> round trip total for all your days</li>
+  <li><strong>B:</strong> one way drop, plus local taxis, plus the return drop</li>
+</ul>
+
+<p>If A is only a little higher, choose the round trip. The same driver, the same seat and no waiting are worth it.</p>
+
+<h3>Save on both types</h3>
+
+<ul>
+  <li>Travel on weekdays, if you can.</li>
+  <li>Combine places in a loop instead of returning the same way.</li>
+  <li>Book return drops early around long weekends.</li>
+  <li>Keep your pickup points close together.</li>
+  <li>Start after 6 AM and finish before 10 PM, as night driving can cost more.</li>
+</ul>
+
+<h3>Ask before you pay</h3>
+
+<ul>
+  <li>Is toll, state tax and driver allowance included?</li>
+  <li>Who pays for parking and GST?</li>
+  <li>How many kilometres are included, and what is the extra rate?</li>
+  <li>For a one way drop, is the fare fixed to my exact address?</li>
+</ul>
+
+<p>See all rates on the <a href="fleet.php">fleet page</a>, or read <a href="blog.php?slug=how-outstation-cab-fare-is-calculated">how outstation cab fares work</a>.</p>
+<p class="photo-credit"><small>Cover photo: TeshTesh, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Road_India_National_Highway_NH_11_March_2015.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 102,
+        'slug' => 'how-outstation-cab-fare-is-calculated',
+        'guide' => true,
+        'facts' => ['Topic' => 'Cab fares', 'Daily limit' => '250 km per day', 'Vehicle' => 'Innova Crysta and HyCross'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'How Is an Outstation Cab Fare Calculated? Simple Examples with Innova Crysta',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/how-outstation-cab-fare-is-calculated.jpg',
+        'distance' => 'Cab fares',
+        'duration' => '250 km per day',
+        'highway' => '',
+        'best_time' => 'Innova Crysta and HyCross',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Understand outstation cab fares in five minutes: daily km limit, extra km, toll, driver charges and GST, with worked Innova Crysta examples from Delhi.',
+        'highlights' => [
+            'Daily fare includes 250 km',
+            'Kilometres of all days are added together',
+            'Distance is counted from pickup back to Delhi',
+            'Compare quotes by total cost'
+        ],
+        'content' => '<p class="lead">Two companies quote you ₹14 and ₹18 per km for the same trip, and the ₹14 bill ends up higher. How? Because the rate is only one part of the fare. Once you know the five parts, nobody can surprise you.</p>
+
+<h3>The five parts of a cab fare</h3>
+
+<ul>
+  <li><strong>Daily fare:</strong> a fixed amount for each calendar day.</li>
+  <li><strong>Included kilometres:</strong> normally 250 km per day.</li>
+  <li><strong>Extra kilometres:</strong> charged per km above that.</li>
+  <li><strong>Extras:</strong> toll, state tax, parking, driver allowance and night charge. Some companies include these, and some do not.</li>
+  <li><strong>GST:</strong> added at the end.</li>
+</ul>
+
+<h3>Our rates</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>Per day, 250 km included</th><th>Extra km</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>₹5,800</td><td>₹18</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>₹6,000</td><td>₹20</td></tr>
+<tr><td>Innova HyCross</td><td>₹6,500</td><td>₹25</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included. GST is extra. Please confirm parking and night charges for your trip when you book.</p>
+
+<h3>The formula</h3>
+
+<p><strong>Total = (days × daily fare) + (extra km × extra rate)</strong></p>
+
+<p>Kilometres of all days are added together. A long first day and a quiet second day balance out.</p>
+
+<h3>Three worked examples, 7 seater</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Trip</th><th>Total km</th><th>Included</th><th>Fare</th></tr></thead>
+<tbody>
+<tr><td>Agra, 1 day</td><td>466</td><td>250</td><td>₹5,800 + 216 × ₹18 = <strong>₹9,688</strong></td></tr>
+<tr><td>Haridwar, 2 days</td><td>440</td><td>500</td><td><strong>₹11,600</strong></td></tr>
+<tr><td>Manali, 5 days</td><td>1,080</td><td>1,250</td><td><strong>₹29,000</strong></td></tr>
+</tbody>
+</table></div>
+
+<p>Local sightseeing adds kilometres. In the Manali example you still have 170 km left, enough for Solang and Naggar.</p>
+
+<h3>Why one extra day can cost little</h3>
+
+<p>A one-day Agra trip is ₹9,688. Two days are ₹11,600. For under ₹2,000 more, you get a night in Agra, a Taj sunrise and no rush. Always ask for both prices.</p>
+
+<h3>Where does the meter start?</h3>
+
+<p>Outstation trips count from pickup to your return drop. If your home is in Gurugram and the car comes from Rohini, ask whether the distance to reach you is charged. Good companies tell you clearly.</p>
+
+<h3>Day means calendar day</h3>
+
+<p>Most operators count from midnight to midnight, and not 24 hours. Leaving at 10 PM on Friday and returning on Sunday is <strong>three days.</strong> Starting at 5 AM on Saturday makes it two.</p>
+
+<h3>Compare two quotes fairly</h3>
+
+<ul>
+  <li>Ask each for the <strong>total</strong> with all taxes.</li>
+  <li>Give both the same dates, stops and pickup point.</li>
+  <li>Check the car\'s model and year.</li>
+  <li>Ask about extra km and extra hour rates.</li>
+  <li>Get it in writing on WhatsApp.</li>
+</ul>
+
+<p>Planning a longer stay? See <a href="blog.php?slug=one-way-vs-round-trip-cab-from-delhi">one way or round trip</a>, or check your route from our <a href="destinations.php">destinations</a>.</p>
+<p class="photo-credit"><small>Cover photo: TeshTesh, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Road_Toll_Plaza_National_Highway_11_India_March_2015.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 103,
+        'slug' => 'winter-fog-driving-safety-tips-delhi',
+        'guide' => true,
+        'facts' => ['Season' => 'December to January', 'Safest hours' => '10 AM to 5 PM', 'Good for' => 'All road trips'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Winter Fog Driving from Delhi: A Passenger\'s Safety Guide for December and January',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/winter-fog-driving-safety.jpg',
+        'distance' => 'December to January',
+        'duration' => '10 AM to 5 PM',
+        'highway' => '',
+        'best_time' => 'All road trips',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Travelling by road from Delhi in fog? Safe start times, which highways are worst, what your driver should do and what passengers can do to stay safe.',
+        'highlights' => [
+            'Start after the fog lifts',
+            'Keep a spare half day',
+            'Never stop on the highway lane',
+            'Everyone wears a seat belt'
+        ],
+        'content' => '<p class="lead">From late December to the end of January, fog can cut visibility on North Indian highways to a few metres. Most of us are passengers, so what can we do? More than you think. The <strong>start time</strong> you choose is the most important safety decision of the whole trip.</p>
+
+<h3>When is fog the worst?</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Time</th><th>Risk</th><th>Advice</th></tr></thead>
+<tbody>
+<tr><td>10 PM to 4 AM</td><td>High</td><td>Do not travel</td></tr>
+<tr><td>4 AM to 9 AM</td><td>Highest</td><td>Wait at home or at the hotel</td></tr>
+<tr><td>10 AM to 5 PM</td><td>Lowest</td><td>Best driving window</td></tr>
+<tr><td>After 6 PM</td><td>Rising</td><td>Finish the day\'s drive</td></tr>
+</tbody>
+</table></div>
+
+<h3>Which roads get it most?</h3>
+
+<ul>
+  <li><strong>Yamuna Expressway to Agra:</strong> river side and open fields</li>
+  <li><strong>Delhi to Chandigarh and Amritsar:</strong> dense around Panipat, Karnal and Ambala</li>
+  <li><strong>Delhi to Lucknow:</strong> long foggy stretches</li>
+  <li><strong>Delhi to Haridwar:</strong> patches near canals</li>
+</ul>
+
+<p>Roads to Jaipur are usually better after Behror. Hill towns often sit above the fog in bright sun, so the risk is in the plains.</p>
+
+<h3>Plan your trip around it</h3>
+
+<ul>
+  <li>Keep <strong>half a day spare</strong> on both sides.</li>
+  <li>Take an afternoon return train or flight, never a morning one.</li>
+  <li>Reach the hotel by 6 PM.</li>
+  <li>Book rooms with free date change, if you can.</li>
+</ul>
+
+<h3>What a good driver does</h3>
+
+<ul>
+  <li>Uses low beam and fog lamps. High beam makes a white wall.</li>
+  <li>Stays in lane and doubles the gap.</li>
+  <li>Keeps music low and a window slightly open to hear traffic.</li>
+  <li>Clears the glass with AC and heater together.</li>
+  <li>Keeps hazard lights for when the car is <strong>stopped,</strong> as blinking while moving confuses others.</li>
+  <li>Stops at a dhaba or fuel station if he or she cannot see, and <strong>never on the shoulder.</strong></li>
+</ul>
+
+<h3>What passengers can do</h3>
+
+<ul>
+  <li>Say it clearly: "We are not in a hurry."</li>
+  <li>Wear seat belts, <strong>in the back seats also.</strong></li>
+  <li>Do not keep calling the driver to ask when he or she will arrive.</li>
+  <li>Offer tea and a break every two hours.</li>
+  <li>If the driver wants to wait, agree.</li>
+</ul>
+
+<h3>If the car breaks down</h3>
+
+<ul>
+  <li>Move fully off the road, if possible.</li>
+  <li>Switch on hazard lights and place the warning triangle well behind.</li>
+  <li><strong>Get everyone out from the safe side</strong> and stand far behind the barrier.</li>
+  <li>Call the highway helpline <strong>1033,</strong> or <strong>112</strong> in an emergency.</li>
+</ul>
+
+<h3>Keep in the car</h3>
+
+<p>Blankets, water, biscuits, a torch, a power bank, medicines and a warm cap for each child. A two-hour wait becomes easy with these.</p>
+
+<p>Planning a winter trip? See our <a href="blog.php?slug=best-winter-tours-from-delhi-by-innova-crysta">winter tours from Delhi</a>.</p>
+<p class="photo-credit"><small>Cover photo: Ian Brown, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_India_2012.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 104,
+        'slug' => 'best-winter-tours-from-delhi-by-innova-crysta',
+        'guide' => true,
+        'facts' => ['Season' => 'December to February', 'Trip length' => '1 to 6 days', 'Vehicle' => 'Innova Crysta'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => '8 Best Winter Tours from Delhi by Innova Crysta: Sun, Snow and Safari',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/best-winter-tours-from-delhi.jpg',
+        'distance' => 'December to February',
+        'duration' => '1 to 6 days',
+        'highway' => '',
+        'best_time' => 'Innova Crysta',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Eight winter tours from Delhi for families by Innova Crysta: Jaipur, Udaipur, Shimla, Manali, Corbett, Bharatpur and more, with days and fare estimates.',
+        'highlights' => [
+            'Rajasthan for sunshine',
+            'Himachal for snow',
+            'Corbett and Bharatpur for wildlife',
+            'Fares from ₹11,600 for two days'
+        ],
+        'content' => '<p class="lead">Delhi winters are grey, but drive a few hours and you can have desert sun, fresh snow or ten thousand birds. Here are eight trips that fit a family of six in one Innova Crysta, sorted by what you want.</p>
+
+<h3>All eight at a glance</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Trip</th><th>Days</th><th>Best for</th><th>7 seater fare</th></tr></thead>
+<tbody>
+<tr><td>Bharatpur birds</td><td>2</td><td>Children, photographers</td><td>₹11,600</td></tr>
+<tr><td>Jaipur</td><td>2</td><td>First trip, shopping</td><td>₹11,960</td></tr>
+<tr><td>Haridwar and Rishikesh</td><td>2</td><td>Elders, aarti</td><td>₹11,600</td></tr>
+<tr><td>Jim Corbett</td><td>2</td><td>Tiger safari</td><td>₹11,600</td></tr>
+<tr><td>Shimla and Kufri</td><td>3</td><td>First snow</td><td>₹17,400</td></tr>
+<tr><td>Amritsar</td><td>3</td><td>Food and faith</td><td>₹20,100</td></tr>
+<tr><td>Manali</td><td>5</td><td>Real snow</td><td>₹29,000</td></tr>
+<tr><td>Jaipur and Udaipur</td><td>6</td><td>Royal holiday</td><td>₹34,800</td></tr>
+</tbody>
+</table></div>
+
+<p>Estimates use ₹5,800 per day with 250 km included, and ₹18 per extra km. Fuel, toll and driver are included; GST is extra.</p>
+
+<h3>For sunshine: Rajasthan</h3>
+
+<p><strong>Jaipur</strong> gives you forts and bazaars within five hours. <strong>Udaipur</strong> is the romantic one, with lake hotels and boat rides. Days are around 22 degrees and nights are cold, so pack for both. Read our <a href="blog.php?slug=delhi-to-jaipur-road-trip-guide">Jaipur guide</a>.</p>
+
+<h3>For snow: Himachal</h3>
+
+<p><strong>Shimla and Kufri</strong> are closest, though snow is never certain. <strong>Manali</strong> has a much better chance, at Solang. Go between 10 January and 20 February, on a weekday, and read our <a href="blog.php?slug=shimla-manali-winter-tour-innova-crysta-6-days">6 day Himachal plan</a>.</p>
+
+<h3>For wildlife</h3>
+
+<p><strong>Bharatpur</strong> fills with migratory birds from December to February. Hire a cycle rickshaw with a guide and bring binoculars. <strong>Corbett</strong> safaris need permits, so book them online weeks before.</p>
+
+<h3>For faith and food</h3>
+
+<p><strong>Haridwar and Rishikesh</strong> are calm in winter, with cold mornings and clear water. From January to April 2027, the <a href="blog.php?slug=haridwar-kumbh-mela-2027-by-innova-crysta">Kumbh Mela</a> makes it special and crowded. <strong>Amritsar</strong> in winter means sarson da saag, hot jalebi and the Golden Temple in soft light.</p>
+
+<h3>Which one is for you?</h3>
+
+<ul>
+  <li><strong>Baby or grandparents along:</strong> Jaipur</li>
+  <li><strong>Never seen snow:</strong> Manali</li>
+  <li><strong>Only a weekend:</strong> Corbett or Bharatpur</li>
+  <li><strong>Anniversary:</strong> Udaipur</li>
+  <li><strong>Tight budget:</strong> Haridwar</li>
+</ul>
+
+<h3>Before you leave</h3>
+
+<ul>
+  <li>Start after 9 AM in fog season.</li>
+  <li>Book hotels with room heaters, and ask if they charge extra.</li>
+  <li>Carry one warm bag inside the cabin.</li>
+  <li>Avoid 24 December to 2 January, if you dislike crowds.</li>
+</ul>
+<p class="photo-credit"><small>Cover photo: Chainwit., CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 105,
+        'slug' => 'innova-crysta-vs-hycross-7-seater-vs-8-seater',
+        'guide' => true,
+        'facts' => ['Compares' => 'Crysta and HyCross', 'Rent from' => '₹5,800 per day', 'Seats' => '6 or 7 passengers'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Innova Crysta vs HyCross: 7 Seater or 8 Seater, Which Should You Rent?',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/innova-crysta-vs-hycross.jpg',
+        'distance' => 'Crysta and HyCross',
+        'duration' => '₹5,800 per day',
+        'highway' => '',
+        'best_time' => '6 or 7 passengers',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Innova Crysta or HyCross? 7 seater or 8 seater? Compare seats, legroom, luggage, hills, quietness and rent per day to choose the right car for your trip.',
+        'highlights' => [
+            '7 seater means six passengers plus the driver',
+            'Captain seats are best for elders',
+            'HyCross is quieter',
+            'Crysta is a strong choice for hills'
+        ],
+        'content' => '<p class="lead">"We are seven, so we need a 7 seater." Sorry, not quite! In a rental, the <strong>driver takes one seat.</strong> A 7 seater carries six guests, and an 8 seater carries seven. Here is everything else you should know before choosing.</p>
+
+<h3>Quick comparison</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Point</th><th>Crysta 7 seater</th><th>Crysta 8 seater</th><th>HyCross</th></tr></thead>
+<tbody>
+<tr><td>Passengers</td><td>6</td><td>7</td><td>6 to 7</td></tr>
+<tr><td>Middle row</td><td>Two captain seats</td><td>Bench for three</td><td>Depends on the version</td></tr>
+<tr><td>Engine</td><td>Diesel</td><td>Diesel</td><td>Petrol or petrol hybrid</td></tr>
+<tr><td>Cabin noise</td><td>Low</td><td>Low</td><td>Lowest</td></tr>
+<tr><td>Rent per day</td><td>₹5,800</td><td>₹6,000</td><td>₹6,500</td></tr>
+<tr><td>Extra km</td><td>₹18</td><td>₹20</td><td>₹25</td></tr>
+</tbody>
+</table></div>
+
+<p>Rent includes 250 km per day, fuel, toll and driver. GST is extra.</p>
+
+<h3>Choose the 7 seater Crysta if</h3>
+
+<ul>
+  <li>You are <strong>four to six</strong> people.</li>
+  <li>Elders are coming. Captain seats have armrests and a gap to walk through.</li>
+  <li>Your trip is long, above six hours.</li>
+</ul>
+
+<h3>Choose the 8 seater Crysta if</h3>
+
+<ul>
+  <li>You are <strong>exactly seven,</strong> or have three children for the middle row.</li>
+  <li>The trip is short, such as a city day or a wedding.</li>
+  <li>You want the lowest cost per person.</li>
+</ul>
+
+<h3>Choose the HyCross if</h3>
+
+<ul>
+  <li>You want the <strong>quietest and smoothest</strong> ride in the city.</li>
+  <li>It is for a VIP guest or airport pickup.</li>
+  <li>You prefer a newer design with a large glass area.</li>
+</ul>
+
+<h3>What about hills?</h3>
+
+<p>The Crysta is rear wheel driven, with a strong diesel engine that pulls well on steep climbs with a full load. The HyCross is front wheel driven and comfortable on good roads. For <strong>Spiti, Ladakh or rough roads,</strong> most people take the Crysta. For Shimla, Mussoorie or Nainital, either is fine.</p>
+
+<h3>The luggage truth</h3>
+
+<p>With the third row in use, all Innovas have a <strong>small boot.</strong></p>
+
+<div class="ba-table"><table>
+<thead><tr><th>People</th><th>Big suitcases that fit</th></tr></thead>
+<tbody>
+<tr><td>4</td><td>4</td></tr>
+<tr><td>5</td><td>3</td></tr>
+<tr><td>6</td><td>2, plus soft bags</td></tr>
+<tr><td>7</td><td>1 to 2 small bags</td></tr>
+</tbody>
+</table></div>
+
+<p>Need more? Ask about a roof carrier, or take two cars.</p>
+
+<h3>Best seat for each person</h3>
+
+<ul>
+  <li><strong>Elders:</strong> middle row captain seat</li>
+  <li><strong>Baby seat:</strong> middle row, so ask for seat belt details first</li>
+  <li><strong>Car sick person:</strong> front or middle row, never the last</li>
+  <li><strong>Tall person:</strong> front or middle row</li>
+  <li><strong>Children above eight:</strong> last row</li>
+</ul>
+
+<h3>More than seven people?</h3>
+
+<p>Two Innovas, or a larger van, will be more comfortable than squeezing in. Never overload: it is unsafe and against the law.</p>
+
+<p>See photos of each on our <a href="fleet.php">fleet page</a>.</p>
+<p class="photo-credit"><small>Cover photo: Premnath Kudva, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_side.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 106,
+        'slug' => 'delhi-airport-cab-innova-crysta-early-morning-flight',
+        'guide' => true,
+        'facts' => ['Airport' => 'IGI T1, T2 and T3', 'Covers' => 'Delhi NCR', 'Vehicle' => 'Innova Crysta'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Delhi Airport Cab by Innova Crysta: When to Leave for an Early Morning Flight',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/delhi-airport-cab-guide.jpg',
+        'distance' => 'IGI T1, T2 and T3',
+        'duration' => 'Delhi NCR',
+        'highway' => '',
+        'best_time' => 'Innova Crysta',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'What time should you leave for Delhi airport? Travel times from Noida, Gurugram, Rohini and more, fog season tips, luggage guide and cab booking advice.',
+        'highlights' => [
+            'Leave 4 hours before an international flight',
+            'Add an hour in fog',
+            'Check your terminal a day before',
+            'Six people with two big suitcases'
+        ],
+        'content' => '<p class="lead">A 6 AM flight sounds cheap, until you are standing on the road at 2 AM searching for a cab that takes four suitcases. Use this guide to know when to leave, and which car to book.</p>
+
+<h3>How early should you reach?</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Flight</th><th>Reach the airport</th><th>In fog season</th></tr></thead>
+<tbody>
+<tr><td>Domestic</td><td>2 hours before</td><td>2.5 hours before</td></tr>
+<tr><td>International</td><td>3 hours before</td><td>4 hours before</td></tr>
+</tbody>
+</table></div>
+
+<p>Check-in counters often close 60 minutes before departure. Once closed, no one can help.</p>
+
+<h3>Travel time to T3</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>From</th><th>3 to 5 AM</th><th>Rush hour</th></tr></thead>
+<tbody>
+<tr><td>Gurugram</td><td>25 to 40 min</td><td>45 to 75 min</td></tr>
+<tr><td>Dwarka</td><td>20 to 30 min</td><td>30 to 50 min</td></tr>
+<tr><td>South Delhi</td><td>30 to 40 min</td><td>50 to 80 min</td></tr>
+<tr><td>Rohini and Pitampura</td><td>45 to 55 min</td><td>75 to 100 min</td></tr>
+<tr><td>Noida</td><td>45 to 60 min</td><td>80 to 110 min</td></tr>
+<tr><td>Ghaziabad</td><td>60 to 70 min</td><td>90 to 120 min</td></tr>
+<tr><td>Faridabad</td><td>50 to 60 min</td><td>75 to 110 min</td></tr>
+</tbody>
+</table></div>
+
+<p>Add 15 to 20 minutes for Terminal 1 if you come from the T3 side by mistake!</p>
+
+<h3>Work out your pickup time</h3>
+
+<p><strong>Example:</strong> flight at 6:00 AM, domestic, from Noida in January.</p>
+
+<ul>
+  <li>Reach by 3:30 AM (2.5 hours before, for fog)</li>
+  <li>Drive of one hour in fog: leave at 2:30 AM</li>
+  <li>Loading bags: driver at your gate by <strong>2:15 AM</strong></li>
+</ul>
+
+<h3>Is one Innova enough?</h3>
+
+<ul>
+  <li><strong>6 people with cabin bags:</strong> yes</li>
+  <li><strong>6 people with 2 big suitcases:</strong> yes</li>
+  <li><strong>6 people with 6 big suitcases:</strong> no, take two cars</li>
+  <li><strong>4 people with 4 big suitcases:</strong> yes</li>
+</ul>
+
+<h3>Book without stress</h3>
+
+<ul>
+  <li>Book at least <strong>a day before</strong> for night pickups.</li>
+  <li>Share flight number, terminal and exact gate of your society.</li>
+  <li>Ask for the driver\'s number by the evening before.</li>
+  <li>Tell the guard about the car, to avoid delays at the gate.</li>
+  <li>Ask whether the fare includes toll, parking and any night charge.</li>
+</ul>
+
+<h3>For arrivals</h3>
+
+<p>Share your flight number so that we can follow delays. Plan 30 to 45 minutes after a domestic landing and 60 to 90 after an international one. Meet the driver at the agreed pillar or parking, and call after collecting all bags.</p>
+
+<h3>Last check at the door</h3>
+
+<p>Passport or ID, tickets, phone, charger, medicines, house keys, gas off. Say them aloud. It works every time.</p>
+
+<p>Going further than the city? We also drive from the airport straight to <a href="delhi-to-jaipur.php">Jaipur</a>, <a href="delhi-to-agra.php">Agra</a> and <a href="delhi-to-chandigarh.php">Chandigarh</a>.</p>
+<p class="photo-credit"><small>Cover photo: Ravi Dwivedi, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Delhi_airport_terminal_3.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 107,
+        'slug' => 'haridwar-kumbh-mela-2027-by-innova-crysta',
+        'guide' => true,
+        'facts' => ['Distance' => '220 km', 'Mela' => 'Jan to April 2027', 'Best for' => 'Families of 4 to 7'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Spiritual & Pilgrimage',
+        'route_title' => 'Haridwar Kumbh Mela 2027 by Innova Crysta: One Day and Two Day Plans from Delhi',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/haridwar-kumbh-2027-innova.jpg',
+        'distance' => '220 km',
+        'duration' => 'Jan to April 2027',
+        'highway' => '',
+        'best_time' => 'Families of 4 to 7',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Haridwar Kumbh Mela 2027 by cab from Delhi: snan dates, one day and two day plans, parking, pickup points, what to carry and Innova Crysta fare estimates.',
+        'highlights' => [
+            'Mela from January to April 2027',
+            'Main Amrit Snan on 14 April',
+            'Weekdays are far calmer',
+            'Two day fare from ₹11,600'
+        ],
+        'content' => '<p class="lead">The Kumbh returns to Haridwar in 2027, and it is only a morning\'s drive from Delhi. A small family in one car can do it simply, without tour groups or fixed timings. You just need the right day and a plan for the crowd.</p>
+
+<h3>Main dates</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Date (2027)</th><th>Snan</th></tr></thead>
+<tbody>
+<tr><td>14 January</td><td>Makar Sankranti</td></tr>
+<tr><td>6 February</td><td>Mauni Amavasya</td></tr>
+<tr><td>11 February</td><td>Vasant Panchami</td></tr>
+<tr><td>20 February</td><td>Magh Purnima</td></tr>
+<tr><td>6 March</td><td>Maha Shivratri, Amrit Snan</td></tr>
+<tr><td>8 March</td><td>Somvati Amavasya, Amrit Snan</td></tr>
+<tr><td>15 March</td><td>Amrit Snan</td></tr>
+<tr><td>14 April</td><td>Mesh Sankranti, main Amrit Snan</td></tr>
+</tbody>
+</table></div>
+
+<p>Please check with the Mela administration before booking. <strong>For families, we suggest any weekday away from these dates.</strong></p>
+
+<h3>One day plan</h3>
+
+<ul>
+  <li><strong>5:00 AM:</strong> leave Delhi (later, if there is fog)</li>
+  <li><strong>10:00 AM:</strong> park at the assigned ground, walk or take an e-rickshaw</li>
+  <li><strong>11:00 AM:</strong> snan at a less crowded ghat</li>
+  <li><strong>1:00 PM:</strong> lunch, then Mansa Devi or Daksh temple</li>
+  <li><strong>3:30 PM:</strong> start back</li>
+  <li><strong>9:00 PM:</strong> home</li>
+</ul>
+
+<h3>Two day plan, better for elders</h3>
+
+<ul>
+  <li><strong>Day 1:</strong> leave at 8 AM, reach by 1 PM, rest, evening Ganga Aarti</li>
+  <li><strong>Day 2:</strong> snan at 7 AM, breakfast, Rishikesh if roads are open, home by 8 PM</li>
+</ul>
+
+<h3>Cab fare from Delhi</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>1 day (440 km)</th><th>2 days (500 km included)</th></tr></thead>
+<tbody>
+<tr><td>7 seater Crysta</td><td>₹9,220</td><td>₹11,600</td></tr>
+<tr><td>8 seater Crysta</td><td>₹9,800</td><td>₹12,000</td></tr>
+<tr><td>HyCross</td><td>₹11,250</td><td>₹13,000</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included; GST is extra. Long diversions on Mela days add kilometres. Rates may change on peak dates.</p>
+
+<h3>Parking and meeting point</h3>
+
+<p>On big days, cars are stopped several kilometres outside.</p>
+
+<ul>
+  <li>Take a <strong>photo of the parking board</strong> and the car\'s number plate.</li>
+  <li>Save the driver\'s number in two phones; networks get jammed.</li>
+  <li>Agree on a fixed time, for example 3 PM, <strong>even if calls fail.</strong></li>
+  <li>Let the driver rest; he or she will drive you home.</li>
+</ul>
+
+<h3>Safe snan tips</h3>
+
+<ul>
+  <li>Hold the railing or chain. The current is strong and very cold.</li>
+  <li>Never let go of a child\'s hand, not for one photo.</li>
+  <li>Use a waist pouch, and leave jewellery at home.</li>
+  <li>Keep dry clothes with one person who is not bathing.</li>
+  <li>Carry your empty bottles back; keep Ganga ji clean.</li>
+</ul>
+
+<p>See route fares on <a href="delhi-to-haridwar.php">Delhi to Haridwar</a>.</p>
+<p class="photo-credit"><small>Cover photo: User:Rvcd.gkg, CC0, via <a href="https://commons.wikimedia.org/wiki/File:Ganga_Ghat_Haridwar.png" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 108,
+        'slug' => 'hourly-daily-weekly-cab-rental-delhi-guide',
+        'guide' => true,
+        'facts' => ['Area' => 'Delhi NCR', 'Packages' => 'Hourly, daily, weekly', 'Daily from' => '₹5,800'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Hourly, Daily or Weekly Cab Rental in Delhi? Pick the Right Package',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/hourly-daily-weekly-cab-rental.jpg',
+        'distance' => 'Delhi NCR',
+        'duration' => 'Hourly, daily, weekly',
+        'highway' => '',
+        'best_time' => '₹5,800',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Hourly, full day, weekly or outstation cab in Delhi? Learn which Innova Crysta rental package suits weddings, meetings, shopping, guests and family trips.',
+        'highlights' => [
+            'Hourly for meetings and functions',
+            'Daily for sightseeing and weddings',
+            'Weekly for guests and business visits',
+            'Share your full plan for the best price'
+        ],
+        'content' => '<p class="lead">A cab for a hospital visit, a wedding, an NRI cousin or a business guest: each needs a different booking. Choosing the wrong package is the easiest way to overpay. Here is a simple guide.</p>
+
+<h3>Match your need</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Your need</th><th>Best package</th></tr></thead>
+<tbody>
+<tr><td>One meeting or a function</td><td>Hourly (minimum 6 hours)</td></tr>
+<tr><td>Delhi sightseeing</td><td>Full day</td></tr>
+<tr><td>Wedding day</td><td>Full day, with extra hours agreed</td></tr>
+<tr><td>Relative from abroad for a week</td><td>Weekly</td></tr>
+<tr><td>Trip outside NCR</td><td>Outstation, per day</td></tr>
+<tr><td>Only airport drop</td><td>Transfer</td></tr>
+</tbody>
+</table></div>
+
+<h3>Hourly package</h3>
+
+<p>Best when you have <strong>several stops close together.</strong> Our hourly hire has a minimum of six hours. Tell us the rough route, since both hours and kilometres matter.</p>
+
+<p><strong>Good for:</strong> doctor visits, shopping, house hunting, evening functions.</p>
+
+<p><strong>Not good for:</strong> a single drop. Book a transfer instead.</p>
+
+<h3>Daily package</h3>
+
+<p>A 7 seater Crysta is <strong>₹5,800 a day,</strong> with 250 km, fuel, toll and driver included, and GST extra.</p>
+
+<p><strong>Good for:</strong> Delhi tours, wedding days, office visitors and day trips.</p>
+
+<p>A full Delhi tour with Qutub Minar, India Gate, Red Fort and Akshardham is under 100 km. You have plenty left for an evening in Gurugram.</p>
+
+<h3>Weekly package</h3>
+
+<p><strong>₹40,600 for 7 days and 1,750 km.</strong> The same car and driver every day means no new explanations each morning.</p>
+
+<p><strong>Good for:</strong> NRI families, medical stays, film and event teams, long business visits.</p>
+
+<p><strong>Tip:</strong> mix city and outstation days. Two days in Agra and Jaipur may fit inside your 1,750 km.</p>
+
+<h3>Daily or outstation: what changes?</h3>
+
+<p>With us, the day rate and 250 km limit work the same way. But tell us <strong>before</strong> leaving NCR, as the driver needs papers, state permits and an overnight plan.</p>
+
+<h3>Wedding bookings</h3>
+
+<ul>
+  <li>Ask for <strong>reporting time and release time</strong> in writing.</li>
+  <li>Arrange dinner for the driver. It helps the vidaai run on time!</li>
+  <li>If decorating, use ribbons and flowers that do not cover lights or mirrors.</li>
+  <li>Keep the car until the last elder is home.</li>
+</ul>
+
+<h3>How to get a good price</h3>
+
+<ul>
+  <li>Share your full plan once, not in pieces.</li>
+  <li>Avoid the most popular wedding dates, or book weeks ahead.</li>
+  <li>Start the day after breakfast; hours count from reporting.</li>
+  <li>Keep pickups in one area.</li>
+  <li>Ask the rate for extra hours and extra km before you start.</li>
+</ul>
+
+<p>Compare cars on our <a href="fleet.php">fleet page</a> and see all <a href="services.php">services</a>.</p>
+<p class="photo-credit"><small>Cover photo: Nikhilb239, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:India_Gate%2C_New_Delhi_from_West.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 109,
+        'slug' => 'shimla-manali-winter-tour-innova-crysta-6-days',
+        'guide' => true,
+        'facts' => ['Duration' => '6 days, 5 nights', 'Best time' => 'Mid Jan to Feb', 'Distance' => 'About 1,200 km'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Mountains & Hills',
+        'route_title' => 'Shimla Manali Winter Tour by Innova Crysta: 6 Day Snow Plan for Families',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/shimla-manali-winter-tour.jpg',
+        'distance' => '6 days, 5 nights',
+        'duration' => 'Mid Jan to Feb',
+        'highway' => '',
+        'best_time' => 'About 1,200 km',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A 6-day Shimla and Manali winter tour from Delhi by Innova Crysta: day plan, snow points, drive hours, fares, what to pack and what to do if roads close.',
+        'highlights' => [
+            'Two nights in Shimla and two in Manali',
+            'Solang Valley snow play',
+            '7 seater from ₹34,800',
+            'Bad weather backup plan'
+        ],
+        'content' => '<p class="lead">Snow is worth a long drive, if the plan is sensible. This six-day tour covers Shimla, Kufri and Manali with a night halt on the way back, so that nobody drives twelve hours in fog and cold.</p>
+
+<h3>The plan</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Day</th><th>Route</th><th>Hours</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Delhi to Shimla, 345 km</td><td>8</td></tr>
+<tr><td>2</td><td>Kufri and Shimla</td><td>Local</td></tr>
+<tr><td>3</td><td>Shimla to Manali, 250 km</td><td>7 to 8</td></tr>
+<tr><td>4</td><td>Solang Valley and Old Manali</td><td>Local</td></tr>
+<tr><td>5</td><td>Manali to Chandigarh, 300 km</td><td>8</td></tr>
+<tr><td>6</td><td>Chandigarh to Delhi, 250 km</td><td>5</td></tr>
+</tbody>
+</table></div>
+
+<h3>Day by day</h3>
+
+<p><strong>Day 1:</strong> leave at 7 AM, or later if there is fog. Breakfast at Murthal and lunch near Solan. Evening walk on The Ridge.</p>
+
+<p><strong>Day 2:</strong> Kufri early, before the queue of cars. After lunch, Jakhu Temple, where you should keep glasses and snacks hidden from the monkeys!</p>
+
+<p><strong>Day 3:</strong> along the Sutlej and Beas valleys to Manali. Stop at the Pandoh viewpoint. Arrive before dark, because roads freeze.</p>
+
+<p><strong>Day 4:</strong> <strong>Solang by 9 AM.</strong> Sledging, ropeway and snowmen. Afternoon at Hadimba Temple and hot cocoa in Old Manali.</p>
+
+<p><strong>Day 5:</strong> start at 8 AM once the sun is on the road. Night in Chandigarh.</p>
+
+<p><strong>Day 6:</strong> Rock Garden, then home by 3 PM.</p>
+
+<h3>Fare for six days</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>Estimate</th></tr></thead>
+<tbody>
+<tr><td>7 seater Crysta</td><td>₹34,800</td></tr>
+<tr><td>8 seater Crysta</td><td>₹36,000</td></tr>
+<tr><td>HyCross</td><td>₹39,000</td></tr>
+</tbody>
+</table></div>
+
+<p>Includes 1,500 km, fuel, toll and driver. GST, hotels and snow taxis are extra.</p>
+
+<h3>If the snow is heavy</h3>
+
+<ul>
+  <li>The Shimla to Manali road may close for a day. <strong>Stay put</strong> and enjoy it.</li>
+  <li>After fresh snow, regular cars stop before Solang. Local 4x4 taxis take you on, at a fixed local rate.</li>
+  <li><strong>Rohtang is closed all winter.</strong> The Atal Tunnel side opens or closes by police decision each day.</li>
+  <li>Never ask the driver to continue on ice. Agree on a "safety first" rule at the start.</li>
+</ul>
+
+<h3>Pack this</h3>
+
+<ul>
+  <li>Thermals, fleece and a windproof jacket</li>
+  <li>Waterproof gloves and two pairs of socks a day</li>
+  <li>Shoes with grip. Boots can be rented.</li>
+  <li>Sunglasses, sunscreen and lip balm. Snow burns!</li>
+  <li>A flask, dry fruit and regular medicines</li>
+  <li>Power bank: cold drains phones quickly</li>
+</ul>
+
+<h3>Book like a local</h3>
+
+<ul>
+  <li>Shimla hotel with <strong>car parking,</strong> not just "near Mall Road".</li>
+  <li>Manali hotel with central or room heating, and ask about its charges.</li>
+  <li>Weekdays from mid January are cheaper than Christmas week.</li>
+</ul>
+
+<p>More ideas are in our <a href="blog.php?slug=best-winter-tours-from-delhi-by-innova-crysta">winter tours list</a>. Route fares: <a href="delhi-to-shimla.php">Shimla</a> and <a href="delhi-to-manali.php">Manali</a>.</p>
+<p class="photo-credit"><small>Cover photo: Vivekdewanta, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Roads_during_winters_in_Shimla.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 110,
+        'slug' => 'jaipur-udaipur-winter-tour-innova-crysta-6-days',
+        'guide' => true,
+        'facts' => ['Duration' => '6 days, 5 nights', 'Best time' => 'November to February', 'Distance' => 'About 1,400 km'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Heritage & Culture',
+        'route_title' => 'Jaipur Udaipur Winter Tour by Innova Crysta: 6 Days of Forts, Lakes and Food',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/jaipur-udaipur-winter-tour.jpg',
+        'distance' => '6 days, 5 nights',
+        'duration' => 'November to February',
+        'highway' => '',
+        'best_time' => 'About 1,400 km',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A relaxed 6-day Jaipur and Udaipur winter tour from Delhi by Innova Crysta, with Chittorgarh and Pushkar, drive hours, hotel areas, food list and fares.',
+        'highlights' => [
+            'Two nights each in Jaipur and Udaipur',
+            'Chittorgarh Fort on the way',
+            'A night in Pushkar or Ajmer',
+            '7 seater from ₹34,800'
+        ],
+        'content' => '<p class="lead">While Delhi shivers in fog, Rajasthan has warm afternoons and the best food of the year. Six days let you enjoy two great cities, a legendary fort and a holy lake, with no drive longer than about seven hours.</p>
+
+<h3>The plan</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Day</th><th>Route</th><th>Hours</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Delhi to Jaipur, 260 km</td><td>5</td></tr>
+<tr><td>2</td><td>Jaipur sightseeing</td><td>Local</td></tr>
+<tr><td>3</td><td>Jaipur to Udaipur via Chittorgarh, 420 km</td><td>7 to 8</td></tr>
+<tr><td>4</td><td>Udaipur sightseeing</td><td>Local</td></tr>
+<tr><td>5</td><td>Udaipur to Pushkar, 280 km</td><td>5</td></tr>
+<tr><td>6</td><td>Pushkar to Delhi, 400 km</td><td>7 to 8</td></tr>
+</tbody>
+</table></div>
+
+<h3>Day by day</h3>
+
+<p><strong>Day 1:</strong> leave Delhi at 9 AM after the fog. Evening at Nahargarh for the city lights.</p>
+
+<p><strong>Day 2:</strong> <strong>Amber Fort at 8 AM,</strong> then City Palace, Jantar Mantar and the bazaars of Johari and Bapu.</p>
+
+<p><strong>Day 3:</strong> start at 7 AM. Two hours at <strong>Chittorgarh Fort;</strong> the car can drive inside, so elders can enjoy it. Udaipur by night.</p>
+
+<p><strong>Day 4:</strong> City Palace in the morning, boat on Lake Pichola an hour before sunset, then folk dance at Bagore Ki Haveli.</p>
+
+<p><strong>Day 5:</strong> a slow breakfast by the lake. Reach Pushkar for the evening aarti at the ghats.</p>
+
+<p><strong>Day 6:</strong> Brahma Temple, Ajmer Sharif if you wish, and home by evening.</p>
+
+<h3>Fare for six days</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>Estimate</th></tr></thead>
+<tbody>
+<tr><td>7 seater Crysta</td><td>₹34,800</td></tr>
+<tr><td>8 seater Crysta</td><td>₹36,000</td></tr>
+<tr><td>HyCross</td><td>₹39,000</td></tr>
+</tbody>
+</table></div>
+
+<p>Includes 1,500 km, fuel, toll and driver. GST, hotels, guides and tickets are extra. Extra km are charged at your car\'s rate.</p>
+
+<h3>Where to stay</h3>
+
+<ul>
+  <li><strong>Jaipur:</strong> Bani Park or C-Scheme, for easy parking</li>
+  <li><strong>Udaipur:</strong> near Fateh Sagar for cars; the old city for views, but lanes are narrow and you will walk</li>
+  <li><strong>Pushkar:</strong> outside the market. Cars are not allowed in many lanes.</li>
+</ul>
+
+<h3>What to eat</h3>
+
+<ul>
+  <li><strong>Jaipur:</strong> pyaaz kachori, dal baati churma, lassi in a clay cup</li>
+  <li><strong>Udaipur:</strong> gatte ki sabzi, mirchi vada, kulhad coffee by the lake</li>
+  <li><strong>Pushkar:</strong> malpua. The town is vegetarian and alcohol free.</li>
+</ul>
+
+<h3>Money savers</h3>
+
+<ul>
+  <li>Ask about <strong>composite tickets</strong> for Jaipur monuments.</li>
+  <li>Buy textiles in fixed price shops first, to learn the rates.</li>
+  <li>Drivers and guides may suggest shops. You can always say no.</li>
+  <li>Avoid 24 December to 2 January, when rooms may double in price.</li>
+</ul>
+
+<h3>Only four days?</h3>
+
+<p>Skip Udaipur: do Jaipur for two nights and Pushkar for one. Read our <a href="blog.php?slug=delhi-to-jaipur-road-trip-guide">Jaipur</a>, <a href="blog.php?slug=delhi-to-udaipur-road-trip-guide">Udaipur</a> and <a href="blog.php?slug=delhi-to-pushkar-road-trip-guide">Pushkar</a> guides.</p>
+<p class="photo-credit"><small>Cover photo: Jakub Hałun, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:20191207_City_Palace%2C_Udaipur%2C_1422_7187.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 111,
+        'slug' => 'cab-booking-checklist-before-you-pay-advance',
+        'guide' => true,
+        'facts' => ['Topic' => 'Safe booking', 'Checks' => '12 points', 'Good for' => 'All cab users'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Booking a Cab Online? 12 Things to Check Before You Pay the Advance',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/cab-booking-checklist.jpg',
+        'distance' => 'Safe booking',
+        'duration' => '12 points',
+        'highway' => '',
+        'best_time' => 'All cab users',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Avoid cab booking frauds and surprise bills. 12 checks before paying an advance: papers, fare in writing, UPI safety, driver details and car condition.',
+        'highlights' => [
+            'Get the fare in writing',
+            'Never share an OTP or scan to receive money',
+            'Match the car\'s number at pickup',
+            'Check seat belts and tyres'
+        ],
+        'content' => '<p class="lead">A great price, a friendly voice, a quick advance, and then the phone is switched off. Cab frauds rise every holiday season. These twelve checks take ten minutes and protect both your money and your trip.</p>
+
+<h3>Before you pay</h3>
+
+<ul>
+  <li><strong>1. Search the number.</strong> Put the phone number in a search engine and read what others say.</li>
+  <li><strong>2. Check the address.</strong> A real company has an office address, a working website and reviews over many months, not twenty in one week.</li>
+  <li><strong>3. Get the fare in writing.</strong> Dates, car, km limit, extra km rate, toll, parking, GST.</li>
+  <li><strong>4. Ask about cancellation.</strong> When is the advance refunded, and how much?</li>
+  <li><strong>5. Pay a small advance only.</strong> If someone wants 100 percent before the trip, be careful.</li>
+  <li><strong>6. Look at the payee name.</strong> The UPI name should match the company or its owner. If it does not, ask why.</li>
+</ul>
+
+<h3>UPI safety rules</h3>
+
+<ul>
+  <li>You <strong>never need to enter your PIN to receive</strong> a refund.</li>
+  <li>Do not scan a QR code to "get money back".</li>
+  <li>Never share an OTP or install a screen sharing app.</li>
+  <li>Lost money? Call the cyber helpline <strong>1930</strong> at once.</li>
+</ul>
+
+<h3>When the driver details arrive</h3>
+
+<ul>
+  <li><strong>7. Commercial plate.</strong> A rental cab normally has a yellow number plate with black letters. A white plate used as a taxi is illegal, and insurance may not cover you.</li>
+  <li><strong>8. Same car, same name.</strong> Match the number plate and driver\'s name before sitting. If changed, call the office.</li>
+  <li><strong>9. Share your trip.</strong> Send the plate number and live location to a family member.</li>
+</ul>
+
+<h3>Look at the car for two minutes</h3>
+
+<ul>
+  <li><strong>10. Tyres and lights.</strong> Good tread and working headlights, more so for hills and fog.</li>
+  <li><strong>11. Seat belts in every row.</strong> They should pull out and click.</li>
+  <li><strong>12. Odometer photo.</strong> Take one at the start and one at the end. It settles all km disputes.</li>
+</ul>
+
+<h3>Fare warning signs</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>They say</th><th>It may mean</th></tr></thead>
+<tbody>
+<tr><td>"Cheapest in Delhi"</td><td>Toll, tax and driver are extra</td></tr>
+<tr><td>"No limit on km"</td><td>The small print has a limit</td></tr>
+<tr><td>"Car model may change"</td><td>You may get an older car</td></tr>
+<tr><td>"Pay now, price ends in 10 minutes"</td><td>Pressure tactic</td></tr>
+</tbody>
+</table></div>
+
+<h3>At the end of the trip</h3>
+
+<p>Check the final km against your photo, ask for a bill with the GST number if GST is charged, and look under every seat for phones and toys. If the driver was good, say so in a review. It matters to them.</p>
+
+<p>Want to know how a fair price is made? Read <a href="blog.php?slug=how-outstation-cab-fare-is-calculated">how outstation fares are calculated</a>, or <a href="contact.php">contact us</a> with your questions.</p>
+<p class="photo-credit"><small>Cover photo: shivvir, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Yamuna_Expressway_Delhi_Agra_India_August_2013.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
         'id' => 2,
         'slug' => 'delhi-to-jaipur-road-trip-guide',
         'from_city' => 'Delhi',
@@ -5726,6 +6761,7 @@ $related = array_slice($related, 0, 3);
 $article_url = 'https://innovacrystaonrentdelhi.com/blog.php?slug=' . rawurlencode($single_blog['slug']);
 $share_text = $single_blog['route_title'];
 $route_label = $single_blog['from_city'] . ' to ' . $single_blog['to_city'];
+$is_guide = !empty($single_blog['guide']); // topic guides (fares, safety, tours) that are not one city-to-city route
 $img_v = @filemtime($single_blog['image']) ?: '1';
 ?>
 <article class="ba">
@@ -5738,7 +6774,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
                 <a href="blog.php">Travel Blog</a><i class="fas fa-chevron-right"></i>
                 <span><?php echo htmlspecialchars($single_blog['category']); ?></span>
             </nav>
-            <span class="ba-route"><i class="fas fa-route"></i> <?php echo htmlspecialchars($single_blog['from_city']); ?> <i class="fas fa-arrow-right"></i> <?php echo htmlspecialchars($single_blog['to_city']); ?></span>
+            <span class="ba-route"><?php if ($is_guide): ?><i class="fas fa-compass"></i> <?php echo htmlspecialchars($single_blog['category']); ?><?php else: ?><i class="fas fa-route"></i> <?php echo htmlspecialchars($single_blog['from_city']); ?> <i class="fas fa-arrow-right"></i> <?php echo htmlspecialchars($single_blog['to_city']); ?><?php endif; ?></span>
             <h1><?php echo htmlspecialchars($single_blog['route_title']); ?></h1>
             <p class="ba-dek"><?php echo htmlspecialchars($single_blog['short_desc']); ?></p>
             <div class="ba-byline">
@@ -5754,10 +6790,16 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
     <!-- Key facts strip -->
     <div class="container ba-facts-wrap">
         <ul class="ba-facts">
+            <?php if ($is_guide): $icons = ['fas fa-circle-info', 'far fa-clock', 'fas fa-calendar-check']; foreach (array_keys($single_blog['facts']) as $i => $k): ?>
+            <li><i class="<?php echo $icons[$i]; ?>"></i><span><?php echo htmlspecialchars($k); ?></span><strong><?php echo htmlspecialchars($single_blog['facts'][$k]); ?></strong></li>
+            <?php endforeach; ?>
+            <li><i class="fas fa-book-open"></i><span>Reading time</span><strong><?php echo htmlspecialchars($single_blog['read_time']); ?></strong></li>
+            <?php else: ?>
             <li><i class="fas fa-road"></i><span>Distance</span><strong><?php echo htmlspecialchars($single_blog['distance']); ?></strong></li>
             <li><i class="far fa-clock"></i><span>Drive time</span><strong><?php echo htmlspecialchars($single_blog['duration']); ?></strong></li>
             <li><i class="fas fa-calendar-check"></i><span>Best time</span><strong><?php echo htmlspecialchars($single_blog['best_time']); ?></strong></li>
             <li><i class="fas fa-car-side"></i><span>Recommended</span><strong>Innova Crysta 7-Seater</strong></li>
+            <?php endif; ?>
         </ul>
     </div>
 
@@ -5770,7 +6812,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
 
             <?php if (!empty($single_blog['highlights'])): ?>
             <section class="ba-block" id="highlights">
-                <h2>Trip highlights</h2>
+                <h2><?php echo $is_guide ? 'Key points' : 'Trip highlights'; ?></h2>
                 <ul class="ba-highlights">
                     <?php foreach ($single_blog['highlights'] as $h): ?>
                     <li><i class="fas fa-circle-check"></i><?php echo htmlspecialchars($h); ?></li>
@@ -5794,6 +6836,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
             </section>
             <?php endif; ?>
 
+            <?php if (!$is_guide): ?>
             <section class="ba-block" id="route-map">
                 <h2>Route map</h2>
                 <p class="ba-muted">Driving route from <?php echo htmlspecialchars($single_blog['from_city']); ?> to <?php echo htmlspecialchars($single_blog['to_city']); ?> via <?php echo htmlspecialchars($single_blog['highway']); ?>.</p>
@@ -5802,6 +6845,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
                         src="https://maps.google.com/maps?saddr=<?php echo rawurlencode($single_blog['from_city'] . ', India'); ?>&daddr=<?php echo rawurlencode($single_blog['to_city'] . ', India'); ?>&output=embed"></iframe>
                 </div>
             </section>
+            <?php endif; ?>
 
             <?php if (!empty($extra['stops'])): ?>
             <section class="ba-block" id="stops">
@@ -5833,7 +6877,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
 
             <?php if (!empty($extra['faqs'])): ?>
             <section class="ba-block" id="faqs">
-                <h2><?php echo htmlspecialchars($route_label); ?>: FAQs</h2>
+                <h2><?php echo $is_guide ? 'Frequently asked questions' : htmlspecialchars($route_label) . ': FAQs'; ?></h2>
                 <div class="ba-faqs">
                     <?php foreach ($extra['faqs'] as $i => $faq): ?>
                     <details<?php echo $i === 0 ? ' open' : ''; ?>>
@@ -5866,14 +6910,14 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
         <!-- Sidebar -->
         <aside class="ba-side">
             <div class="ba-card ba-book">
-                <span class="ba-card-kicker">Book this trip</span>
-                <h3><?php echo htmlspecialchars($route_label); ?> by Innova Crysta</h3>
+                <span class="ba-card-kicker"><?php echo $is_guide ? 'Book your car' : 'Book this trip'; ?></span>
+                <h3><?php echo $is_guide ? 'Innova Crysta with driver' : htmlspecialchars($route_label) . ' by Innova Crysta'; ?></h3>
                 <?php if ($article_fare): ?>
                 <div class="ba-fare"><span>Round trip from</span><strong>₹<?php echo number_format($article_fare); ?></strong><small>7 Seater · 1 day · <a href="<?php echo $extra['route_page']; ?>">see all fares</a></small></div>
                 <?php else: ?>
                 <div class="ba-fare"><span>Starting from</span><strong>₹18/km</strong><small>7 Seater Innova Crysta · chauffeur included</small></div>
                 <?php endif; ?>
-                <a class="hp-btn hp-btn-block ba-wa" target="_blank" rel="noopener" href="https://wa.me/917290885949?text=<?php echo rawurlencode('Hi, I want to book an Innova Crysta for a ' . $route_label . ' trip.'); ?>"><i class="fab fa-whatsapp"></i> Get Quote on WhatsApp</a>
+                <a class="hp-btn hp-btn-block ba-wa" target="_blank" rel="noopener" href="https://wa.me/917290885949?text=<?php echo rawurlencode($is_guide ? 'Hi, I read "' . $single_blog['route_title'] . '" and want an Innova Crysta quote.' : 'Hi, I want to book an Innova Crysta for a ' . $route_label . ' trip.'); ?>"><i class="fab fa-whatsapp"></i> Get Quote on WhatsApp</a>
                 <a class="hp-btn hp-btn-block ba-call" href="tel:+917290885949"><i class="fas fa-phone-alt"></i> +91 72908 85949</a>
                 <ul class="ba-assure">
                     <li><i class="fas fa-check"></i> Verified, experienced chauffeur</li>
@@ -5901,7 +6945,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
                 <a class="bl-card" href="blog.php?slug=<?php echo $r['slug']; ?>">
                     <div class="bl-card-img"><img src="<?php echo htmlspecialchars($r['image']); ?>" alt="<?php echo htmlspecialchars($r['route_title']); ?>" loading="lazy"><span><?php echo htmlspecialchars($r['category']); ?></span></div>
                     <div class="bl-card-body">
-                        <div class="bl-card-route"><?php echo htmlspecialchars($r['from_city']); ?> <i class="fas fa-arrow-right"></i> <?php echo htmlspecialchars($r['to_city']); ?></div>
+                        <div class="bl-card-route"><?php if (!empty($r['guide'])): ?><i class="fas fa-compass"></i> Travel guide<?php else: ?><?php echo htmlspecialchars($r['from_city']); ?> <i class="fas fa-arrow-right"></i> <?php echo htmlspecialchars($r['to_city']); ?><?php endif; ?></div>
                         <h3><?php echo htmlspecialchars($r['route_title']); ?></h3>
                         <div class="bl-card-meta"><span><i class="fas fa-road"></i> <?php echo htmlspecialchars($r['distance']); ?></span><span><i class="far fa-clock"></i> <?php echo htmlspecialchars($r['read_time']); ?></span></div>
                     </div>
@@ -5981,6 +7025,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
             <button class="category-pill" onclick="setCategoryFilter('spiritual', this)"><i class="fas fa-om"></i> Spiritual & Pilgrimages</button>
             <button class="category-pill" onclick="setCategoryFilter('expressway', this)"><i class="fas fa-road"></i> Expressways & Coast</button>
             <button class="category-pill" onclick="setCategoryFilter('wildlife', this)"><i class="fas fa-paw"></i> Wildlife & Nature</button>
+            <button class="category-pill" onclick="setCategoryFilter('tips', this)"><i class="fas fa-lightbulb"></i> Cab & Travel Tips</button>
         </div>
     </div>
 </div>
@@ -6036,7 +7081,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
                     <span><?php echo htmlspecialchars($blog['category']); ?></span>
                 </a>
                 <div class="bl-card-body">
-                    <div class="bl-card-route"><?php echo htmlspecialchars($blog['from_city']); ?> <i class="fas fa-arrow-right"></i> <?php echo htmlspecialchars($blog['to_city']); ?></div>
+                    <div class="bl-card-route"><?php if (!empty($blog['guide'])): ?><i class="fas fa-compass"></i> Travel guide<?php else: ?><?php echo htmlspecialchars($blog['from_city']); ?> <i class="fas fa-arrow-right"></i> <?php echo htmlspecialchars($blog['to_city']); ?><?php endif; ?></div>
                     <h3><a href="blog.php?slug=<?php echo $blog['slug']; ?>"><?php echo htmlspecialchars($blog['route_title']); ?></a></h3>
                     <p><?php echo htmlspecialchars($blog['short_desc']); ?></p>
                     <div class="bl-card-meta">
@@ -6046,7 +7091,7 @@ $img_v = @filemtime($single_blog['image']) ?: '1';
                     </div>
                     <div class="bl-card-foot">
                         <a href="blog.php?slug=<?php echo $blog['slug']; ?>" class="hp-link">Read guide <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://wa.me/917290885949?text=<?php echo rawurlencode("Hi, I want to book an Innova Crysta for " . $blog['from_city'] . " to " . $blog['to_city'] . " road trip."); ?>" target="_blank" rel="noopener" class="bl-book"><i class="fab fa-whatsapp"></i> Book cab</a>
+                        <a href="https://wa.me/917290885949?text=<?php echo rawurlencode(!empty($blog['guide']) ? "Hi, I want an Innova Crysta quote." : "Hi, I want to book an Innova Crysta for " . $blog['from_city'] . " to " . $blog['to_city'] . " road trip."); ?>" target="_blank" rel="noopener" class="bl-book"><i class="fab fa-whatsapp"></i> Book cab</a>
                     </div>
                 </div>
             </article>
