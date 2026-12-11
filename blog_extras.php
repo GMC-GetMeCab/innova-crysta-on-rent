@@ -2522,4 +2522,103 @@ $blog_extras = [
         ],
     ],
 
+    'one-way-vs-round-trip-cab-from-delhi' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Is a one way cab cheaper than a round trip?', 'a' => 'Only if you stay long. For one to three days, a round trip usually gives better value because the car stays with you.'],
+            ['q' => 'Why is a one way fare not half the round trip?', 'a' => 'The car has to come back to Delhi, often without passengers, so part of that cost is in the fare.'],
+            ['q' => 'Can I change from one way to round trip later?', 'a' => 'Often yes, if the car is free. Tell us before the drop so that we can give you a new quote.'],
+        ],
+    ],
+    'how-outstation-cab-fare-is-calculated' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'What does 250 km per day mean?', 'a' => 'Your daily fare covers 250 km. For a 3 day trip you get 750 km in total, and only kilometres above that are charged extra.'],
+            ['q' => 'Is toll included in the Innova Crysta fare?', 'a' => 'Yes. Fuel, toll and driver are included in our daily fare. GST is extra.'],
+            ['q' => 'How is a cab day counted?', 'a' => 'Usually by calendar day, from midnight to midnight, so a late night start counts as a full day.'],
+        ],
+    ],
+    'winter-fog-driving-safety-tips-delhi' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'What is the safest time to drive from Delhi in fog season?', 'a' => 'Between about 10 AM and 5 PM, when visibility is usually best.'],
+            ['q' => 'Should hazard lights be on while driving in fog?', 'a' => 'No. Use them only when stopped. While moving they hide your turn signals and confuse other drivers.'],
+            ['q' => 'Which number should I call for highway help?', 'a' => 'Dial 1033 for the national highway helpline, or 112 for any emergency.'],
+        ],
+    ],
+    'best-winter-tours-from-delhi-by-innova-crysta' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Which is the best winter trip from Delhi for 2 days?', 'a' => 'Jaipur for sights and shopping, or Jim Corbett for nature. Both are within about five to six hours.'],
+            ['q' => 'Where can we see snow by Innova Crysta?', 'a' => 'Manali and Solang have the best chance, in January and early February. Shimla, Kufri and Narkanda are closer.'],
+            ['q' => 'How many people can travel in one Innova Crysta?', 'a' => 'Six passengers in the 7 seater and seven in the 8 seater, besides the driver.'],
+        ],
+    ],
+    'innova-crysta-vs-hycross-7-seater-vs-8-seater' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'How many passengers can sit in a 7 seater Innova Crysta?', 'a' => 'Six passengers plus the driver. For seven passengers, book the 8 seater.'],
+            ['q' => 'Is HyCross better than Crysta?', 'a' => 'HyCross is quieter and newer. Crysta is the stronger choice for rough hill roads and full loads.'],
+            ['q' => 'How much luggage fits in an Innova Crysta?', 'a' => 'With six passengers, about two large suitcases and some soft bags. With four passengers, around four suitcases.'],
+        ],
+    ],
+    'delhi-airport-cab-innova-crysta-early-morning-flight' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'What time should I leave Noida for a 6 AM flight from T3?', 'a' => 'Around 3 AM normally, or 2:30 AM in fog season, for a domestic flight.'],
+            ['q' => 'Can six people with luggage fit in an Innova Crysta?', 'a' => 'Yes, with about two large suitcases and soft bags. For more luggage, book two cars.'],
+            ['q' => 'Can I book an airport cab for the middle of the night?', 'a' => 'Yes. Book a day before, and ask if a night charge applies.'],
+        ],
+    ],
+    'haridwar-kumbh-mela-2027-by-innova-crysta' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Can we do Haridwar Kumbh in one day from Delhi?', 'a' => 'Yes, on a normal weekday. On main snan days, diversions and crowds make two days much safer.'],
+            ['q' => 'How much is an Innova Crysta to Haridwar?', 'a' => 'About ₹9,220 for one day and ₹11,600 for two days in the 7 seater, with fuel, toll and driver included. GST is extra.'],
+            ['q' => 'Can the car go near Har Ki Pauri?', 'a' => 'Not on Mela days. You park at the assigned ground and walk or take local transport.'],
+        ],
+    ],
+    'hourly-daily-weekly-cab-rental-delhi-guide' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'What is the minimum time for an hourly cab in Delhi?', 'a' => 'Our hourly rental has a minimum of 6 hours. For a single drop, book a transfer instead.'],
+            ['q' => 'How much is a full day Innova Crysta in Delhi?', 'a' => 'The 7 seater is ₹5,800 per day with 250 km, fuel, toll and driver included. GST is extra.'],
+            ['q' => 'Can I keep the same driver for a week?', 'a' => 'Yes, the weekly package usually keeps the same car and driver. Please request it when booking.'],
+        ],
+    ],
+    'shimla-manali-winter-tour-innova-crysta-6-days' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Is Innova Crysta good for Manali in snow?', 'a' => 'It is good on cleared roads. On fresh snow or ice, local 4x4 taxis are used for the last part.'],
+            ['q' => 'What is the best time for snow in Shimla and Manali?', 'a' => 'Mid January to mid February usually has the best chance.'],
+            ['q' => 'How much is a 6 day Shimla Manali tour by Innova Crysta?', 'a' => 'The 7 seater is about ₹34,800 with 1,500 km, fuel, toll and driver. GST, hotels and local taxis are extra.'],
+        ],
+    ],
+    'jaipur-udaipur-winter-tour-innova-crysta-6-days' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'How many days do I need for Jaipur and Udaipur from Delhi?', 'a' => 'Six days by road are comfortable, with two nights in each city and one night on the way back.'],
+            ['q' => 'Is it cold in Rajasthan in January?', 'a' => 'Days are pleasant, around 20 to 25 degrees, but nights can drop below 10. Carry jackets.'],
+            ['q' => 'How much is a cab for a 6 day Rajasthan tour?', 'a' => 'The 7 seater Innova Crysta is about ₹34,800 with 1,500 km, fuel, toll and driver. GST is extra.'],
+        ],
+    ],
+    'cab-booking-checklist-before-you-pay-advance' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'How much advance should I pay for a cab?', 'a' => 'A small part of the fare is normal, with the rest paid during or after the trip. Be careful if asked for the full amount early.'],
+            ['q' => 'How do I know if a cab is legal?', 'a' => 'In most cases a commercial cab has a yellow plate with black letters, and the driver can show the permit and insurance.'],
+            ['q' => 'What should I do if I am cheated while booking a cab?', 'a' => 'Call the cyber crime helpline 1930 quickly and report at cybercrime.gov.in. Keep screenshots and the payment number.'],
+        ],
+    ],
 ];
