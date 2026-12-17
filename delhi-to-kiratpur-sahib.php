@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 340; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
 $travelTime = "6-7 hours";
-$state = "North India";
+$state = "Punjab";
 $popularFor = "Kiratpur Sahib Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Kiratpur Sahib Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Kiratpur Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 340 km, 24/7 service. Visit Kiratpur Sahib Fort & Historical Sites.";
-$keywords = "Delhi to Kiratpur Sahib cab, Kiratpur Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kiratpur Sahib, HyCross rental, Kiratpur Sahib Fort tour, North India heritage travel";
+$keywords = "Delhi to Kiratpur Sahib cab, Kiratpur Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kiratpur Sahib, HyCross rental, Kiratpur Sahib Fort tour, Punjab heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Kiratpur Sahib cab, Kiratpur Sahib taxi booking, Innova Cr
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Punjab, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

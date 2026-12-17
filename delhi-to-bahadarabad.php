@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 190; // km (one way)
 $totalKm = $distance * 2; // 380 km (going + returning)
 $travelTime = "4-5 hours";
-$state = "Uttar Pradesh";
+$state = "Uttarakhand";
 $popularFor = "Bahadarabad Fort, Historical Monuments, Local Temples, Ganges River, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Bahadarabad Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Bahadarabad cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 190 km, 24/7 service. Visit Bahadarabad Fort & Historical Monuments.";
-$keywords = "Delhi to Bahadarabad cab, Bahadarabad taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bahadarabad, HyCross rental, Bahadarabad Fort tour, Uttar Pradesh heritage travel";
+$keywords = "Delhi to Bahadarabad cab, Bahadarabad taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bahadarabad, HyCross rental, Bahadarabad Fort tour, Uttarakhand heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">

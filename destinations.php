@@ -633,6 +633,34 @@ function formatRouteLabel($destination) {
             </div>
         </div>
 
+        <!-- Popular outstation routes from the NCR cities (pages built by ncr-route.php) -->
+        <?php require_once __DIR__ . '/ncr-origins.php'; require_once __DIR__ . '/ncr-routes-data.php'; ?>
+        <style>
+            .ncr-hub { margin: 40px 0 10px; }
+            .ncr-hub h2 { font-size: 1.4rem; color: #0f172a; margin-bottom: 6px; }
+            .ncr-hub > p { color: #64748b; font-size: 0.92rem; margin-bottom: 18px; }
+            .ncr-city { background: #fff; border-radius: 16px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+            .ncr-city h3 { font-size: 1.02rem; color: #0f172a; margin-bottom: 10px; }
+            .ncr-city h3 i { color: #00b09b; margin-right: 8px; }
+            .ncr-links { display: flex; flex-wrap: wrap; gap: 8px; }
+            .ncr-links a { background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 999px; padding: 5px 12px; font-size: 0.82rem; color: #334155; text-decoration: none; }
+            .ncr-links a:hover { border-color: #00b09b; color: #00b09b; }
+            @media (max-width: 576px) { .ncr-city { padding: 14px 12px; } .ncr-links a { font-size: 0.76rem; padding: 4px 10px; } }
+        </style>
+        <div class="ncr-hub">
+            <h2>Innova Crysta from Noida, Gurgaon, Ghaziabad &amp; Faridabad</h2>
+            <p>Pickup from your own city in Delhi NCR, with distance and fares worked out from there.</p>
+            <?php foreach ($ncr_origins as $ncr_key => $ncr_city): ?>
+            <div class="ncr-city">
+                <h3><i class="fas fa-location-dot"></i>Popular routes from <?php echo htmlspecialchars($ncr_city['name']); ?></h3>
+                <div class="ncr-links">
+                    <?php foreach ($ncr_indexed as $ncr_slug): if (!isset($ncr_routes[$ncr_slug][5][$ncr_key])) continue; ?>
+                    <a href="<?php echo $ncr_key . '-to-' . $ncr_slug; ?>.php"><?php echo htmlspecialchars($ncr_city['name'] . ' to ' . $ncr_routes[$ncr_slug][0]); ?></a>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+            <?php endforeach; ?>
+        </div>
         <a href="index.php" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
     </div>
 </section>

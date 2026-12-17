@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 450; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 900 km (going + returning)
 $travelTime = "7-8 hours";
-$state = "North India";
+$state = "Uttar Pradesh";
 $popularFor = "Orai Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Orai Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Orai cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 450 km, 24/7 service. Visit Orai Fort & Historical Sites.";
-$keywords = "Delhi to Orai cab, Orai taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Orai, HyCross rental, Orai Fort tour, North India heritage travel";
+$keywords = "Delhi to Orai cab, Orai taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Orai, HyCross rental, Orai Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Orai cab, Orai taxi booking, Innova Crysta rent Delhi, 8 s
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Uttar Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

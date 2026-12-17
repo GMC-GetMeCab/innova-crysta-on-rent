@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 1700; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 3400 km (going + returning)
 $travelTime = "28-29 hours";
-$state = "North India";
+$state = "Telangana";
 $popularFor = "Huzur Nagar Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Huzur Nagar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Huzur Nagar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1700 km, 24/7 service. Visit Huzur Nagar Fort & Historical Sites.";
-$keywords = "Delhi to Huzur Nagar cab, Huzur Nagar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Huzur Nagar, HyCross rental, Huzur Nagar Fort tour, North India heritage travel";
+$keywords = "Delhi to Huzur Nagar cab, Huzur Nagar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Huzur Nagar, HyCross rental, Huzur Nagar Fort tour, Telangana heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Huzur Nagar cab, Huzur Nagar taxi booking, Innova Crysta r
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Telangana, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

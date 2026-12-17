@@ -2,6 +2,8 @@
 // ============================================
 // DELHI-TO-HARIDWAR-INNOVA-ON-RENT.PHP
 // ============================================
+// Same route as delhi-to-haridwar.php: point search engines to that page so the two don't compete
+$page_canonical = 'https://innovacrystarent.com/delhi-to-haridwar.php';
 include 'header.php';
 require_once __DIR__ . '/pricing_config.php';
 

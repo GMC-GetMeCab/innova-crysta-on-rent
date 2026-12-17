@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Basti";
 $sourceCity = "Delhi";
-$distance = 680; // km (one way) – actual road distance approx.
+$distance = 760; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1360 km (going + returning)
-$travelTime = "12-14 hours";
+$travelTime = "13-15 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Basti Fort, Religious Sites, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Basti Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Basti cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 680 km, 24/7 service. Visit Basti Fort & Religious Sites.";
+$pageDesc = "Book Delhi to Basti cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 760 km, 24/7 service. Visit Basti Fort & Religious Sites.";
 $keywords = "Delhi to Basti cab, Basti taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Basti, HyCross rental, Basti Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

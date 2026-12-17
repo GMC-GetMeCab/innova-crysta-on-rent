@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 390; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 780 km (going + returning)
 $travelTime = "6-7 hours";
-$state = "North India";
+$state = "Rajasthan";
 $popularFor = "Ranthambore Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Ranthambore Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Ranthambore cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 390 km, 24/7 service. Visit Ranthambore Fort & Historical Sites.";
-$keywords = "Delhi to Ranthambore cab, Ranthambore taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Ranthambore, HyCross rental, Ranthambore Fort tour, North India heritage travel";
+$keywords = "Delhi to Ranthambore cab, Ranthambore taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Ranthambore, HyCross rental, Ranthambore Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Ranthambore cab, Ranthambore taxi booking, Innova Crysta r
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Rajasthan, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

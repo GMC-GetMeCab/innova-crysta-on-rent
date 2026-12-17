@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Antu";
 $sourceCity = "Delhi";
-$distance = 610; // km (one way)
+$distance = 660; // km (one way)
 $totalKm = $distance * 2; // 1220 km (going + returning)
-$travelTime = "10-12 hours";
+$travelTime = "12-14 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Antu Fort, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Antu Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Antu cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 610 km, 24/7 service. Visit Antu Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Antu cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 660 km, 24/7 service. Visit Antu Fort & Historical Monuments.";
 $keywords = "Delhi to Antu cab, Antu taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Antu, HyCross rental, Antu Fort tour, Antu heritage travel";
 ?>
 <!DOCTYPE html>

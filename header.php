@@ -68,6 +68,12 @@ if (strpos($current_page, 'delhi-to-') === 0) {
     $seo_desc = "Book Innova Crysta on Rent in Delhi for local and outstation trips. Luxury Toyota Crysta with driver for family tours, weddings, corporate travel, airport transfers and Yatra. Call 7290885949.";
     $seo_keywords = "$pkg_str tour package Delhi, Innova Crysta $pkg_str tour, hire Innova for $pkg_str, $pkg_str trip from Delhi";
 }
+// Pages that set their own head tags (the NCR route pages, ncr-route.php) override the defaults above
+if (!empty($page_seo)) {
+    $seo_title = htmlspecialchars($page_seo['title']);
+    $seo_desc = htmlspecialchars($page_seo['description']);
+    $seo_keywords = htmlspecialchars($page_seo['keywords']);
+}
 // -------------------------
 
 // --- SITE THEME ---
@@ -82,6 +88,27 @@ if (!function_exists('icr_theme_filter')) {
     function icr_theme_filter($html) {
         if (stripos($html, '<html') === false) {
             return $html;
+        }
+
+        // Route pages (delhi-to-X.php, destination-detail.php) print their own complete <head> after this header's.
+        // That left two <title>s per page with the generic site title first. Move the page's own head into the
+        // first <head> and drop the generic title / description / keywords, so each page has one title: its own.
+        $first_doc = stripos($html, '<!DOCTYPE html>');
+        $second_doc = $first_doc === false ? false : stripos($html, '<!DOCTYPE html>', $first_doc + 15);
+        if ($second_doc !== false) {
+            $h_open = stripos($html, '<head>', $second_doc);
+            $h_close = $h_open === false ? false : stripos($html, '</head>', $h_open);
+            if ($h_close !== false && preg_match('#<body[^>]*>#i', $html, $bm, PREG_OFFSET_CAPTURE, $h_close)) {
+                $page_head = substr($html, $h_open + 6, $h_close - $h_open - 6);
+                $page_head = preg_replace(['#\s*<meta charset=[^>]*>#i', '#\s*<meta name="viewport"[^>]*>#i', '#\s*<link rel="icon"[^>]*>#i'], '', $page_head);
+                $html = substr($html, 0, $second_doc) . substr($html, $bm[0][1] + strlen($bm[0][0]));
+                $head_end = stripos($html, '</head>');
+                $site_head = substr($html, 0, $head_end);
+                if (stripos($page_head, '<title') !== false) $site_head = preg_replace('#\s*<title>.*?</title>#is', '', $site_head, 1);
+                if (stripos($page_head, 'name="description"') !== false) $site_head = preg_replace('#\s*<meta name="description"[^>]*>#i', '', $site_head, 1);
+                if (stripos($page_head, 'name="keywords"') !== false) $site_head = preg_replace('#\s*<meta name="keywords"[^>]*>#i', '', $site_head, 1);
+                $html = $site_head . "\n    <!-- page head -->" . $page_head . substr($html, $head_end);
+            }
         }
 
         $hex_map = [
@@ -190,6 +217,11 @@ ob_start('icr_theme_filter');
     <title><?php echo $seo_title; ?></title>
     <meta name="description" content="<?php echo $seo_desc; ?>">
     <meta name="keywords" content="<?php echo $seo_keywords; ?>">
+<?php if (!empty($page_canonical)): ?>    <link rel="canonical" href="<?php echo htmlspecialchars($page_canonical); ?>">
+<?php endif; ?>
+<?php if (!empty($page_robots)): ?>    <meta name="robots" content="<?php echo htmlspecialchars($page_robots); ?>">
+<?php endif; ?>
+<?php if (!empty($page_head_extra)) echo $page_head_extra; ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>

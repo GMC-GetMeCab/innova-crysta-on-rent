@@ -15,7 +15,7 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chalsa";
 $sourceCity = "Delhi";
-$distance = 1500; // km (one way) – actual road distance approx.
+$distance = 1450; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 3000 km (going + returning)
 $travelTime = "26-28 hours";
 $state = "West Bengal";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chalsa Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chalsa cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1500 km, 24/7 service. Explore Dooars, Tea Gardens & Wildlife Sanctuaries.";
+$pageDesc = "Book Delhi to Chalsa cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1450 km, 24/7 service. Explore Dooars, Tea Gardens & Wildlife Sanctuaries.";
 $keywords = "Delhi to Chalsa cab, Chalsa taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chalsa, HyCross rental, Dooars tour, West Bengal travel";
 ?>
 <!DOCTYPE html>

@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Banda Junction";
 $sourceCity = "Delhi";
-$distance = 510; // km (one way)
+$distance = 560; // km (one way)
 $totalKm = $distance * 2; // 1020 km (going + returning)
-$travelTime = "9-11 hours";
+$travelTime = "10-12 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Banda Fort, Historical Monuments, Ken River, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Banda Junction Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Banda Junction cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 510 km, 24/7 service. Visit Banda Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Banda Junction cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 560 km, 24/7 service. Visit Banda Fort & Historical Monuments.";
 $keywords = "Delhi to Banda Junction cab, Banda taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Banda, HyCross rental, Banda Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

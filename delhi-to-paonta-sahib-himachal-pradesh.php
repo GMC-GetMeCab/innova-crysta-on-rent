@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 270; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 540 km (going + returning)
 $travelTime = "4-5 hours";
-$state = "North India";
+$state = "Himachal Pradesh";
 $popularFor = "Paonta Sahib Himachal Pradesh Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Paonta Sahib Himachal Pradesh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Paonta Sahib Himachal Pradesh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 270 km, 24/7 service. Visit Paonta Sahib Himachal Pradesh Fort & Historical Sites.";
-$keywords = "Delhi to Paonta Sahib Himachal Pradesh cab, Paonta Sahib Himachal Pradesh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Paonta Sahib Himachal Pradesh, HyCross rental, Paonta Sahib Himachal Pradesh Fort tour, North India heritage travel";
+$keywords = "Delhi to Paonta Sahib Himachal Pradesh cab, Paonta Sahib Himachal Pradesh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Paonta Sahib Himachal Pradesh, HyCross rental, Paonta Sahib Himachal Pradesh Fort tour, Himachal Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Paonta Sahib Himachal Pradesh cab, Paonta Sahib Himachal P
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Himachal Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

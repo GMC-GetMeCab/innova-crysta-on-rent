@@ -13,13 +13,13 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 // DESTINATION INFORMATION
 // ============================================================
-$destinationName = "Srinagar North India";
+$destinationName = "Srinagar Uttarakhand";
 $sourceCity = "Delhi";
 $distance = 330; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 660 km (going + returning)
 $travelTime = "7-8 hours";
-$state = "North India";
-$popularFor = "Srinagar North India Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
+$state = "Uttarakhand";
+$popularFor = "Srinagar Uttarakhand Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
 // PRICE CALCULATION & VEHICLE DATA (Centralized Fleet Rates)
@@ -46,9 +46,9 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 // PAGE TITLE AND META FOR SEO
 // ============================================================
-$pageTitle = "Delhi to Srinagar North India Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Srinagar North India cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Srinagar North India Fort & Historical Sites.";
-$keywords = "Delhi to Srinagar North India cab, Srinagar North India taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Srinagar North India, HyCross rental, Srinagar North India Fort tour, North India heritage travel";
+$pageTitle = "Delhi to Srinagar Uttarakhand Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
+$pageDesc = "Book Delhi to Srinagar Uttarakhand cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Srinagar Uttarakhand Fort & Historical Sites.";
+$keywords = "Delhi to Srinagar Uttarakhand cab, Srinagar Uttarakhand taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Srinagar Uttarakhand, HyCross rental, Srinagar Uttarakhand Fort tour, Uttarakhand heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -72,8 +72,8 @@ $keywords = "Delhi to Srinagar North India cab, Srinagar North India taxi bookin
     {
         "@context": "https://schema.org",
         "@type": "Product",
-        "name": "Delhi to Srinagar North India Cab Service",
-        "description": "Book Delhi to Srinagar North India cab with Innova Crysta 7 Seater, 8 Seater and Luxury HyCross.",
+        "name": "Delhi to Srinagar Uttarakhand Cab Service",
+        "description": "Book Delhi to Srinagar Uttarakhand cab with Innova Crysta 7 Seater, 8 Seater and Luxury HyCross.",
         "brand": {
             "@type": "Brand",
             "name": "Innova Crysta on Rent Delhi"
@@ -624,14 +624,14 @@ $keywords = "Delhi to Srinagar North India cab, Srinagar North India taxi bookin
                 <strong><?php echo $destinationName; ?></strong> is a historic town in the 
                 <strong><?php echo $state; ?></strong> state of India, known for its rich 
                 cultural heritage and historical significance. The town features the ancient 
-                <strong>Srinagar North India Fort</strong>, beautiful temples, and vibrant local 
+                <strong>Srinagar Uttarakhand Fort</strong>, beautiful temples, and vibrant local 
                 markets that reflect the region's glorious past.
             </p>
             <p style="color:#475569;font-size:0.95rem;">
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Uttarakhand, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
@@ -756,7 +756,7 @@ $keywords = "Delhi to Srinagar North India cab, Srinagar North India taxi bookin
                 <div class="info-item">
                     <i class="fas fa-landmark"></i>
                     <strong>Attractions</strong>
-                    <span>Srinagar North India Fort, Temples, Historical Monuments</span>
+                    <span>Srinagar Uttarakhand Fort, Temples, Historical Monuments</span>
                 </div>
             </div>
 
@@ -764,9 +764,9 @@ $keywords = "Delhi to Srinagar North India cab, Srinagar North India taxi bookin
             <div class="testimonial">
                 <div class="quote">
                     <i class="fas fa-quote-left" style="color:#0d9488;opacity:0.4;margin-right:4px;"></i>
-                    A wonderful historical journey to Srinagar North India! The 8 Seater Innova Crysta was very comfortable 
+                    A wonderful historical journey to Srinagar Uttarakhand! The 8 Seater Innova Crysta was very comfortable 
                     and the driver was professional. The pricing was transparent and we enjoyed exploring 
-                    the Srinagar North India Fort and local markets. Highly recommend this service!
+                    the Srinagar Uttarakhand Fort and local markets. Highly recommend this service!
                 </div>
                 <div class="author">— Sunita & Family <span>| Nagaur</span></div>
             </div>

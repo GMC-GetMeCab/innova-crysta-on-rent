@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bachhrawan";
 $sourceCity = "Delhi";
-$distance = 490; // km (one way)
+$distance = 560; // km (one way)
 $totalKm = $distance * 2; // 980 km (going + returning)
-$travelTime = "9-11 hours";
+$travelTime = "10-12 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Bachhrawan Fort, Historical Monuments, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bachhrawan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bachhrawan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 490 km, 24/7 service. Visit Bachhrawan Fort & Historical Monuments.";
+$pageDesc = "Book Delhi to Bachhrawan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 560 km, 24/7 service. Visit Bachhrawan Fort & Historical Monuments.";
 $keywords = "Delhi to Bachhrawan cab, Bachhrawan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bachhrawan, HyCross rental, Bachhrawan Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

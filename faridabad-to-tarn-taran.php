@@ -1,0 +1,5 @@
+<?php
+// Faridabad to Tarn Taran Innova Crysta on Rent — built by ncr-route.php
+$route_origin = 'faridabad';
+$route_slug = 'tarn-taran';
+include 'ncr-route.php';

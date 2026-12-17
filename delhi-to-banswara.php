@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Banswara";
 $sourceCity = "Delhi";
-$distance = 670; // km (one way)
+$distance = 750; // km (one way)
 $totalKm = $distance * 2; // 1340 km (going + returning)
-$travelTime = "12-14 hours";
+$travelTime = "13-15 hours";
 $state = "Rajasthan";
 $popularFor = "Banswara Fort, Mahi River, Temples, Handicrafts, Tribal Culture, Dungarpur";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Banswara Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Banswara cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 670 km, 24/7 service. Visit Banswara Fort & Mahi River.";
+$pageDesc = "Book Delhi to Banswara cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 750 km, 24/7 service. Visit Banswara Fort & Mahi River.";
 $keywords = "Delhi to Banswara cab, Banswara taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Banswara, HyCross rental, Banswara Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>

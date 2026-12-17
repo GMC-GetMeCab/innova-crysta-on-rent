@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Ambaji";
 $sourceCity = "Delhi";
-$distance = 818; // km (one way)
+$distance = 720; // km (one way)
 $totalKm = $distance * 2; // 1636 km (going + returning)
-$travelTime = "14-16 hours";
+$travelTime = "13-15 hours";
 $state = "Gujarat";
 $popularFor = "Ambaji Temple, Arasur Hill, Gabbar Hill, Kumbharia Jain Temples";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Ambaji Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Ambaji cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 818 km, 24/7 service. Visit Ambaji Temple & Gabbar Hill.";
+$pageDesc = "Book Delhi to Ambaji cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 720 km, 24/7 service. Visit Ambaji Temple & Gabbar Hill.";
 $keywords = "Delhi to Ambaji cab, Ambaji taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Ambaji, HyCross rental, Ambaji Temple tour, Gabbar Hill package";
 ?>
 <!DOCTYPE html>

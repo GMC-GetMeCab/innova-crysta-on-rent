@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 330; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
 $travelTime = "6-7 hours";
-$state = "North India";
+$state = "Uttarakhand";
 $popularFor = "Pauri Garhwal Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Pauri Garhwal Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Pauri Garhwal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 330 km, 24/7 service. Visit Pauri Garhwal Fort & Historical Sites.";
-$keywords = "Delhi to Pauri Garhwal cab, Pauri Garhwal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Pauri Garhwal, HyCross rental, Pauri Garhwal Fort tour, North India heritage travel";
+$keywords = "Delhi to Pauri Garhwal cab, Pauri Garhwal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Pauri Garhwal, HyCross rental, Pauri Garhwal Fort tour, Uttarakhand heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Pauri Garhwal cab, Pauri Garhwal taxi booking, Innova Crys
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Uttarakhand, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

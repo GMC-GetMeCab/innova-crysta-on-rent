@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 590; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1180 km (going + returning)
 $travelTime = "13-14 hours";
-$state = "North India";
+$state = "Himachal Pradesh";
 $popularFor = "Rohtang La Pass Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Rohtang La Pass Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Rohtang La Pass cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 590 km, 24/7 service. Visit Rohtang La Pass Fort & Historical Sites.";
-$keywords = "Delhi to Rohtang La Pass cab, Rohtang La Pass taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Rohtang La Pass, HyCross rental, Rohtang La Pass Fort tour, North India heritage travel";
+$keywords = "Delhi to Rohtang La Pass cab, Rohtang La Pass taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Rohtang La Pass, HyCross rental, Rohtang La Pass Fort tour, Himachal Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Rohtang La Pass cab, Rohtang La Pass taxi booking, Innova 
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Himachal Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

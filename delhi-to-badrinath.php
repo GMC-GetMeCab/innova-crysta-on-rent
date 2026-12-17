@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Badrinath";
 $sourceCity = "Delhi";
-$distance = 570; // km (one way)
+$distance = 520; // km (one way)
 $totalKm = $distance * 2; // 1140 km (going + returning)
-$travelTime = "12-14 hours";
+$travelTime = "11-13 hours";
 $state = "Uttarakhand";
 $popularFor = "Badrinath Temple, Char Dham Yatra, Neelkanth Peak, Alaknanda River, Tapt Kund";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Badrinath Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Badrinath cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 570 km, 24/7 service. Visit Badrinath Temple & Char Dham Yatra.";
+$pageDesc = "Book Delhi to Badrinath cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 520 km, 24/7 service. Visit Badrinath Temple & Char Dham Yatra.";
 $keywords = "Delhi to Badrinath cab, Badrinath taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Badrinath, HyCross rental, Badrinath Temple tour, Char Dham Yatra package";
 ?>
 <!DOCTYPE html>

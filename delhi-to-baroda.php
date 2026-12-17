@@ -15,10 +15,10 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Baroda";
 $sourceCity = "Delhi";
-$distance = 240; // km (one way)
+$distance = 950; // km (one way)
 $totalKm = $distance * 2; // 480 km (going + returning)
-$travelTime = "5-6 hours";
-$state = "Uttar Pradesh";
+$travelTime = "17-19 hours";
+$state = "Gujarat";
 $popularFor = "Baroda Fort, Historical Monuments, Local Temples, Yamuna River, Cultural Heritage";
 
 // ============================================================
@@ -47,8 +47,8 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Baroda Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Baroda cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 240 km, 24/7 service. Visit Baroda Fort & Historical Monuments.";
-$keywords = "Delhi to Baroda cab, Baroda taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Baroda, HyCross rental, Baroda Fort tour, Uttar Pradesh heritage travel";
+$pageDesc = "Book Delhi to Baroda cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 950 km, 24/7 service. Visit Baroda Fort & Historical Monuments.";
+$keywords = "Delhi to Baroda cab, Baroda taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Baroda, HyCross rental, Baroda Fort tour, Gujarat heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -632,7 +632,7 @@ $keywords = "Delhi to Baroda cab, Baroda taxi booking, Innova Crysta rent Delhi,
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the heart of Uttar Pradesh, offering a journey through 
+                through the heart of Gujarat, offering a journey through 
                 the rich cultural landscape of northern India.
             </p>
         

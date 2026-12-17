@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 460; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 920 km (going + returning)
 $travelTime = "10-11 hours";
-$state = "North India";
+$state = "Himachal Pradesh";
 $popularFor = "Jwalamukhi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Jwalamukhi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Jwalamukhi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 460 km, 24/7 service. Visit Jwalamukhi Fort & Historical Sites.";
-$keywords = "Delhi to Jwalamukhi cab, Jwalamukhi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jwalamukhi, HyCross rental, Jwalamukhi Fort tour, North India heritage travel";
+$keywords = "Delhi to Jwalamukhi cab, Jwalamukhi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jwalamukhi, HyCross rental, Jwalamukhi Fort tour, Himachal Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Jwalamukhi cab, Jwalamukhi taxi booking, Innova Crysta ren
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Himachal Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

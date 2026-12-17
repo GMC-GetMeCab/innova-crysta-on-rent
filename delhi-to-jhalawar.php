@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 620; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1240 km (going + returning)
 $travelTime = "10-11 hours";
-$state = "North India";
+$state = "Rajasthan";
 $popularFor = "Jhalawar Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Jhalawar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Jhalawar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 620 km, 24/7 service. Visit Jhalawar Fort & Historical Sites.";
-$keywords = "Delhi to Jhalawar cab, Jhalawar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jhalawar, HyCross rental, Jhalawar Fort tour, North India heritage travel";
+$keywords = "Delhi to Jhalawar cab, Jhalawar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Jhalawar, HyCross rental, Jhalawar Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Jhalawar cab, Jhalawar taxi booking, Innova Crysta rent De
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Rajasthan, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

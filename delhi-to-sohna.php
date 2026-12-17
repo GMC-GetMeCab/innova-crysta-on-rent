@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 55; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 110 km (going + returning)
 $travelTime = "1-2 hours";
-$state = "North India";
+$state = "Haryana";
 $popularFor = "Sohna Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Sohna Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Sohna cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 55 km, 24/7 service. Visit Sohna Fort & Historical Sites.";
-$keywords = "Delhi to Sohna cab, Sohna taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sohna, HyCross rental, Sohna Fort tour, North India heritage travel";
+$keywords = "Delhi to Sohna cab, Sohna taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sohna, HyCross rental, Sohna Fort tour, Haryana heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Sohna cab, Sohna taxi booking, Innova Crysta rent Delhi, 8
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Haryana, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
