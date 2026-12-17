@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pricing_config.php
+
+Sitemap: https://innovacrystarent.com/sitemap.xml
