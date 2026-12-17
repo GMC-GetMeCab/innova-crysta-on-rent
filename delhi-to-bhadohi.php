@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Bhadohi";
 $sourceCity = "Delhi";
-$distance = 720; // km (one way) – actual road distance approx.
+$distance = 770; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1440 km (going + returning)
-$travelTime = "13-14 hours";
+$travelTime = "14-16 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Bhadohi Fort, Historical Monuments, Religious Sites, Local Temples, Cultural Heritage";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Bhadohi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Bhadohi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 720 km, 24/7 service. Visit Bhadohi Fort & Historical Sites.";
+$pageDesc = "Book Delhi to Bhadohi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 770 km, 24/7 service. Visit Bhadohi Fort & Historical Sites.";
 $keywords = "Delhi to Bhadohi cab, Bhadohi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Bhadohi, HyCross rental, Bhadohi Fort tour, Uttar Pradesh heritage travel";
 ?>
 <!DOCTYPE html>

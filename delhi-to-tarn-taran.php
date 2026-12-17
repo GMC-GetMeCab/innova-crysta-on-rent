@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 470; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 940 km (going + returning)
 $travelTime = "8-9 hours";
-$state = "North India";
+$state = "Punjab";
 $popularFor = "Tarn Taran Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Tarn Taran Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Tarn Taran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 470 km, 24/7 service. Visit Tarn Taran Fort & Historical Sites.";
-$keywords = "Delhi to Tarn Taran cab, Tarn Taran taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Tarn Taran, HyCross rental, Tarn Taran Fort tour, North India heritage travel";
+$keywords = "Delhi to Tarn Taran cab, Tarn Taran taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Tarn Taran, HyCross rental, Tarn Taran Fort tour, Punjab heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Tarn Taran cab, Tarn Taran taxi booking, Innova Crysta ren
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Punjab, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

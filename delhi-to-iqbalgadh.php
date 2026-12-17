@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 700; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1400 km (going + returning)
 $travelTime = "11-12 hours";
-$state = "North India";
+$state = "Gujarat";
 $popularFor = "Iqbalgadh Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Iqbalgadh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Iqbalgadh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 700 km, 24/7 service. Visit Iqbalgadh Fort & Historical Sites.";
-$keywords = "Delhi to Iqbalgadh cab, Iqbalgadh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Iqbalgadh, HyCross rental, Iqbalgadh Fort tour, North India heritage travel";
+$keywords = "Delhi to Iqbalgadh cab, Iqbalgadh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Iqbalgadh, HyCross rental, Iqbalgadh Fort tour, Gujarat heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Iqbalgadh cab, Iqbalgadh taxi booking, Innova Crysta rent 
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Gujarat, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

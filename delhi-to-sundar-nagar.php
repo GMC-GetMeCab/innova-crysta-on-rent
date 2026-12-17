@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 410; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 820 km (going + returning)
 $travelTime = "9-10 hours";
-$state = "North India";
+$state = "Himachal Pradesh";
 $popularFor = "Sundar Nagar Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Sundar Nagar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Sundar Nagar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 410 km, 24/7 service. Visit Sundar Nagar Fort & Historical Sites.";
-$keywords = "Delhi to Sundar Nagar cab, Sundar Nagar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sundar Nagar, HyCross rental, Sundar Nagar Fort tour, North India heritage travel";
+$keywords = "Delhi to Sundar Nagar cab, Sundar Nagar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sundar Nagar, HyCross rental, Sundar Nagar Fort tour, Himachal Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Sundar Nagar cab, Sundar Nagar taxi booking, Innova Crysta
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Himachal Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

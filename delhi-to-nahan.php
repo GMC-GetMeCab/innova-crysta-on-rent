@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 250; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
 $travelTime = "5-5 hours";
-$state = "North India";
+$state = "Himachal Pradesh";
 $popularFor = "Nahan Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Nahan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Nahan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 250 km, 24/7 service. Visit Nahan Fort & Historical Sites.";
-$keywords = "Delhi to Nahan cab, Nahan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nahan, HyCross rental, Nahan Fort tour, North India heritage travel";
+$keywords = "Delhi to Nahan cab, Nahan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nahan, HyCross rental, Nahan Fort tour, Himachal Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Nahan cab, Nahan taxi booking, Innova Crysta rent Delhi, 8
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Himachal Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

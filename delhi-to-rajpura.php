@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 230; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 460 km (going + returning)
 $travelTime = "4-5 hours";
-$state = "North India";
+$state = "Punjab";
 $popularFor = "Rajpura Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Rajpura Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Rajpura cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 230 km, 24/7 service. Visit Rajpura Fort & Historical Sites.";
-$keywords = "Delhi to Rajpura cab, Rajpura taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Rajpura, HyCross rental, Rajpura Fort tour, North India heritage travel";
+$keywords = "Delhi to Rajpura cab, Rajpura taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Rajpura, HyCross rental, Rajpura Fort tour, Punjab heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Rajpura cab, Rajpura taxi booking, Innova Crysta rent Delh
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Punjab, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

@@ -13,13 +13,13 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 // DESTINATION INFORMATION
 // ============================================================
-$destinationName = "Kashipur North India";
+$destinationName = "Kashipur Uttarakhand";
 $sourceCity = "Delhi";
 $distance = 220; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 440 km (going + returning)
 $travelTime = "3-4 hours";
-$state = "North India";
-$popularFor = "Kashipur North India Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
+$state = "Uttarakhand";
+$popularFor = "Kashipur Uttarakhand Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
 // PRICE CALCULATION & VEHICLE DATA (Centralized Fleet Rates)
@@ -46,9 +46,9 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 // PAGE TITLE AND META FOR SEO
 // ============================================================
-$pageTitle = "Delhi to Kashipur North India Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Kashipur North India cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 220 km, 24/7 service. Visit Kashipur North India Fort & Historical Sites.";
-$keywords = "Delhi to Kashipur North India cab, Kashipur North India taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kashipur North India, HyCross rental, Kashipur North India Fort tour, North India heritage travel";
+$pageTitle = "Delhi to Kashipur Uttarakhand Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
+$pageDesc = "Book Delhi to Kashipur Uttarakhand cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 220 km, 24/7 service. Visit Kashipur Uttarakhand Fort & Historical Sites.";
+$keywords = "Delhi to Kashipur Uttarakhand cab, Kashipur Uttarakhand taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kashipur Uttarakhand, HyCross rental, Kashipur Uttarakhand Fort tour, Uttarakhand heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -72,8 +72,8 @@ $keywords = "Delhi to Kashipur North India cab, Kashipur North India taxi bookin
     {
         "@context": "https://schema.org",
         "@type": "Product",
-        "name": "Delhi to Kashipur North India Cab Service",
-        "description": "Book Delhi to Kashipur North India cab with Innova Crysta 7 Seater, 8 Seater and Luxury HyCross.",
+        "name": "Delhi to Kashipur Uttarakhand Cab Service",
+        "description": "Book Delhi to Kashipur Uttarakhand cab with Innova Crysta 7 Seater, 8 Seater and Luxury HyCross.",
         "brand": {
             "@type": "Brand",
             "name": "Innova Crysta on Rent Delhi"
@@ -624,14 +624,14 @@ $keywords = "Delhi to Kashipur North India cab, Kashipur North India taxi bookin
                 <strong><?php echo $destinationName; ?></strong> is a historic town in the 
                 <strong><?php echo $state; ?></strong> state of India, known for its rich 
                 cultural heritage and historical significance. The town features the ancient 
-                <strong>Kashipur North India Fort</strong>, beautiful temples, and vibrant local 
+                <strong>Kashipur Uttarakhand Fort</strong>, beautiful temples, and vibrant local 
                 markets that reflect the region's glorious past.
             </p>
             <p style="color:#475569;font-size:0.95rem;">
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Uttarakhand, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
@@ -756,7 +756,7 @@ $keywords = "Delhi to Kashipur North India cab, Kashipur North India taxi bookin
                 <div class="info-item">
                     <i class="fas fa-landmark"></i>
                     <strong>Attractions</strong>
-                    <span>Kashipur North India Fort, Temples, Historical Monuments</span>
+                    <span>Kashipur Uttarakhand Fort, Temples, Historical Monuments</span>
                 </div>
             </div>
 
@@ -764,9 +764,9 @@ $keywords = "Delhi to Kashipur North India cab, Kashipur North India taxi bookin
             <div class="testimonial">
                 <div class="quote">
                     <i class="fas fa-quote-left" style="color:#0d9488;opacity:0.4;margin-right:4px;"></i>
-                    A wonderful historical journey to Kashipur North India! The 8 Seater Innova Crysta was very comfortable 
+                    A wonderful historical journey to Kashipur Uttarakhand! The 8 Seater Innova Crysta was very comfortable 
                     and the driver was professional. The pricing was transparent and we enjoyed exploring 
-                    the Kashipur North India Fort and local markets. Highly recommend this service!
+                    the Kashipur Uttarakhand Fort and local markets. Highly recommend this service!
                 </div>
                 <div class="author">— Sunita & Family <span>| Nagaur</span></div>
             </div>

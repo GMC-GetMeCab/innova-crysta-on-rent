@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Chaukori";
 $sourceCity = "Delhi";
-$distance = 430; // km (one way) – actual road distance approx.
+$distance = 490; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 860 km (going + returning)
-$travelTime = "10-11 hours";
+$travelTime = "11-13 hours";
 $state = "Uttarakhand";
 $popularFor = "Chaukori, Himalayan Views, Scenic Beauty, Tea Gardens, Nature Walks";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Chaukori Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Chaukori cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 430 km, 24/7 service. Explore Chaukori & Himalayan Views.";
+$pageDesc = "Book Delhi to Chaukori cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 490 km, 24/7 service. Explore Chaukori & Himalayan Views.";
 $keywords = "Delhi to Chaukori cab, Chaukori taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Chaukori, HyCross rental, Chaukori tour, Uttarakhand travel";
 ?>
 <!DOCTYPE html>

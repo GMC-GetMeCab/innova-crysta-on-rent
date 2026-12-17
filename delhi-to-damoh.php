@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Damoh";
 $sourceCity = "Delhi";
-$distance = 660; // km (one way) – actual road distance approx.
+$distance = 740; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1320 km (going + returning)
-$travelTime = "12-13 hours";
+$travelTime = "13-15 hours";
 $state = "Madhya Pradesh";
 $popularFor = "Bade Baba Temple Kundalpur, Nohta Temple, Jain Pilgrimage, Rani Durgavati Museum, Historic Temples";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Damoh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Damoh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 660 km, 24/7 service. Visit Bade Baba Temple Kundalpur & Nohta Temple.";
+$pageDesc = "Book Delhi to Damoh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 740 km, 24/7 service. Visit Bade Baba Temple Kundalpur & Nohta Temple.";
 $keywords = "Delhi to Damoh cab, Damoh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Damoh, HyCross rental, Kundalpur Jain Temple tour, Madhya Pradesh travel";
 ?>
 <!DOCTYPE html>

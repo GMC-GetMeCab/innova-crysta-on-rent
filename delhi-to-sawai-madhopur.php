@@ -15,10 +15,10 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Sawai Madhopur";
 $sourceCity = "Delhi";
-$distance = 340; // km (one way) – actual road distance approx.
+$distance = 390; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
-$state = "North India";
+$travelTime = "7-9 hours";
+$state = "Rajasthan";
 $popularFor = "Sawai Madhopur Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -47,8 +47,8 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Sawai Madhopur Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Sawai Madhopur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 340 km, 24/7 service. Visit Sawai Madhopur Fort & Historical Sites.";
-$keywords = "Delhi to Sawai Madhopur cab, Sawai Madhopur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sawai Madhopur, HyCross rental, Sawai Madhopur Fort tour, North India heritage travel";
+$pageDesc = "Book Delhi to Sawai Madhopur cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 390 km, 24/7 service. Visit Sawai Madhopur Fort & Historical Sites.";
+$keywords = "Delhi to Sawai Madhopur cab, Sawai Madhopur taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sawai Madhopur, HyCross rental, Sawai Madhopur Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Sawai Madhopur cab, Sawai Madhopur taxi booking, Innova Cr
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Rajasthan, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
@@ -647,7 +647,7 @@ $keywords = "Delhi to Sawai Madhopur cab, Sawai Madhopur taxi booking, Innova Cr
                 <i class="fas fa-info-circle" style="color:#0d9488;"></i> 
                 Distance: <strong><?php echo $distance; ?> km</strong> • 
                 Round Trip: <strong><?php echo $totalKm; ?> km</strong> • 
-                Daily Limit: <strong>340 km</strong> • 
+                Daily Limit: <strong>390 km</strong> • 
                 7-Seater: <strong>₹18/km</strong> • 8-Seater: <strong>₹20/km</strong> • HyCross: <strong>₹25/km</strong>
             </p>
             <div class="table-wrap">

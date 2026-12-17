@@ -15,10 +15,10 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Naya Nangal";
 $sourceCity = "Delhi";
-$distance = 310; // km (one way) – actual road distance approx.
+$distance = 360; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "6-7 hours";
-$state = "North India";
+$travelTime = "6-8 hours";
+$state = "Punjab";
 $popularFor = "Naya Nangal Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -47,8 +47,8 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Naya Nangal Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Naya Nangal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 310 km, 24/7 service. Visit Naya Nangal Fort & Historical Sites.";
-$keywords = "Delhi to Naya Nangal cab, Naya Nangal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Naya Nangal, HyCross rental, Naya Nangal Fort tour, North India heritage travel";
+$pageDesc = "Book Delhi to Naya Nangal cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 360 km, 24/7 service. Visit Naya Nangal Fort & Historical Sites.";
+$keywords = "Delhi to Naya Nangal cab, Naya Nangal taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Naya Nangal, HyCross rental, Naya Nangal Fort tour, Punjab heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Naya Nangal cab, Naya Nangal taxi booking, Innova Crysta r
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Punjab, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
@@ -647,7 +647,7 @@ $keywords = "Delhi to Naya Nangal cab, Naya Nangal taxi booking, Innova Crysta r
                 <i class="fas fa-info-circle" style="color:#0d9488;"></i> 
                 Distance: <strong><?php echo $distance; ?> km</strong> • 
                 Round Trip: <strong><?php echo $totalKm; ?> km</strong> • 
-                Daily Limit: <strong>310 km</strong> • 
+                Daily Limit: <strong>360 km</strong> • 
                 7-Seater: <strong>₹18/km</strong> • 8-Seater: <strong>₹20/km</strong> • HyCross: <strong>₹25/km</strong>
             </p>
             <div class="table-wrap">

@@ -15,7 +15,7 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Banjar";
 $sourceCity = "Delhi";
-$distance = 560; // km (one way)
+$distance = 500; // km (one way)
 $totalKm = $distance * 2; // 1120 km (going + returning)
 $travelTime = "11-13 hours";
 $state = "Himachal Pradesh";
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Banjar Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Banjar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 560 km, 24/7 service. Visit Banjar Fort & Tirthan Valley.";
+$pageDesc = "Book Delhi to Banjar cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 500 km, 24/7 service. Visit Banjar Fort & Tirthan Valley.";
 $keywords = "Delhi to Banjar cab, Banjar taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Banjar, HyCross rental, Banjar Fort tour, Tirthan Valley package";
 ?>
 <!DOCTYPE html>

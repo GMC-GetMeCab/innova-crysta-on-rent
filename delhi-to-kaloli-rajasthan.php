@@ -15,10 +15,10 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Kaloli Rajasthan";
 $sourceCity = "Delhi";
-$distance = 360; // km (one way) – actual road distance approx.
+$distance = 420; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "7-8 hours";
-$state = "North India";
+$travelTime = "7-9 hours";
+$state = "Rajasthan";
 $popularFor = "Kaloli Rajasthan Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -47,8 +47,8 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Kaloli Rajasthan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Kaloli Rajasthan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 360 km, 24/7 service. Visit Kaloli Rajasthan Fort & Historical Sites.";
-$keywords = "Delhi to Kaloli Rajasthan cab, Kaloli Rajasthan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kaloli Rajasthan, HyCross rental, Kaloli Rajasthan Fort tour, North India heritage travel";
+$pageDesc = "Book Delhi to Kaloli Rajasthan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 420 km, 24/7 service. Visit Kaloli Rajasthan Fort & Historical Sites.";
+$keywords = "Delhi to Kaloli Rajasthan cab, Kaloli Rajasthan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kaloli Rajasthan, HyCross rental, Kaloli Rajasthan Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Kaloli Rajasthan cab, Kaloli Rajasthan taxi booking, Innov
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Rajasthan, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
@@ -647,7 +647,7 @@ $keywords = "Delhi to Kaloli Rajasthan cab, Kaloli Rajasthan taxi booking, Innov
                 <i class="fas fa-info-circle" style="color:#0d9488;"></i> 
                 Distance: <strong><?php echo $distance; ?> km</strong> • 
                 Round Trip: <strong><?php echo $totalKm; ?> km</strong> • 
-                Daily Limit: <strong>360 km</strong> • 
+                Daily Limit: <strong>420 km</strong> • 
                 7-Seater: <strong>₹18/km</strong> • 8-Seater: <strong>₹20/km</strong> • HyCross: <strong>₹25/km</strong>
             </p>
             <div class="table-wrap">

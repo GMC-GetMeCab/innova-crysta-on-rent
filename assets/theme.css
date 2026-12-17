@@ -965,3 +965,10 @@ body:has(.bl-hero) .cta-band, body:has(.ba) .cta-band { display: none; }
     .blog-categories-wrapper { top: 64px !important; }
 }
 .ba-hero, .bl-hero, .hp-hero, .page-hero { isolation: isolate; z-index: 0; }
+
+/* Route pages on phones: the old page CSS lays each car card out as a row, but the photo is full width,
+   which pushed the car name and price off the screen. Keep the card stacked (photo on top). */
+@media (max-width: 576px) {
+    section.main .vehicle-grid .vehicle-card { display: block; text-align: center; }
+    section.main .vehicle-grid .vehicle-card .car-image-wrap { height: 160px !important; }
+}

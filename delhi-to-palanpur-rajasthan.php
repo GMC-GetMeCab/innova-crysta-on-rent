@@ -15,10 +15,10 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Palanpur Rajasthan";
 $sourceCity = "Delhi";
-$distance = 380; // km (one way) – actual road distance approx.
+$distance = 680; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "7-8 hours";
-$state = "North India";
+$travelTime = "12-14 hours";
+$state = "Gujarat";
 $popularFor = "Palanpur Rajasthan Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -47,8 +47,8 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Palanpur Rajasthan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Palanpur Rajasthan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 380 km, 24/7 service. Visit Palanpur Rajasthan Fort & Historical Sites.";
-$keywords = "Delhi to Palanpur Rajasthan cab, Palanpur Rajasthan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Palanpur Rajasthan, HyCross rental, Palanpur Rajasthan Fort tour, North India heritage travel";
+$pageDesc = "Book Delhi to Palanpur Rajasthan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 680 km, 24/7 service. Visit Palanpur Rajasthan Fort & Historical Sites.";
+$keywords = "Delhi to Palanpur Rajasthan cab, Palanpur Rajasthan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Palanpur Rajasthan, HyCross rental, Palanpur Rajasthan Fort tour, Gujarat heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Palanpur Rajasthan cab, Palanpur Rajasthan taxi booking, I
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Gujarat, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
@@ -647,7 +647,7 @@ $keywords = "Delhi to Palanpur Rajasthan cab, Palanpur Rajasthan taxi booking, I
                 <i class="fas fa-info-circle" style="color:#0d9488;"></i> 
                 Distance: <strong><?php echo $distance; ?> km</strong> • 
                 Round Trip: <strong><?php echo $totalKm; ?> km</strong> • 
-                Daily Limit: <strong>380 km</strong> • 
+                Daily Limit: <strong>680 km</strong> • 
                 7-Seater: <strong>₹18/km</strong> • 8-Seater: <strong>₹20/km</strong> • HyCross: <strong>₹25/km</strong>
             </p>
             <div class="table-wrap">

@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 510; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
 $travelTime = "10-11 hours";
-$state = "North India";
+$state = "Himachal Pradesh";
 $popularFor = "Rampur Bushahr Himachal Pradesh Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Rampur Bushahr Himachal Pradesh Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Rampur Bushahr Himachal Pradesh cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 510 km, 24/7 service. Visit Rampur Bushahr Himachal Pradesh Fort & Historical Sites.";
-$keywords = "Delhi to Rampur Bushahr Himachal Pradesh cab, Rampur Bushahr Himachal Pradesh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Rampur Bushahr Himachal Pradesh, HyCross rental, Rampur Bushahr Himachal Pradesh Fort tour, North India heritage travel";
+$keywords = "Delhi to Rampur Bushahr Himachal Pradesh cab, Rampur Bushahr Himachal Pradesh taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Rampur Bushahr Himachal Pradesh, HyCross rental, Rampur Bushahr Himachal Pradesh Fort tour, Himachal Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Rampur Bushahr Himachal Pradesh cab, Rampur Bushahr Himach
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Himachal Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

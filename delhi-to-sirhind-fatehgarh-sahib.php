@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 290; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 580 km (going + returning)
 $travelTime = "5-6 hours";
-$state = "North India";
+$state = "Punjab";
 $popularFor = "Sirhind Fatehgarh Sahib Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Sirhind Fatehgarh Sahib Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Sirhind Fatehgarh Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 290 km, 24/7 service. Visit Sirhind Fatehgarh Sahib Fort & Historical Sites.";
-$keywords = "Delhi to Sirhind Fatehgarh Sahib cab, Sirhind Fatehgarh Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sirhind Fatehgarh Sahib, HyCross rental, Sirhind Fatehgarh Sahib Fort tour, North India heritage travel";
+$keywords = "Delhi to Sirhind Fatehgarh Sahib cab, Sirhind Fatehgarh Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sirhind Fatehgarh Sahib, HyCross rental, Sirhind Fatehgarh Sahib Fort tour, Punjab heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Sirhind Fatehgarh Sahib cab, Sirhind Fatehgarh Sahib taxi 
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Punjab, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

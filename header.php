@@ -90,6 +90,27 @@ if (!function_exists('icr_theme_filter')) {
             return $html;
         }
 
+        // Route pages (delhi-to-X.php, destination-detail.php) print their own complete <head> after this header's.
+        // That left two <title>s per page with the generic site title first. Move the page's own head into the
+        // first <head> and drop the generic title / description / keywords, so each page has one title: its own.
+        $first_doc = stripos($html, '<!DOCTYPE html>');
+        $second_doc = $first_doc === false ? false : stripos($html, '<!DOCTYPE html>', $first_doc + 15);
+        if ($second_doc !== false) {
+            $h_open = stripos($html, '<head>', $second_doc);
+            $h_close = $h_open === false ? false : stripos($html, '</head>', $h_open);
+            if ($h_close !== false && preg_match('#<body[^>]*>#i', $html, $bm, PREG_OFFSET_CAPTURE, $h_close)) {
+                $page_head = substr($html, $h_open + 6, $h_close - $h_open - 6);
+                $page_head = preg_replace(['#\s*<meta charset=[^>]*>#i', '#\s*<meta name="viewport"[^>]*>#i', '#\s*<link rel="icon"[^>]*>#i'], '', $page_head);
+                $html = substr($html, 0, $second_doc) . substr($html, $bm[0][1] + strlen($bm[0][0]));
+                $head_end = stripos($html, '</head>');
+                $site_head = substr($html, 0, $head_end);
+                if (stripos($page_head, '<title') !== false) $site_head = preg_replace('#\s*<title>.*?</title>#is', '', $site_head, 1);
+                if (stripos($page_head, 'name="description"') !== false) $site_head = preg_replace('#\s*<meta name="description"[^>]*>#i', '', $site_head, 1);
+                if (stripos($page_head, 'name="keywords"') !== false) $site_head = preg_replace('#\s*<meta name="keywords"[^>]*>#i', '', $site_head, 1);
+                $html = $site_head . "\n    <!-- page head -->" . $page_head . substr($html, $head_end);
+            }
+        }
+
         $hex_map = [
             // primary teal -> navy
             '0d9488' => '12355b', '00b09b' => '12355b', '14b8a6' => '1f4e86',

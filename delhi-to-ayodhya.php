@@ -15,9 +15,9 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Ayodhya";
 $sourceCity = "Delhi";
-$distance = 620; // km (one way)
+$distance = 680; // km (one way)
 $totalKm = $distance * 2; // 1240 km (going + returning)
-$travelTime = "10-12 hours";
+$travelTime = "12-14 hours";
 $state = "Uttar Pradesh";
 $popularFor = "Ram Janmabhoomi, Hanuman Garhi, Kanak Bhawan, Saryu River, Ram Katha Museum";
 
@@ -47,7 +47,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Ayodhya Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Ayodhya cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 620 km, 24/7 service. Visit Ram Janmabhoomi & Hanuman Garhi.";
+$pageDesc = "Book Delhi to Ayodhya cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 680 km, 24/7 service. Visit Ram Janmabhoomi & Hanuman Garhi.";
 $keywords = "Delhi to Ayodhya cab, Ayodhya taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Ayodhya, HyCross rental, Ram Janmabhoomi tour, Hanuman Garhi package";
 ?>
 <!DOCTYPE html>

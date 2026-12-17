@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 600; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1200 km (going + returning)
 $travelTime = "13-14 hours";
-$state = "North India";
+$state = "Uttarakhand";
 $popularFor = "Munsyari Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Munsyari Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Munsyari cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 600 km, 24/7 service. Visit Munsyari Fort & Historical Sites.";
-$keywords = "Delhi to Munsyari cab, Munsyari taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Munsyari, HyCross rental, Munsyari Fort tour, North India heritage travel";
+$keywords = "Delhi to Munsyari cab, Munsyari taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Munsyari, HyCross rental, Munsyari Fort tour, Uttarakhand heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Munsyari cab, Munsyari taxi booking, Innova Crysta rent De
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Uttarakhand, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

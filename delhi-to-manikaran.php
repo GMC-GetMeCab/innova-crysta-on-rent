@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 520; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1040 km (going + returning)
 $travelTime = "11-12 hours";
-$state = "North India";
+$state = "Himachal Pradesh";
 $popularFor = "Manikaran Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Manikaran Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Manikaran cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 520 km, 24/7 service. Visit Manikaran Fort & Historical Sites.";
-$keywords = "Delhi to Manikaran cab, Manikaran taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Manikaran, HyCross rental, Manikaran Fort tour, North India heritage travel";
+$keywords = "Delhi to Manikaran cab, Manikaran taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Manikaran, HyCross rental, Manikaran Fort tour, Himachal Pradesh heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Manikaran cab, Manikaran taxi booking, Innova Crysta rent 
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Himachal Pradesh, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

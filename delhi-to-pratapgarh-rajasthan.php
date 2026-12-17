@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 720; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 1440 km (going + returning)
 $travelTime = "12-13 hours";
-$state = "North India";
+$state = "Rajasthan";
 $popularFor = "Pratapgarh Rajasthan Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Pratapgarh Rajasthan Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Pratapgarh Rajasthan cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 720 km, 24/7 service. Visit Pratapgarh Rajasthan Fort & Historical Sites.";
-$keywords = "Delhi to Pratapgarh Rajasthan cab, Pratapgarh Rajasthan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Pratapgarh Rajasthan, HyCross rental, Pratapgarh Rajasthan Fort tour, North India heritage travel";
+$keywords = "Delhi to Pratapgarh Rajasthan cab, Pratapgarh Rajasthan taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Pratapgarh Rajasthan, HyCross rental, Pratapgarh Rajasthan Fort tour, Rajasthan heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Pratapgarh Rajasthan cab, Pratapgarh Rajasthan taxi bookin
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Rajasthan, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

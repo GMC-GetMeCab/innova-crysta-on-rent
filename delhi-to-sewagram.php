@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 1100; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 2200 km (going + returning)
 $travelTime = "18-19 hours";
-$state = "North India";
+$state = "Maharashtra";
 $popularFor = "Sewagram Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Sewagram Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Sewagram cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1100 km, 24/7 service. Visit Sewagram Fort & Historical Sites.";
-$keywords = "Delhi to Sewagram cab, Sewagram taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sewagram, HyCross rental, Sewagram Fort tour, North India heritage travel";
+$keywords = "Delhi to Sewagram cab, Sewagram taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sewagram, HyCross rental, Sewagram Fort tour, Maharashtra heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Sewagram cab, Sewagram taxi booking, Innova Crysta rent De
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Maharashtra, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

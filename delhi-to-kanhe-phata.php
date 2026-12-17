@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 1400; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 2800 km (going + returning)
 $travelTime = "31-32 hours";
-$state = "North India";
+$state = "Maharashtra";
 $popularFor = "Kanhe Phata Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Kanhe Phata Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Kanhe Phata cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1400 km, 24/7 service. Visit Kanhe Phata Fort & Historical Sites.";
-$keywords = "Delhi to Kanhe Phata cab, Kanhe Phata taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kanhe Phata, HyCross rental, Kanhe Phata Fort tour, North India heritage travel";
+$keywords = "Delhi to Kanhe Phata cab, Kanhe Phata taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Kanhe Phata, HyCross rental, Kanhe Phata Fort tour, Maharashtra heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Kanhe Phata cab, Kanhe Phata taxi booking, Innova Crysta r
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Maharashtra, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

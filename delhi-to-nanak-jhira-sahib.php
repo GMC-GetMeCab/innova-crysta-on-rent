@@ -18,7 +18,7 @@ $sourceCity = "Delhi";
 $distance = 1700; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 3400 km (going + returning)
 $travelTime = "28-29 hours";
-$state = "North India";
+$state = "Karnataka";
 $popularFor = "Nanak Jhira Sahib Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -48,7 +48,7 @@ if (!function_exists('getWhatsAppQuote')) {
 // ============================================================
 $pageTitle = "Delhi to Nanak Jhira Sahib Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
 $pageDesc = "Book Delhi to Nanak Jhira Sahib cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 1700 km, 24/7 service. Visit Nanak Jhira Sahib Fort & Historical Sites.";
-$keywords = "Delhi to Nanak Jhira Sahib cab, Nanak Jhira Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nanak Jhira Sahib, HyCross rental, Nanak Jhira Sahib Fort tour, North India heritage travel";
+$keywords = "Delhi to Nanak Jhira Sahib cab, Nanak Jhira Sahib taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Nanak Jhira Sahib, HyCross rental, Nanak Jhira Sahib Fort tour, Karnataka heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Nanak Jhira Sahib cab, Nanak Jhira Sahib taxi booking, Inn
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Karnataka, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         

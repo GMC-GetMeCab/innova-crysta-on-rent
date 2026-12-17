@@ -15,10 +15,10 @@ require_once __DIR__ . '/pricing_config.php';
 // ============================================================
 $destinationName = "Sultanpur Lodhi";
 $sourceCity = "Delhi";
-$distance = 350; // km (one way) – actual road distance approx.
+$distance = 410; // km (one way) – actual road distance approx.
 $totalKm = $distance * 2; // 760 km (going + returning)
-$travelTime = "7-7 hours";
-$state = "North India";
+$travelTime = "7-9 hours";
+$state = "Punjab";
 $popularFor = "Sultanpur Lodhi Fort, Historical Monuments, Local Temples, Scenic Beauty, Cultural Heritage";
 
 // ============================================================
@@ -47,8 +47,8 @@ if (!function_exists('getWhatsAppQuote')) {
 // PAGE TITLE AND META FOR SEO
 // ============================================================
 $pageTitle = "Delhi to Sultanpur Lodhi Cab Booking | Innova Crysta 7, 8 Seater & HyCross | Best Rates";
-$pageDesc = "Book Delhi to Sultanpur Lodhi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 350 km, 24/7 service. Visit Sultanpur Lodhi Fort & Historical Sites.";
-$keywords = "Delhi to Sultanpur Lodhi cab, Sultanpur Lodhi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sultanpur Lodhi, HyCross rental, Sultanpur Lodhi Fort tour, North India heritage travel";
+$pageDesc = "Book Delhi to Sultanpur Lodhi cab at best rates. Choose from 7 Seater Innova Crysta, 8 Seater Innova Crysta or Luxury HyCross. 410 km, 24/7 service. Visit Sultanpur Lodhi Fort & Historical Sites.";
+$keywords = "Delhi to Sultanpur Lodhi cab, Sultanpur Lodhi taxi booking, Innova Crysta rent Delhi, 8 seater taxi Delhi to Sultanpur Lodhi, HyCross rental, Sultanpur Lodhi Fort tour, Punjab heritage travel";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -631,7 +631,7 @@ $keywords = "Delhi to Sultanpur Lodhi cab, Sultanpur Lodhi taxi booking, Innova 
                 The distance from Delhi to <?php echo $destinationName; ?> is approximately 
                 <strong><?php echo $distance; ?> km</strong>, which takes about 
                 <strong><?php echo $travelTime; ?></strong> by road. This route passes 
-                through the scenic landscapes of North India, offering a journey through 
+                through the scenic landscapes of Punjab, offering a journey through 
                 the rich cultural heritage of the region.
             </p>
         
@@ -647,7 +647,7 @@ $keywords = "Delhi to Sultanpur Lodhi cab, Sultanpur Lodhi taxi booking, Innova 
                 <i class="fas fa-info-circle" style="color:#0d9488;"></i> 
                 Distance: <strong><?php echo $distance; ?> km</strong> • 
                 Round Trip: <strong><?php echo $totalKm; ?> km</strong> • 
-                Daily Limit: <strong>350 km</strong> • 
+                Daily Limit: <strong>410 km</strong> • 
                 7-Seater: <strong>₹18/km</strong> • 8-Seater: <strong>₹20/km</strong> • HyCross: <strong>₹25/km</strong>
             </p>
             <div class="table-wrap">
