@@ -2,6 +2,8 @@
 // ============================================
 // DELHI-TO-AGRA-INNOVA-ON-RENT.PHP (PERFECT HERO SECTION)
 // ============================================
+// Same route as delhi-to-agra.php: point search engines to that page so the two don't compete
+$page_canonical = 'https://innovacrystarent.com/delhi-to-agra.php';
 include 'header.php';
 require_once __DIR__ . '/pricing_config.php';
 

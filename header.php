@@ -68,6 +68,12 @@ if (strpos($current_page, 'delhi-to-') === 0) {
     $seo_desc = "Book Innova Crysta on Rent in Delhi for local and outstation trips. Luxury Toyota Crysta with driver for family tours, weddings, corporate travel, airport transfers and Yatra. Call 7290885949.";
     $seo_keywords = "$pkg_str tour package Delhi, Innova Crysta $pkg_str tour, hire Innova for $pkg_str, $pkg_str trip from Delhi";
 }
+// Pages that set their own head tags (the NCR route pages, ncr-route.php) override the defaults above
+if (!empty($page_seo)) {
+    $seo_title = htmlspecialchars($page_seo['title']);
+    $seo_desc = htmlspecialchars($page_seo['description']);
+    $seo_keywords = htmlspecialchars($page_seo['keywords']);
+}
 // -------------------------
 
 // --- SITE THEME ---
@@ -190,6 +196,11 @@ ob_start('icr_theme_filter');
     <title><?php echo $seo_title; ?></title>
     <meta name="description" content="<?php echo $seo_desc; ?>">
     <meta name="keywords" content="<?php echo $seo_keywords; ?>">
+<?php if (!empty($page_canonical)): ?>    <link rel="canonical" href="<?php echo htmlspecialchars($page_canonical); ?>">
+<?php endif; ?>
+<?php if (!empty($page_robots)): ?>    <meta name="robots" content="<?php echo htmlspecialchars($page_robots); ?>">
+<?php endif; ?>
+<?php if (!empty($page_head_extra)) echo $page_head_extra; ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>

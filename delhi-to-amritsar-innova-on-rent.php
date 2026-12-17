@@ -3,6 +3,8 @@
 // DELHI-TO-AMRITSAR-INNOVA-ON-RENT.PHP
 // FIXED: Description text horizontal on desktop
 // ============================================
+// Same route as delhi-to-amritsar.php: point search engines to that page so the two don't compete
+$page_canonical = 'https://innovacrystarent.com/delhi-to-amritsar.php';
 include 'header.php';
 require_once __DIR__ . '/pricing_config.php';
 
