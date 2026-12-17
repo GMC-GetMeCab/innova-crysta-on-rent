@@ -61,6 +61,804 @@ $blogs = [
         '
     ],
     [
+        'id' => 112,
+        'slug' => 'winter-heritage-staycations-near-delhi-by-innova-crysta',
+        'guide' => true,
+        'facts' => ['Distance' => '120 to 260 km', 'Trip length' => '2 days', 'Best time' => 'November to February'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Heritage & Culture',
+        'route_title' => 'Winter Heritage Staycations Near Delhi by Innova Crysta: Forts, Havelis and Bird Parks',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/winter-heritage-staycations-near-delhi.jpg',
+        'distance' => '120 to 260 km',
+        'duration' => '2 days',
+        'highway' => '',
+        'best_time' => 'November to February',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Six winter getaways near Delhi with forts, havelis and bird parks, all within 4 to 5 hours by Innova Crysta. Plans, best months and 2-day fares for families.',
+        'highlights' => [
+            'Sunny winter days are ideal for forts',
+            'Bharatpur birds peak in winter',
+            'Most places within 4 to 5 hours',
+            '2-day trips from ₹11,600'
+        ],
+        'content' => '<p class="lead">Not every winter break needs snow. When the hills are freezing, the forts and havelis of Rajasthan and Haryana are at their best: warm sunny afternoons, cool evenings and bonfires. All six places below are within a short drive of Delhi, so a family can leave after breakfast and be at the hotel by lunch.</p>
+
+<h3>The six getaways</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Place</th><th>One-way km</th><th>What to see</th></tr></thead>
+<tbody>
+<tr><td>Neemrana</td><td>120</td><td>15th century fort palace, zipline</td></tr>
+<tr><td>Alwar and Sariska</td><td>165</td><td>Bala Qila, Siliserh Lake, tiger reserve</td></tr>
+<tr><td>Bharatpur</td><td>185</td><td>Keoladeo bird sanctuary, Lohagarh Fort</td></tr>
+<tr><td>Deeg</td><td>190</td><td>Water palaces and fountains</td></tr>
+<tr><td>Mandawa</td><td>260</td><td>Painted havelis of Shekhawati</td></tr>
+<tr><td>Fatehpur Sikri and Agra</td><td>230</td><td>Mughal city, Taj Mahal</td></tr>
+</tbody>
+</table></div>
+
+<h3>Approximate fares, 7 seater Innova Crysta</h3>
+
+<p>Our 7 seater Crysta is ₹5,800 per day with 250 km included, and ₹18 per extra km. Fuel, toll and driver are included, GST is extra.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Trip</th><th>Total km</th><th>Fare</th></tr></thead>
+<tbody>
+<tr><td>Neemrana, 2 days</td><td>260</td><td>₹11,600</td></tr>
+<tr><td>Alwar and Sariska, 2 days</td><td>400</td><td>₹11,600</td></tr>
+<tr><td>Bharatpur, 2 days</td><td>420</td><td>₹11,600</td></tr>
+<tr><td>Mandawa, 2 days</td><td>560</td><td>₹12,680</td></tr>
+</tbody>
+</table></div>
+
+<h3>Why winter is the right season</h3>
+
+<ul>
+  <li><strong>Birds:</strong> thousands of migratory birds reach Bharatpur from November to February.</li>
+  <li><strong>Walking:</strong> forts involve climbing. Winter afternoons make it pleasant even for elders.</li>
+  <li><strong>Stays:</strong> many heritage hotels run winter bonfire evenings and folk music.</li>
+</ul>
+
+<h3>Tips for families</h3>
+
+<ul>
+  <li>Leave Delhi by 8 AM to avoid fog on the highway and city traffic.</li>
+  <li>At Bharatpur, hire a cycle rickshaw with a trained guide inside the park.</li>
+  <li>Carry light woollens for mornings and heavy ones for the nights.</li>
+  <li>Book heritage hotels early for Christmas and New Year weeks.</li>
+</ul>
+
+<p>Route details: <a href="delhi-to-neemrana.php">Delhi to Neemrana</a>, <a href="delhi-to-alwar.php">Delhi to Alwar</a>, <a href="delhi-to-bharatpur.php">Delhi to Bharatpur</a>, <a href="delhi-to-mandawa.php">Delhi to Mandawa</a>. For hill trips, read <a href="blog.php?slug=best-winter-tours-from-delhi-by-innova-crysta">best winter tours from Delhi</a>.</p>
+<p class="photo-credit"><small>Cover photo: Giles Laurent, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 113,
+        'slug' => 'rishikesh-mussoorie-winter-weekend-innova-crysta-3-days',
+        'guide' => true,
+        'facts' => ['Total distance' => 'About 650 km', 'Trip length' => '3 days', 'Best time' => 'October to March'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Mountains & Hills',
+        'route_title' => 'Rishikesh and Mussoorie in 3 Days by Innova Crysta: A Winter Weekend Plan',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/rishikesh-mussoorie-winter-3-days.jpg',
+        'distance' => 'About 650 km',
+        'duration' => '3 days',
+        'highway' => '',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A 3-day winter plan from Delhi: Ganga aarti in Rishikesh, then Mussoorie\'s views and Mall Road. Day plan, total distance, fare and winter tips for families.',
+        'highlights' => [
+            'Ganga aarti and Mussoorie in one trip',
+            'Under 650 km for 3 days',
+            'Fare about ₹17,400 for 7 seater',
+            'Snow chance at Dhanaulti'
+        ],
+        'content' => '<p class="lead">This plan gives you two very different moods in one long weekend: the river, temples and cafes of Rishikesh, then the cold air and long views of Mussoorie. The two are only 75 km apart, so you spend more time there and less time on the road.</p>
+
+<h3>Day plan</h3>
+
+<ol>
+  <li><strong>Day 1:</strong> Delhi to Rishikesh (about 240 km, 6 hours). Afternoon at Ram Jhula and Laxman Jhula, evening Ganga aarti at Parmarth Niketan or Triveni Ghat.</li>
+  <li><strong>Day 2:</strong> Morning at the Beatles Ashram or a short walk by the river. Drive to Mussoorie (75 km) via Dehradun. Evening on Mall Road.</li>
+  <li><strong>Day 3:</strong> Sunrise at Lal Tibba or Gun Hill, then Kempty Falls or Dhanaulti. Leave by 1 PM for Delhi (290 km).</li>
+</ol>
+
+<h3>Fare</h3>
+
+<p>The trip is about 650 km including local driving. Three days include 750 km.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>Per day</th><th>3 days</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>₹5,800</td><td>₹17,400</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>₹6,000</td><td>₹18,000</td></tr>
+<tr><td>Innova HyCross</td><td>₹6,500</td><td>₹19,500</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included. GST is extra.</p>
+
+<h3>Winter tips</h3>
+
+<ul>
+  <li><strong>Fog:</strong> leave Delhi by 6 AM or after 9 AM on foggy days. Read our <a href="blog.php?slug=winter-fog-driving-safety-tips-delhi">fog driving guide</a>.</li>
+  <li><strong>Snow:</strong> Dhanaulti and Surkanda Devi can get snow in January and February. Roads may close for a few hours.</li>
+  <li><strong>Mussoorie parking:</strong> Mall Road is closed to cars at busy hours. Choose a hotel with parking.</li>
+  <li><strong>Rafting:</strong> usually closed in peak winter. Check before you go.</li>
+</ul>
+
+<h3>Kumbh 2027 note</h3>
+
+<p>Haridwar hosts the Kumbh Mela from January to April 2027, and traffic near Haridwar and Rishikesh can be heavy on bathing days. Plan around the main snan dates, see <a href="blog.php?slug=haridwar-kumbh-mela-2027-by-innova-crysta">Haridwar Kumbh 2027</a>.</p>
+
+<p>Book the route: <a href="delhi-to-rishikesh.php">Delhi to Rishikesh</a> or <a href="delhi-to-mussoorie.php">Delhi to Mussoorie</a>.</p>
+<p class="photo-credit"><small>Cover photo: आशीष_भटनागर, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Ganga_ghats%2C_Laxman_jhula%2C_Rishikesh_2.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 114,
+        'slug' => 'char-dham-yatra-2027-planning-by-innova-crysta',
+        'guide' => true,
+        'facts' => ['Season' => 'About May to November', 'Trip length' => '10 to 11 days', 'Plan from' => 'January'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Spiritual & Pilgrimage',
+        'route_title' => 'Char Dham Yatra 2027 by Innova Crysta: Start Planning in Winter',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/char-dham-yatra-2027-planning.jpg',
+        'distance' => 'About May to November',
+        'duration' => '10 to 11 days',
+        'highway' => '',
+        'best_time' => 'January',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Planning Char Dham Yatra 2027 from Delhi? When the temples open, registration, a 10-day route, hotel booking, health tips and Innova Crysta fare for families.',
+        'highlights' => [
+            'Temples open around late April or May',
+            'Registration is required',
+            'Hotels near Kedarnath fill early',
+            '10 days by Innova from about ₹58,000'
+        ],
+        'content' => '<p class="lead">The Char Dham temples of Yamunotri, Gangotri, Kedarnath and Badrinath close in winter and open again around late April or May. The opening dates are announced in winter, and the best hotels and helicopter slots go fast. If your family wants to go in 2027, now is the time to plan.</p>
+
+<h3>When do the temples open?</h3>
+
+<p>Opening dates are fixed by the temple committees each year, usually announced around Basant Panchami and Maha Shivratri. Most years the yatra starts in late April or early May. The busiest weeks are May and June. September and October are calmer, with clearer views.</p>
+
+<h3>Registration</h3>
+
+<p>Every pilgrim must register with Uttarakhand Tourism before the yatra, online or at counters in Haridwar and Rishikesh. Keep the registration on your phone and printed.</p>
+
+<h3>A 10-day route</h3>
+
+<ol>
+  <li>Delhi to Barkot</li>
+  <li>Yamunotri darshan, back to Barkot</li>
+  <li>Barkot to Uttarkashi</li>
+  <li>Gangotri darshan, back to Uttarkashi</li>
+  <li>Uttarkashi to Guptkashi or Sitapur</li>
+  <li>Kedarnath trek or helicopter</li>
+  <li>Kedarnath darshan, back to Guptkashi</li>
+  <li>Guptkashi to Badrinath</li>
+  <li>Badrinath and Mana, then to Rudraprayag or Srinagar</li>
+  <li>Drive back to Delhi via Rishikesh (two days for elders)</li>
+</ol>
+
+<h3>Fare</h3>
+
+<p>A Char Dham loop is about 2,000 to 2,300 km. Ten days include 2,500 km.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>10 days</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>₹58,000</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>₹60,000</td></tr>
+<tr><td>Innova HyCross</td><td>₹65,000</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included. GST is extra. See our <a href="char-dham-innova-package.php">Char Dham package</a>.</p>
+
+<h3>Health and safety</h3>
+
+<ul>
+  <li>Elders and people with heart or lung problems should get a medical check-up first.</li>
+  <li>Kedarnath is a 16 to 18 km trek. Ponies, palkis and helicopters are available. Book helicopters only on the official site.</li>
+  <li>Carry rain gear even in May. Weather changes fast.</li>
+  <li>Our drivers do not drive hill roads at night.</li>
+</ul>
+
+<p>Individual routes: <a href="delhi-to-kedarnath.php">Delhi to Kedarnath</a> and <a href="delhi-to-badrinath.php">Delhi to Badrinath</a>.</p>
+<p class="photo-credit"><small>Cover photo: Shivam Kumar 766, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 115,
+        'slug' => 'dharamshala-bir-palampur-tour-innova-crysta-5-days',
+        'guide' => true,
+        'facts' => ['Total distance' => 'About 1,150 km', 'Trip length' => '5 days', 'Best time' => 'March to June, September to December'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Mountains & Hills',
+        'route_title' => 'Dharamshala, Bir and Palampur in 5 Days by Innova Crysta',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/dharamshala-bir-palampur-5-days.jpg',
+        'distance' => 'About 1,150 km',
+        'duration' => '5 days',
+        'highway' => '',
+        'best_time' => 'March to June, September to December',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A 5-day Kangra valley trip from Delhi: McLeodganj, Bir Billing paragliding, Palampur tea gardens and Baijnath. Day plan, fare and best season.',
+        'highlights' => [
+            'Tibetan culture in McLeodganj',
+            'Paragliding at Bir',
+            'Tea gardens of Palampur',
+            '5 days from ₹29,000'
+        ],
+        'content' => '<p class="lead">The Kangra valley has everything a family wants from a hill trip without the crowds of Shimla and Manali: the Dalai Lama\'s temple in McLeodganj, the paragliding hills of Bir, green tea gardens in Palampur and the snow wall of the Dhauladhar range behind them all.</p>
+
+<h3>Day plan</h3>
+
+<ol>
+  <li><strong>Day 1:</strong> Delhi to Dharamshala (about 480 km). An early start is a must.</li>
+  <li><strong>Day 2:</strong> McLeodganj: Dalai Lama Temple, Bhagsu Nag waterfall, Tibetan market. Evening at the cricket stadium.</li>
+  <li><strong>Day 3:</strong> Norbulingka Institute, then Palampur (35 km). Tea garden walk and Saurabh Van Vihar.</li>
+  <li><strong>Day 4:</strong> Bir (30 km). Paragliding from Billing if weather allows, monasteries in Bir colony. Baijnath temple on the way back.</li>
+  <li><strong>Day 5:</strong> Drive back to Delhi.</li>
+</ol>
+
+<h3>Fare</h3>
+
+<p>The trip is about 1,150 km including local driving. Five days include 1,250 km.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>5 days</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>₹29,000</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>₹30,000</td></tr>
+<tr><td>Innova HyCross</td><td>₹32,500</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included. GST is extra.</p>
+
+<h3>Paragliding at Bir</h3>
+
+<ul>
+  <li>Flights depend on wind and weather. Keep a spare morning.</li>
+  <li>Choose a registered operator. Ask about the pilot\'s experience and insurance.</li>
+  <li>The best months are October to November and March to May.</li>
+</ul>
+
+<h3>Winter note</h3>
+
+<p>In December and January, the Dhauladhar peaks are covered in snow and days are clear. McLeodganj is cold but not usually snowed in. Paragliding can be limited on cloudy days.</p>
+
+<h3>Tips</h3>
+
+<ul>
+  <li>McLeodganj\'s main square is crowded. Choose a hotel with parking.</li>
+  <li>Keep motion sickness tablets for the last 50 km to Dharamshala.</li>
+  <li>Tea gardens are best in the morning light.</li>
+</ul>
+
+<p>Book the route: <a href="delhi-to-dharamshala.php">Delhi to Dharamshala</a>, <a href="delhi-to-palampur.php">Delhi to Palampur</a>, <a href="delhi-to-bir-biling.php">Delhi to Bir Billing</a>. See also our <a href="himachal-innova-package.php">Himachal package</a>.</p>
+<p class="photo-credit"><small>Cover photo: Derek Blackadder, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Panoramic_view_of_McLeod_Ganj_during_winters%2C_2005.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 116,
+        'slug' => 'nainital-kainchi-dham-mukteshwar-tour-innova-crysta-4-days',
+        'guide' => true,
+        'facts' => ['Total distance' => 'About 800 km', 'Trip length' => '4 days', 'Best time' => 'All year, clearest in winter'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Mountains & Hills',
+        'route_title' => 'Nainital, Kainchi Dham and Mukteshwar in 4 Days by Innova Crysta',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/nainital-kainchi-mukteshwar-4-days.jpg',
+        'distance' => 'About 800 km',
+        'duration' => '4 days',
+        'highway' => '',
+        'best_time' => 'All year, clearest in winter',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A 4-day Kumaon plan from Delhi: Naini Lake, Kainchi Dham darshan, Mukteshwar\'s Himalayan views and Bhimtal. Day plan, distance, fare and winter tips.',
+        'highlights' => [
+            'Kainchi Dham darshan on the way',
+            'Lakes of Nainital and Bhimtal',
+            'Snow peaks from Mukteshwar',
+            '4 days from ₹23,200'
+        ],
+        'content' => '<p class="lead">Kainchi Dham, the ashram of Neem Karoli Baba, has become one of the most visited places in Kumaon. It sits only 17 km from Nainital, so it fits easily into a family trip with the lakes of Nainital and the big mountain views of Mukteshwar.</p>
+
+<h3>Day plan</h3>
+
+<ol>
+  <li><strong>Day 1:</strong> Delhi to Nainital (about 320 km). Evening on Mall Road and the lake.</li>
+  <li><strong>Day 2:</strong> Morning boat ride on Naini Lake, Snow View point by ropeway. Afternoon in Bhimtal and Naukuchiatal.</li>
+  <li><strong>Day 3:</strong> Early darshan at Kainchi Dham, then Mukteshwar (about 50 km). Chauli ki Jali and the Mukteshwar Mahadev temple at sunset.</li>
+  <li><strong>Day 4:</strong> Sunrise over the Himalaya from Mukteshwar, then drive to Delhi (340 km).</li>
+</ol>
+
+<h3>Fare</h3>
+
+<p>About 800 km including local driving. Four days include 1,000 km.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>4 days</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>₹23,200</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>₹24,000</td></tr>
+<tr><td>Innova HyCross</td><td>₹26,000</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included. GST is extra.</p>
+
+<h3>Kainchi Dham tips</h3>
+
+<ul>
+  <li>Reach early in the morning. Queues grow after 9 AM.</li>
+  <li>The ashram is busiest around the foundation day on 15 June.</li>
+  <li>Phones and photography may be restricted inside. Follow the ashram\'s rules.</li>
+  <li>Parking is along the road. The driver drops you near the gate.</li>
+</ul>
+
+<h3>Winter tips</h3>
+
+<ul>
+  <li>Mukteshwar and the road to it can get snow in January and February.</li>
+  <li>Nainital\'s lake area is cold and windy after sunset.</li>
+  <li>Winter has the clearest views of Nanda Devi and Trishul from Mukteshwar.</li>
+</ul>
+
+<p>Book: <a href="delhi-to-nainital.php">Delhi to Nainital</a>, <a href="delhi-to-mukteshwar.php">Delhi to Mukteshwar</a>. More hill plans in our <a href="uttarakhand-innova-package.php">Uttarakhand package</a>.</p>
+<p class="photo-credit"><small>Cover photo: Praveen Singh Bisht, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Naini_Lake%2C_Nainital%2C_Uttarakhand%2C_India.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 117,
+        'slug' => 'delhi-sightseeing-2-days-innova-crysta-for-visiting-family',
+        'guide' => true,
+        'facts' => ['Area' => 'Delhi city', 'Trip length' => '2 days', 'Best time' => 'October to March'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Heritage & Culture',
+        'route_title' => 'Delhi in 2 Days by Innova Crysta: A Sightseeing Plan for Visiting Family',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-sightseeing-2-days.jpg',
+        'distance' => 'Delhi city',
+        'duration' => '2 days',
+        'highway' => '',
+        'best_time' => 'October to March',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Parents, in-laws or NRI relatives visiting Delhi? A relaxed 2-day sightseeing plan by Innova Crysta with driver: Old Delhi, New Delhi, temples, museums and markets.',
+        'highlights' => [
+            'Old Delhi and New Delhi on separate days',
+            'Avoid Monday closures',
+            'Comfortable for elders',
+            'Local packages by hours and km'
+        ],
+        'content' => '<p class="lead">When family visits Delhi, one long day of rushing through ten places tires everyone. Two calmer days, with a car and driver waiting at each stop, are better, especially with elders or children.</p>
+
+<h3>Day 1: Old Delhi and Central Delhi</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Time</th><th>Place</th></tr></thead>
+<tbody>
+<tr><td>9:00 AM</td><td>Red Fort (closed on Mondays)</td></tr>
+<tr><td>10:30 AM</td><td>Jama Masjid and a short walk in Chandni Chowk</td></tr>
+<tr><td>12:30 PM</td><td>Lunch</td></tr>
+<tr><td>2:00 PM</td><td>Gurudwara Bangla Sahib</td></tr>
+<tr><td>3:00 PM</td><td>India Gate, Kartavya Path, drive past Rashtrapati Bhavan</td></tr>
+<tr><td>4:30 PM</td><td>National War Memorial</td></tr>
+<tr><td>Evening</td><td>Connaught Place</td></tr>
+</tbody>
+</table></div>
+
+<h3>Day 2: South Delhi</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Time</th><th>Place</th></tr></thead>
+<tbody>
+<tr><td>9:30 AM</td><td>Humayun\'s Tomb</td></tr>
+<tr><td>11:00 AM</td><td>Lotus Temple (closed on Mondays)</td></tr>
+<tr><td>12:30 PM</td><td>Lunch</td></tr>
+<tr><td>2:00 PM</td><td>Qutub Minar and Mehrauli</td></tr>
+<tr><td>4:00 PM</td><td>Dilli Haat or Hauz Khas</td></tr>
+<tr><td>Evening</td><td>Akshardham light and water show (usually closed on Mondays)</td></tr>
+</tbody>
+</table></div>
+
+<h3>How local hire is priced</h3>
+
+<p>Local Delhi use is booked as a package of hours and kilometres. Fuel and driver are included, and parking is paid as actuals. Read our <a href="blog.php?slug=hourly-daily-weekly-cab-rental-delhi-guide">hourly, daily and weekly rental guide</a> and ask for a quote with your pick-up point.</p>
+
+<h3>Tips for elders</h3>
+
+<ul>
+  <li>Red Fort, Qutub Minar and Humayun\'s Tomb involve walking on uneven paths. Ask for wheelchairs at the ticket counter.</li>
+  <li>Chandni Chowk lanes are crowded. Use a cycle rickshaw for the inner lanes.</li>
+  <li>Plan rest after lunch.</li>
+  <li>Book monument tickets online to skip queues.</li>
+</ul>
+
+<h3>Add a day trip</h3>
+
+<p>Many families add a third day to <a href="delhi-to-agra.php">Agra</a> or <a href="blog.php?slug=delhi-to-vrindavan-road-trip-guide">Mathura and Vrindavan</a>. For airport pickups, read <a href="blog.php?slug=delhi-airport-cab-innova-crysta-early-morning-flight">early morning airport cabs</a>.</p>
+<p class="photo-credit"><small>Cover photo: A.Savin, FAL, via <a href="https://commons.wikimedia.org/wiki/File:Red_Fort_in_Delhi_03-2016_img3.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 118,
+        'slug' => 'delhi-evening-drive-winter-lights-and-markets-by-car',
+        'guide' => true,
+        'facts' => ['Area' => 'Central and South Delhi', 'Duration' => '4 to 5 hours', 'Best time' => 'November to February'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Heritage & Culture',
+        'route_title' => 'Delhi After Dark: An Evening Drive Through Winter Lights, Monuments and Markets',
+        'category' => 'Heritage & Culture',
+        'category_slug' => 'heritage',
+        'image' => 'images/blogs/delhi-evening-drive-winter.jpg',
+        'distance' => 'Central and South Delhi',
+        'duration' => '4 to 5 hours',
+        'highway' => '',
+        'best_time' => 'November to February',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'An evening tour of Delhi by car in winter: India Gate lit up, Kartavya Path, Akshardham show, Connaught Place, Sunder Nursery and food stops. Timings and tips.',
+        'highlights' => [
+            'Monuments look best lit up',
+            'Akshardham evening show',
+            'Food stops in CP and Pandara Road',
+            'Ideal for visitors with only an evening free'
+        ],
+        'content' => '<p class="lead">Winter evenings in Delhi are cool and the big monuments are lit up after sunset. If you have only an evening free, maybe after a wedding function or a work meeting, a four to five hour drive with a few stops shows a side of Delhi that most day tours miss.</p>
+
+<h3>A sample evening route</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Time</th><th>Stop</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>5:00 PM</td><td>Pick-up</td><td>From hotel or home</td></tr>
+<tr><td>5:30 PM</td><td>Humayun\'s Tomb at sunset</td><td>Ticket closes before dark, check timings</td></tr>
+<tr><td>6:30 PM</td><td>India Gate and Kartavya Path</td><td>Lit up, ice cream carts</td></tr>
+<tr><td>7:15 PM</td><td>National War Memorial</td><td>Calm and moving at night</td></tr>
+<tr><td>8:00 PM</td><td>Connaught Place</td><td>Dinner and a walk around the circle</td></tr>
+<tr><td>9:30 PM</td><td>Drop</td><td>Or a late drive past Rashtrapati Bhavan</td></tr>
+</tbody>
+</table></div>
+
+<h3>Swap-ins</h3>
+
+<ul>
+  <li><strong>Akshardham:</strong> the water and light show runs in the evening. Phones are not allowed inside. Usually closed on Mondays.</li>
+  <li><strong>Sunder Nursery:</strong> a large garden next to Humayun\'s Tomb, good for families before sunset.</li>
+  <li><strong>Food stops:</strong> Pandara Road, Bengali Market or a dhaba in Murthal for a longer drive.</li>
+</ul>
+
+<h3>Things to know</h3>
+
+<ul>
+  <li>Security is strict at India Gate and Kartavya Path. Parking is at fixed spots.</li>
+  <li>Smog can be heavy in November and December. Carry masks for children and elders.</li>
+  <li>Winter nights are cold. Carry a shawl or jacket.</li>
+</ul>
+
+<h3>Booking</h3>
+
+<p>An evening tour is a short local booking of a few hours. Night charges may apply after late hours, so share your drop time when booking. See our <a href="blog.php?slug=hourly-daily-weekly-cab-rental-delhi-guide">hourly rental guide</a> and <a href="blog.php?slug=delhi-sightseeing-2-days-innova-crysta-for-visiting-family">2-day Delhi plan</a>.</p>
+<p class="photo-credit"><small>Cover photo: Apurv013, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Raisina_Hills%2C_Which_Houses_India%27s_President.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 119,
+        'slug' => 'innova-crysta-for-wedding-family-and-doli-car-delhi',
+        'guide' => true,
+        'facts' => ['Use' => 'Weddings in Delhi NCR', 'Book' => '3 to 4 weeks ahead', 'Peak' => 'November to February'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Innova Crysta for Weddings in Delhi: Family Cars, Doli Car and VIP Guests',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/innova-crysta-wedding-family-cars.jpg',
+        'distance' => 'Weddings in Delhi NCR',
+        'duration' => '3 to 4 weeks ahead',
+        'highway' => '',
+        'best_time' => 'November to February',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Booking Innova Crysta cars for a Delhi wedding: how many cars, decorating the doli car, VIP guest pickups, timings, night charges and a wedding day checklist.',
+        'highlights' => [
+            'Doli car with simple decoration',
+            'Separate cars for elders and VIPs',
+            'Share the full timeline when booking',
+            'Night drives need extra planning'
+        ],
+        'content' => '<p class="lead">In a wedding, a few cars carry the people who matter most: the bride and groom, parents, grandparents and VIP guests. An Innova Crysta is the most popular choice because it is roomy, comfortable on long nights and looks smart at the venue.</p>
+
+<h3>How many cars?</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Use</th><th>Cars</th></tr></thead>
+<tbody>
+<tr><td>Doli car for the couple</td><td>1</td></tr>
+<tr><td>Parents and grandparents</td><td>1 or 2</td></tr>
+<tr><td>VIP guests and senior relatives</td><td>1 or 2</td></tr>
+<tr><td>Running errands (jewellery, sweets, last-minute shopping)</td><td>1</td></tr>
+</tbody>
+</table></div>
+
+<p>For larger groups of relatives, pair the cars with a tempo traveller.</p>
+
+<h3>The doli car</h3>
+
+<ul>
+  <li>Simple flower decoration on the bonnet and sides is common. Tell us in advance.</li>
+  <li>Decoration must not block the driver\'s view or damage the paint.</li>
+  <li>Keep water, tissues and a small cushion inside for the bride.</li>
+  <li>Fix the time of vidaai and the drive to the groom\'s house before the day.</li>
+</ul>
+
+<h3>VIP and elder pickups</h3>
+
+<ul>
+  <li>Pick up elders last and drop them first.</li>
+  <li>Keep one car on standby at the venue for anyone who wants to leave early.</li>
+  <li>For relatives landing at the airport, book <a href="blog.php?slug=delhi-airport-cab-innova-crysta-early-morning-flight">airport pickups</a> with flight details.</li>
+</ul>
+
+<h3>Timings and charges</h3>
+
+<p>Wedding bookings are usually daily or by hours. Long waiting at the venue and drives late at night can add hours or night charges. Share the full timeline (pickups, baraat, pheras, vidaai) when booking so the quote is correct.</p>
+
+<h3>Wedding day checklist</h3>
+
+<ol>
+  <li>Each driver gets the venue location pin and a family contact.</li>
+  <li>One person in the family manages all cars on WhatsApp.</li>
+  <li>Check venue parking for all cars.</li>
+  <li>Keep a printed list of who goes in which car.</li>
+  <li>Plan the after-pheras drop for elders before midnight if possible.</li>
+</ol>
+
+<p>Going to a wedding in another city? Read <a href="blog.php?slug=attending-wedding-in-another-city-by-innova-crysta">attending a wedding out of town by Innova Crysta</a>. See also our <a href="fleet.php">fleet</a>.</p>
+<p class="photo-credit"><small>Cover photo: Kiran Gopi, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Kalyanana_Irippidam.JPG" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 120,
+        'slug' => 'attending-wedding-in-another-city-by-innova-crysta',
+        'guide' => true,
+        'facts' => ['Good for' => 'Families of 4 to 7', 'Distance' => '250 to 550 km', 'Peak' => 'November to February'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Going to a Wedding in Another City: Innova Crysta vs Train vs Flight',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/wedding-in-another-city-by-car.jpg',
+        'distance' => 'Families of 4 to 7',
+        'duration' => '250 to 550 km',
+        'highway' => '',
+        'best_time' => 'November to February',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Attending a family wedding in Jaipur, Lucknow, Chandigarh or Dehradun? Compare car, train and flight for a family of 5 or 6, with Innova Crysta fares and tips.',
+        'highlights' => [
+            'Door to door with wedding luggage',
+            'Cheaper than 6 flight tickets',
+            'No fog-delayed trains',
+            'Car available for local runs at the venue'
+        ],
+        'content' => '<p class="lead">Wedding season means trips to other cities: a cousin\'s wedding in Jaipur, a friend\'s in Lucknow, family in Chandigarh. With lehengas, sherwanis, gifts and suitcases, getting there is a job by itself. For a family of five or six, a car is often the easiest and not the most expensive.</p>
+
+<h3>Compare the options</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th></th><th>Innova Crysta</th><th>Train</th><th>Flight</th></tr></thead>
+<tbody>
+<tr><td>Door to door</td><td>Yes</td><td>No</td><td>No</td></tr>
+<tr><td>Wedding luggage</td><td>Easy</td><td>Hard</td><td>Bag limits</td></tr>
+<tr><td>Winter fog</td><td>Can wait it out</td><td>Often delayed</td><td>Can be delayed</td></tr>
+<tr><td>Local runs at the venue</td><td>Car stays with you</td><td>Need cabs</td><td>Need cabs</td></tr>
+<tr><td>Cost for 6 people</td><td>One fare</td><td>6 tickets</td><td>6 tickets</td></tr>
+</tbody>
+</table></div>
+
+<h3>Approximate Innova fares, 7 seater</h3>
+
+<p>₹5,800 per day with 250 km included, ₹18 per extra km. Fuel, toll and driver included, GST extra.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Wedding city</th><th>One-way km</th><th>Trip</th><th>Fare</th></tr></thead>
+<tbody>
+<tr><td>Jaipur</td><td>280</td><td>2 days</td><td>₹12,680</td></tr>
+<tr><td>Chandigarh</td><td>260</td><td>2 days</td><td>₹12,320</td></tr>
+<tr><td>Dehradun</td><td>250</td><td>2 days</td><td>₹11,600</td></tr>
+<tr><td>Agra</td><td>230</td><td>2 days</td><td>₹11,600</td></tr>
+<tr><td>Lucknow</td><td>550</td><td>3 days</td><td>₹23,700</td></tr>
+</tbody>
+</table></div>
+
+<p>If the car stays for local runs during the functions, add those kilometres.</p>
+
+<h3>Tips for wedding trips</h3>
+
+<ul>
+  <li>Pack outfits in garment bags and lay them flat on top of the luggage.</li>
+  <li>Keep jewellery and cash with you, never in the boot.</li>
+  <li>Leave after the morning fog clears in December and January. Read our <a href="blog.php?slug=winter-fog-driving-safety-tips-delhi">fog driving guide</a>.</li>
+  <li>Ask the hosts for parking at the venue and the hotel.</li>
+  <li>Plan your return for the morning after the last function, not the same night.</li>
+</ul>
+
+<h3>When a train or flight is better</h3>
+
+<p>For one or two people, or for long distances like Mumbai or Kolkata, a train or flight is usually cheaper and quicker. For a family of five or more within 550 km, the car usually wins.</p>
+
+<p>Route pages: <a href="delhi-to-jaipur.php">Delhi to Jaipur</a>, <a href="delhi-to-chandigarh.php">Delhi to Chandigarh</a>, <a href="delhi-to-lucknow.php">Delhi to Lucknow</a>. For weddings in Delhi, see <a href="blog.php?slug=innova-crysta-for-wedding-family-and-doli-car-delhi">wedding family cars</a>.</p>
+<p class="photo-credit"><small>Cover photo: Chainwit., CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 121,
+        'slug' => 'corporate-car-rental-delhi-innova-crysta-guide',
+        'guide' => true,
+        'facts' => ['Area' => 'Delhi NCR', 'Plans' => 'Daily, weekly, by trip', 'Invoice' => 'GST invoice available'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Corporate Car Rental in Delhi: Innova Crysta for Offices, Clients and Events',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/corporate-car-rental-delhi.jpg',
+        'distance' => 'Delhi NCR',
+        'duration' => 'Daily, weekly, by trip',
+        'highway' => '',
+        'best_time' => 'GST invoice available',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A guide for office admins and travel desks: renting Innova Crysta in Delhi NCR for client visits, airport transfers, events and weekly use, with GST invoices and booking tips.',
+        'highlights' => [
+            'Same car and driver for the whole week',
+            'GST invoice with company GSTIN',
+            'Clean, well-kept cars for clients',
+            '24/7 contact for travel desks'
+        ],
+        'content' => '<p class="lead">Offices in Delhi, Gurgaon and Noida need reliable cars for visiting clients, senior management, airport runs and events. App cabs are fine for one trip, but for a week-long client visit or a conference, a booked Innova Crysta with the same driver every day is calmer and looks more professional.</p>
+
+<h3>Common corporate uses</h3>
+
+<ul>
+  <li>Airport pickups and drops for visiting clients</li>
+  <li>Daily use for a visiting team for a week</li>
+  <li>Plant or site visits to Manesar, Neemrana, Greater Noida or Sonipat</li>
+  <li>Conference and event shuttles</li>
+  <li>Offsites and outstation meetings in Jaipur, Chandigarh or Dehradun</li>
+</ul>
+
+<h3>Pricing</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Plan</th><th>How it is charged</th></tr></thead>
+<tbody>
+<tr><td>Local, by hours</td><td>Package of hours and kilometres in Delhi NCR</td></tr>
+<tr><td>Daily outstation</td><td>₹5,800 per day, 250 km included, ₹18 per extra km (7 seater)</td></tr>
+<tr><td>Weekly</td><td>7 days and 1,750 km, ₹40,600 for a 7 seater</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included, GST is extra. Read the <a href="blog.php?slug=hourly-daily-weekly-cab-rental-delhi-guide">hourly, daily and weekly guide</a> and <a href="blog.php?slug=how-outstation-cab-fare-is-calculated">how outstation fares are calculated</a>.</p>
+
+<h3>What travel desks should ask</h3>
+
+<ol>
+  <li>A GST invoice with the company name and GSTIN.</li>
+  <li>The car\'s model and year.</li>
+  <li>Driver name and phone number the evening before.</li>
+  <li>Extra hour and extra km rates in writing.</li>
+  <li>A single contact for changes, available 24/7.</li>
+</ol>
+
+<h3>Tips for client visits</h3>
+
+<ul>
+  <li>Share the guest\'s name for a name sign at the airport.</li>
+  <li>Keep water bottles and a phone charger in the car.</li>
+  <li>Brief the driver on the day\'s meetings and buffer time.</li>
+  <li>For early flights, book the car the night before. See <a href="blog.php?slug=delhi-airport-cab-innova-crysta-early-morning-flight">early morning airport cabs</a>.</li>
+</ul>
+
+<h3>Crysta or HyCross?</h3>
+
+<p>For senior management, many companies prefer the newer, quieter HyCross. For teams of six or seven, the 7 or 8 seater Crysta is roomier. Compare in <a href="blog.php?slug=innova-crysta-vs-hycross-7-seater-vs-8-seater">Crysta vs HyCross</a>.</p>
+<p class="photo-credit"><small>Cover photo: Pithwilds, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Gurgaon_CyberHub.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
+        'id' => 122,
+        'slug' => 'delhi-airport-pickup-for-foreign-guests-and-clients',
+        'guide' => true,
+        'facts' => ['Airport' => 'IGI, Terminals 1, 2 and 3', 'Best car' => 'Innova Crysta or HyCross', 'Season tip' => 'Fog delays in Dec and Jan'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Picking Up Foreign Guests and Clients at Delhi Airport: A Host\'s Checklist',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/delhi-airport-pickup-foreign-guests.jpg',
+        'distance' => 'IGI, Terminals 1, 2 and 3',
+        'duration' => 'Innova Crysta or HyCross',
+        'highway' => '',
+        'best_time' => 'Fog delays in Dec and Jan',
+        'read_time' => '5 min read',
+        'date' => 'December 2026',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Hosting foreign guests or business clients in Delhi? How to plan an airport pickup by Innova Crysta: terminal, meet point, name sign, SIM, money, fog delays and the first drive.',
+        'highlights' => [
+            'Driver with a name sign at arrivals',
+            'Flight tracked for delays',
+            'Room for big suitcases',
+            'A calm first hour in India'
+        ],
+        'content' => '<p class="lead">The first hour in a new country sets the mood for the whole visit. For a foreign client or a guest landing in Delhi after a long flight, a clean car and a driver waiting with their name, who knows the way and does not rush them, makes a big difference.</p>
+
+<h3>Before the flight</h3>
+
+<p>Send us:</p>
+
+<ul>
+  <li>Guest name as on the passport, for the name sign</li>
+  <li>Flight number, date and terminal</li>
+  <li>Number of passengers and suitcases</li>
+  <li>Hotel or office address</li>
+  <li>Your contact number, in case the guest\'s phone does not work on landing</li>
+</ul>
+
+<h3>At the airport</h3>
+
+<ul>
+  <li>International flights land at Terminal 3. Some arrive at Terminal 2, depending on the airline.</li>
+  <li>After immigration, baggage and customs, guests usually come out 45 to 90 minutes after landing.</li>
+  <li>The driver waits at the arrival gate with a name sign, then walks with the guest to the parking.</li>
+  <li>We track the flight, so early or late arrivals are handled.</li>
+</ul>
+
+<h3>Help your guest settle in</h3>
+
+<ul>
+  <li><strong>SIM card:</strong> there are SIM counters at T3 arrivals. A local number helps with apps and calls.</li>
+  <li><strong>Money:</strong> suggest some Indian rupees from the airport ATM for tips and small purchases.</li>
+  <li><strong>Water:</strong> keep bottled water in the car.</li>
+  <li><strong>Time:</strong> late-night arrivals should go straight to the hotel. Plan meetings for the next afternoon.</li>
+</ul>
+
+<h3>Fog season</h3>
+
+<p>Late December and January bring fog, which can delay flights at night and early morning. Keep the hotel booking flexible for a late check-in.</p>
+
+<h3>Which car?</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Guests</th><th>Bags</th><th>Car</th></tr></thead>
+<tbody>
+<tr><td>1 to 3</td><td>2 to 4 large</td><td>Innova Crysta 7 seater</td></tr>
+<tr><td>4 to 5</td><td>4 to 6 large</td><td>Innova Crysta 8 seater</td></tr>
+<tr><td>Senior executives</td><td>Any</td><td>Innova HyCross</td></tr>
+</tbody>
+</table></div>
+
+<p>Night pickups may have a night charge, and airport parking is paid as actuals. Read about <a href="blog.php?slug=delhi-airport-cab-innova-crysta-early-morning-flight">early morning airport cabs</a> and <a href="blog.php?slug=corporate-car-rental-delhi-innova-crysta-guide">corporate car rental</a>.</p>
+<p class="photo-credit"><small>Cover photo: Bharatahs, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:International_Arrivals_area_at_Indira_Gandhi_International_Airport.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>'
+    ],
+    [
         'id' => 101,
         'slug' => 'one-way-vs-round-trip-cab-from-delhi',
         'guide' => true,
