@@ -2621,4 +2621,103 @@ $blog_extras = [
             ['q' => 'What should I do if I am cheated while booking a cab?', 'a' => 'Call the cyber crime helpline 1930 quickly and report at cybercrime.gov.in. Keep screenshots and the payment number.'],
         ],
     ],
+    'winter-heritage-staycations-near-delhi-by-innova-crysta' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Which is the closest heritage getaway from Delhi?', 'a' => 'Neemrana, about 120 km away, is the closest and works even as a day trip.'],
+            ['q' => 'When is the best time to visit Bharatpur bird sanctuary?', 'a' => 'November to February, when migratory birds are in the park.'],
+            ['q' => 'How much does a 2-day trip by Innova Crysta cost?', 'a' => 'For most of these places, ₹11,600 for a 7 seater, as the total stays within 500 km. Mandawa is about ₹12,680.'],
+        ],
+    ],
+    'rishikesh-mussoorie-winter-weekend-innova-crysta-3-days' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Is 3 days enough for Rishikesh and Mussoorie?', 'a' => 'Yes, for the main sights. Add a fourth day if you want Dhanaulti or a slower pace.'],
+            ['q' => 'Is Mussoorie very cold in January?', 'a' => 'Yes. Days are cool and nights can go below freezing. Carry heavy woollens.'],
+            ['q' => 'Can we start from Noida or Gurgaon?', 'a' => 'Yes. We pick up anywhere in Delhi NCR.'],
+        ],
+    ],
+    'char-dham-yatra-2027-planning-by-innova-crysta' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'When should I book an Innova for Char Dham 2027?', 'a' => 'Two to three months before your dates for May and June. Book as soon as the opening dates are announced.'],
+            ['q' => 'Can we do Char Dham in 8 days?', 'a' => 'It is possible but tiring, especially for elders. Ten or eleven days is safer.'],
+            ['q' => 'Is registration compulsory for Char Dham?', 'a' => 'Yes. All pilgrims must register with Uttarakhand Tourism before the yatra.'],
+        ],
+    ],
+    'dharamshala-bir-palampur-tour-innova-crysta-5-days' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Is 5 days enough for Dharamshala and Bir?', 'a' => 'Yes. Five days covers McLeodganj, Palampur and Bir comfortably.'],
+            ['q' => 'Can children do paragliding at Bir?', 'a' => 'Rules vary by operator and weight. Ask the operator before you plan it.'],
+            ['q' => 'Is there snow in Dharamshala?', 'a' => 'The town rarely gets heavy snow, but the Dhauladhar peaks above are snow covered in winter.'],
+        ],
+    ],
+    'nainital-kainchi-dham-mukteshwar-tour-innova-crysta-4-days' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'How far is Kainchi Dham from Nainital?', 'a' => 'About 17 km, around 45 minutes by road.'],
+            ['q' => 'Can we do Kainchi Dham as a 2-day trip from Delhi?', 'a' => 'Yes, but it is a long drive. Three or four days is more comfortable.'],
+            ['q' => 'Does Mukteshwar get snow?', 'a' => 'Often in January and February, but not every year.'],
+        ],
+    ],
+    'delhi-sightseeing-2-days-innova-crysta-for-visiting-family' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Which day should we avoid for Delhi sightseeing?', 'a' => 'Monday, when Red Fort, Lotus Temple and Akshardham are usually closed.'],
+            ['q' => 'Can the driver wait while we visit?', 'a' => 'Yes. The car waits at each stop. Parking charges are paid as actuals.'],
+            ['q' => 'Is an Innova comfortable for 6 adults in the city?', 'a' => 'Yes. A 7 seater Crysta seats six adults comfortably with space for shopping bags.'],
+        ],
+    ],
+    'delhi-evening-drive-winter-lights-and-markets-by-car' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Is India Gate open at night?', 'a' => 'The lawns and Kartavya Path are open in the evening. Timings and access can change during events such as Republic Day rehearsals in January.'],
+            ['q' => 'Is the Akshardham show worth it?', 'a' => 'Many families enjoy it. Plan two to three hours, and remember that phones are not allowed.'],
+            ['q' => 'Is it safe to tour Delhi in the evening?', 'a' => 'Yes, on main roads and busy areas. Your driver stays with the car and knows the parking spots.'],
+        ],
+    ],
+    'innova-crysta-for-wedding-family-and-doli-car-delhi' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Can we decorate the Innova for the doli?', 'a' => 'Yes, with simple flowers that do not block the driver\'s view or damage the paint. Tell us when booking.'],
+            ['q' => 'Should we choose Crysta or HyCross for the doli car?', 'a' => 'Both look good. HyCross is newer and quieter, Crysta has a slightly higher seating position. Choose by budget.'],
+            ['q' => 'How early should we book cars for a wedding?', 'a' => 'Three to four weeks ahead in the wedding season, earlier for popular dates.'],
+        ],
+    ],
+    'attending-wedding-in-another-city-by-innova-crysta' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Is it cheaper to go to a wedding by car or by train?', 'a' => 'For one or two people, a train is cheaper. For five or six people with luggage, one Innova often costs about the same as tickets plus local cabs.'],
+            ['q' => 'Can the car stay with us during the wedding?', 'a' => 'Yes. The daily fare covers each day, with 250 km per day included.'],
+            ['q' => 'Can we leave late at night after the reception?', 'a' => 'It is safer to leave the next morning. Night driving may also add a night charge.'],
+        ],
+    ],
+    'corporate-car-rental-delhi-innova-crysta-guide' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Do you give GST invoices for company bookings?', 'a' => 'Yes. Share the company name and GSTIN when you book.'],
+            ['q' => 'Can we keep the same driver for a week?', 'a' => 'Yes. Weekly bookings come with the same car and driver where possible.'],
+            ['q' => 'Can you handle bookings at short notice?', 'a' => 'Usually yes, subject to availability. For client visits, book a day ahead.'],
+        ],
+    ],
+    'delhi-airport-pickup-for-foreign-guests-and-clients' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'How long after landing do international passengers come out at Delhi airport?', 'a' => 'Usually 45 to 90 minutes, depending on immigration queues and baggage.'],
+            ['q' => 'Will the driver wait if the flight is late?', 'a' => 'Yes. We track the flight and the driver arrives as per the new time.'],
+            ['q' => 'Can the driver help with luggage?', 'a' => 'Yes. The driver helps load and unload suitcases.'],
+        ],
+    ],
 ];
