@@ -602,7 +602,7 @@ $keywords = "Delhi to Solang cab, Solang taxi booking, Innova Crysta rent Delhi,
                         if (strpos($v['name'], '8 Seater') !== false) $imgSrc = 'images/crysta-2.jpg';
                         if (strpos($v['name'], 'HyCross') !== false) $imgSrc = 'images/crysta-3.jpg';
                     ?>
-                    <img src="<?php echo $imgSrc; ?>" alt="<?php echo $v['name']; ?>" style="width: 100%; height: 100%; object-fit: cover;">
+                    <img src="<?php echo $imgSrc; ?>" alt="<?php echo htmlspecialchars($v['name'] . ' for Delhi to ' . $destinationName . ' trip'); ?>" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
                 <div class="v-info">
                     <h4><?php echo $v['name']; ?></h4>
