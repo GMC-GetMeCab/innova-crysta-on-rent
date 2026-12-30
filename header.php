@@ -84,6 +84,7 @@ if (!empty($page_seo)) {
 //   2. swaps the Poppins font for Inter / Plus Jakarta Sans,
 //   3. links assets/theme.css after the page's last <style> block so it wins.
 // Only colour codes and font names are rewritten; text, prices and packages are untouched.
+require_once __DIR__ . '/icr-image-seo.php';
 if (!function_exists('icr_theme_filter')) {
     function icr_theme_filter($html) {
         if (stripos($html, '<html') === false) {
@@ -202,6 +203,17 @@ if (!function_exists('icr_theme_filter')) {
         } else {
             $html = preg_replace('#</head>#i', $theme . '</head>', $html, 1);
         }
+        // Photos for Google Images / Lens: WebPage schema + og:image from the photos this page shows (icr-image-seo.php)
+        $hero_for_seo = $hero_photo;
+        $hero_caption = '';
+        if ($route_slug) {
+            $place = ucwords(str_replace('-', ' ', $route_slug));
+            if (!$hero_for_seo && strpos($page_css, 'expressway-night') !== false) $hero_for_seo = 'images/site/expressway-night.jpg';
+            $hero_caption = ($hero_for_seo === 'images/site/expressway-night.jpg' ? 'Expressway at night' : $place) . ' – Delhi to ' . $place . ' by Innova Crysta';
+        } elseif ($hero_for_seo && preg_match('#<h1[^>]*>(.*?)</h1>#is', $html, $h1m)) {
+            $hero_caption = trim(preg_replace('/\s+/', ' ', strip_tags($h1m[1])));
+        }
+        $html = icr_image_seo($html, $hero_for_seo, $hero_caption);
         return $html;
     }
 }
