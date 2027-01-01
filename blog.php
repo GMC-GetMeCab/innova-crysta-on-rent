@@ -61,6 +61,394 @@ $blogs = [
         '
     ],
     [
+        'id' => 123,
+        'slug' => 'innova-crysta-on-rent-in-rohini-north-delhi',
+        'guide' => true,
+        'facts' => ['Office' => 'Begumpur, opp. Rohini Sec-22', 'Vehicles' => 'Crysta 7 and 8 seater, HyCross', 'Open' => '24 hours'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Innova Crysta on Rent in Rohini and North Delhi: Local Booking Guide',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/innova-crysta-rohini-north-delhi.jpg',
+        'distance' => 'Begumpur, opp. Rohini Sec-22',
+        'duration' => 'Crysta 7 and 8 seater, HyCross',
+        'highway' => '',
+        'best_time' => '24 hours',
+        'read_time' => '4 min read',
+        'date' => 'January 2027',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Innova Crysta on rent in Rohini, Pitampura and North Delhi with driver. 7 seater from ₹5,800 a day with 250 km, fuel and toll included. Office opp. Rohini Sector 22.',
+        'highlights' => [
+            'Office right next to Rohini',
+            '7 seater from ₹5,800 a day',
+            'Fuel, toll and driver included',
+            'Quick pickups in North Delhi'
+        ],
+        'content' => '<p class="lead">Our office is at B-26, Rajeev Nagar, Begumpur, opposite Rohini Sector 22. If you live in Rohini or anywhere in North and North-West Delhi, your Innova Crysta reaches you fast, without a long empty drive across the city. That matters most on 4 AM airport runs and early outstation starts.</p>
+
+<h3>Areas we cover daily</h3>
+
+<ul>
+  <li><strong>Rohini:</strong> every sector from 1 to 37, Rohini West, Rohini East and Rithala.</li>
+  <li><strong>Nearby:</strong> Pitampura, Shalimar Bagh, Prashant Vihar, Ashok Vihar, Model Town, Budh Vihar, Mangolpuri and Sultanpuri.</li>
+  <li><strong>North:</strong> Bawana, Narela, Alipur, Burari and GTB Nagar.</li>
+  <li><strong>Rest of NCR:</strong> West Delhi, Dwarka, Gurgaon, Noida and Ghaziabad.</li>
+</ul>
+
+<h3>Our cars and rates</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>Seats</th><th>Day fare (250 km included)</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>6 + driver, captain seats</td><td>₹5,800</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>7 + driver</td><td>₹6,000</td></tr>
+<tr><td>Luxury Innova HyCross</td><td>6 or 7 + driver</td><td>₹6,500</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included in the day fare. Extra km beyond 250 km a day is charged per km (₹18 for the 7 seater). GST is extra. See the <a href="fleet.php">fleet page</a> and how <a href="blog.php?slug=how-outstation-cab-fare-is-calculated">outstation fares are calculated</a>.</p>
+
+<h3>Popular bookings from Rohini</h3>
+
+<ul>
+  <li><strong>Airport:</strong> early morning and late night pickups to IGI Airport. Read our <a href="blog.php?slug=delhi-airport-cab-innova-crysta-early-morning-flight">early morning flight guide</a>.</li>
+  <li><strong>Hills:</strong> Shimla, Manali, Mussoorie and Dharamshala. Rohini is close to the roads towards Sonipat and Panipat.</li>
+  <li><strong>Darshan:</strong> <a href="blog.php?slug=delhi-to-khatu-shyam-road-trip-guide">Khatu Shyam</a>, Vrindavan, Haridwar and Vaishno Devi.</li>
+  <li><strong>Family trips:</strong> our <a href="blog.php?slug=agra-mathura-vrindavan-2-days-family-trip-innova-crysta">Agra, Mathura and Vrindavan 2-day plan</a>.</li>
+  <li><strong>Local:</strong> weddings, hospital visits and full-day city use.</li>
+</ul>
+
+<h3>Tips for a smooth pickup</h3>
+
+<ul>
+  <li>Share your block number and a landmark. Some inner lanes are narrow, so a main-road pickup may be quicker.</li>
+  <li>For airport runs, book at least a day ahead and share your flight number.</li>
+  <li>Want to see the car first? Drop in at our Begumpur office, or ask for live photos on WhatsApp.</li>
+</ul>
+
+<p>Before you pay any advance, read our <a href="blog.php?slug=cab-booking-checklist-before-you-pay-advance">cab booking checklist</a>. Call or WhatsApp +91 7290885949, or visit our <a href="contact.php">contact page</a>. We are available 24 hours.</p>'
+    ],
+    [
+        'id' => 124,
+        'slug' => 'agra-mathura-vrindavan-2-days-family-trip-innova-crysta',
+        'guide' => true,
+        'facts' => ['Total distance' => 'About 520 km', 'Trip length' => '2 days', 'Best time' => 'October to March'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Spiritual & Pilgrimage',
+        'route_title' => 'Agra, Mathura and Vrindavan in 2 Days by Innova Crysta: Family Plan',
+        'category' => 'Spiritual & Pilgrimage',
+        'category_slug' => 'spiritual',
+        'image' => 'images/blogs/agra-mathura-vrindavan-2-days.jpg',
+        'distance' => 'About 520 km',
+        'duration' => '2 days',
+        'highway' => '',
+        'best_time' => 'October to March',
+        'read_time' => '4 min read',
+        'date' => 'January 2027',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A 2-day family trip from Delhi: Taj Mahal and Agra Fort on day one, Krishna Janmabhoomi and Vrindavan temples on day two. Route, timings and Innova Crysta fare.',
+        'highlights' => [
+            'Taj Mahal and Vrindavan in one trip',
+            'About 520 km round trip',
+            '7 seater from about ₹11,600',
+            'Avoid Fridays for the Taj'
+        ],
+        'content' => '<p class="lead">This is one of the most loved family trips from Delhi. In two days you see the Taj Mahal, Agra Fort, Krishna Janmabhoomi in Mathura and the temples of Vrindavan. The roads are good, distances are short, and an Innova Crysta keeps elders comfortable with its captain seats and smooth ride.</p>
+
+<h3>The route</h3>
+
+<p>Delhi to Agra is about 230 km by the Yamuna Expressway. Agra to Mathura is about 60 km, Mathura to Vrindavan about 12 km, and Vrindavan back to Delhi about 160 km. With local driving, the whole trip is around 520 km.</p>
+
+<h3>Day by day</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Time</th><th>Day 1: Agra</th><th>Day 2: Mathura and Vrindavan</th></tr></thead>
+<tbody>
+<tr><td>Morning</td><td>Leave Delhi by 6 AM, Taj Mahal by 10 AM</td><td>Leave Agra by 7 AM, Krishna Janmabhoomi, Mathura</td></tr>
+<tr><td>Afternoon</td><td>Lunch, then Agra Fort</td><td>Banke Bihari Temple, lunch in Vrindavan</td></tr>
+<tr><td>Evening</td><td>Mehtab Bagh for a Taj view at sunset, night in Agra</td><td>Prem Mandir lights, then drive back to Delhi</td></tr>
+<tr><td>Night</td><td>Stay in Agra</td><td>Home by about 10 PM</td></tr>
+</tbody>
+</table></div>
+
+<h3>Things to know</h3>
+
+<ul>
+  <li><strong>The Taj Mahal is closed on Fridays.</strong> Start your trip on any other day.</li>
+  <li><strong>Temple timings:</strong> Banke Bihari and many Vrindavan temples close for a few hours in the afternoon. Check timings on the day and plan darshan in the morning or evening.</li>
+  <li><strong>Crowds:</strong> weekends and festivals are very crowded in Vrindavan. Weekdays are calmer.</li>
+  <li><strong>Parking:</strong> big vehicles cannot enter the narrow lanes near Banke Bihari. The driver will drop you at the nearest point and you walk or take an e-rickshaw.</li>
+  <li><strong>Phones and bags:</strong> some temples restrict phones, cameras or leather items. Keep them in the car.</li>
+</ul>
+
+<h3>Fare for 2 days</h3>
+
+<p>The day fare includes 250 km, so 2 days cover 500 km. This trip is about 520 km.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>2-day fare (500 km)</th><th>Approx. total for 520 km</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>₹11,600</td><td>About ₹11,960</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>₹12,000</td><td>Plus extra km</td></tr>
+<tr><td>Luxury Innova HyCross</td><td>₹13,000</td><td>Plus extra km</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included. Extra km is charged per km (₹18 for the 7 seater). GST is extra. Hotel and driver night stay arrangements are confirmed in your quote.</p>
+
+<h3>Add more</h3>
+
+<ul>
+  <li><strong>3 days:</strong> add Govardhan parikrama or Barsana. See our <a href="blog.php?slug=delhi-to-barsana-road-trip-guide">Barsana guide</a>.</li>
+  <li><strong>Only Vrindavan:</strong> read our <a href="blog.php?slug=delhi-to-vrindavan-road-trip-guide">Delhi to Vrindavan guide</a>.</li>
+  <li><strong>Only Agra:</strong> see our <a href="blog.php?slug=delhi-to-agra-road-trip-guide">Delhi to Agra road trip</a>.</li>
+</ul>
+
+<p>Call or WhatsApp +91 7290885949 for a quote. We pick up from Rohini, Pitampura, Dwarka, Gurgaon, Noida and all of Delhi NCR.</p>'
+    ],
+    [
+        'id' => 125,
+        'slug' => 'innova-crysta-for-hospital-visits-patient-travel-delhi',
+        'guide' => true,
+        'facts' => ['Best for' => 'Patients, elders, families', 'Car' => '7 seater with captain seats', 'Booking' => '24 hours'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'Innova Crysta for Hospital Visits in Delhi: Patient and Family Travel Guide',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/innova-crysta-hospital-visits.jpg',
+        'distance' => 'Patients, elders, families',
+        'duration' => '7 seater with captain seats',
+        'highway' => '',
+        'best_time' => '24 hours',
+        'read_time' => '4 min read',
+        'date' => 'January 2027',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'Travelling to a Delhi hospital with a patient or elder? How to book an Innova Crysta for hospital visits, outstation patient travel, comfort tips and what to carry.',
+        'highlights' => [
+            'Captain seats for easier sitting',
+            'Room for a wheelchair in the boot',
+            'Full-day booking for long OPD waits',
+            'Outstation pickups to Delhi hospitals'
+        ],
+        'content' => '<p class="lead">Delhi has some of the country\'s busiest hospitals, and families come from Haryana, Punjab, Uttar Pradesh, Uttarakhand and Rajasthan for treatment. A hospital day is long and tiring: early reporting, long queues, tests in different buildings and sometimes a second visit the next day. A comfortable car with a patient driver makes it much easier for the patient and the family.</p>
+
+<h3>Why an Innova Crysta helps</h3>
+
+<ul>
+  <li><strong>Easy to get in and out:</strong> the 7 seater has captain seats in the middle row, so an elderly patient does not have to squeeze in.</li>
+  <li><strong>Space for the family:</strong> one or two attendants, the patient and files or bags travel together.</li>
+  <li><strong>Boot space:</strong> a folding wheelchair or walker usually fits in the boot when the last row is folded.</li>
+  <li><strong>Smooth ride:</strong> better for patients after surgery or with back pain than a small car.</li>
+</ul>
+
+<p>Please note: an Innova is not an ambulance. It has no medical equipment or staff. For emergencies or patients who must lie flat, call an ambulance.</p>
+
+<h3>Ways to book</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Need</th><th>How to book</th></tr></thead>
+<tbody>
+<tr><td>OPD visit in Delhi NCR</td><td>Full-day local booking, the car waits at the hospital</td></tr>
+<tr><td>Patient coming from another city</td><td>Outstation pickup to the hospital and drop back home</td></tr>
+<tr><td>Stay for treatment over days</td><td>Daily booking, or a fresh booking each visit</td></tr>
+<tr><td>Airport or station pickup for a patient</td><td>Pickup direct to the hospital</td></tr>
+</tbody>
+</table></div>
+
+<p>For local and multi-day use, read our <a href="blog.php?slug=hourly-daily-weekly-cab-rental-delhi-guide">hourly, daily and weekly rental guide</a>. Outstation day fares start at ₹5,800 for the 7 seater Crysta with 250 km, fuel, toll and driver included; GST is extra.</p>
+
+<h3>What to carry</h3>
+
+<ul>
+  <li>All reports, scans and the hospital file in one bag.</li>
+  <li>The appointment slip or registration number, and ID cards.</li>
+  <li>Medicines, water, a light snack and a small cushion or neck pillow.</li>
+  <li>A shawl or blanket in winter, because hospital corridors can be cold.</li>
+  <li>Some cash and a phone charger for long waits.</li>
+</ul>
+
+<h3>Tips for the day</h3>
+
+<ul>
+  <li>Leave early. OPD registration queues start early at big hospitals.</li>
+  <li>Share the hospital gate number with the driver. Big hospitals have many gates and parking can be far from the OPD.</li>
+  <li>Ask the driver to drop the patient at the entrance first, then park.</li>
+  <li>Keep the driver\'s number handy so the car reaches the right gate when you are done.</li>
+  <li>For patients coming from far, plan a night stay nearby instead of a very long same-day return.</li>
+</ul>
+
+<h3>For families coming to Delhi</h3>
+
+<p>If a patient is arriving by train or flight, we can pick up from the railway station or airport and go straight to the hospital. See our guide to <a href="blog.php?slug=delhi-airport-cab-innova-crysta-early-morning-flight">early morning airport pickups</a>.</p>
+
+<p>Call or WhatsApp +91 7290885949. We are available 24 hours and pick up from Rohini, Pitampura, Dwarka, Gurgaon, Noida and all of Delhi NCR.</p>'
+    ],
+    [
+        'id' => 126,
+        'slug' => 'innova-crysta-hycross-luggage-how-many-bags-fit',
+        'guide' => true,
+        'facts' => ['7 seater' => 'About 4 bags', '8 seater' => 'About 5 bags', 'HyCross' => 'About 5 bags'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Cab & Travel Tips',
+        'route_title' => 'How Many Bags Fit in an Innova Crysta or HyCross? Luggage Guide',
+        'category' => 'Cab & Travel Tips',
+        'category_slug' => 'tips',
+        'image' => 'images/blogs/innova-crysta-luggage-guide.jpg',
+        'distance' => 'About 4 bags',
+        'duration' => 'About 5 bags',
+        'highway' => '',
+        'best_time' => 'About 5 bags',
+        'read_time' => '4 min read',
+        'date' => 'January 2027',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'How much luggage fits in an Innova Crysta 7 seater, 8 seater or HyCross? Bags per car, when the last row folds, airport tips and when to book a bigger car.',
+        'highlights' => [
+            'Bags depend on seats used',
+            'Fold the last row for more space',
+            'Soft bags fit better than hard cases',
+            'Roof carrier on request'
+        ],
+        'content' => '<p class="lead">"Will all our bags fit?" is one of the most common questions before an airport run or a family trip. The honest answer: it depends on how many seats are filled. Here is a simple guide to luggage in our Innova Crysta and HyCross.</p>
+
+<h3>Quick answer</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>Passengers</th><th>Bags with all seats full</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>6 + driver</td><td>About 4 medium bags</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>7 + driver</td><td>About 5 medium bags</td></tr>
+<tr><td>Luxury Innova HyCross</td><td>6 or 7 + driver</td><td>About 5 medium bags</td></tr>
+</tbody>
+</table></div>
+
+<p>These are practical numbers for medium suitcases (around 24 inch) plus a few small bags or backpacks at your feet. Big 28 to 30 inch suitcases take more space.</p>
+
+<h3>The last row changes everything</h3>
+
+<p>With all three rows in use, the boot behind the last row is small. When fewer people travel, the driver can fold part or all of the last row, and the space becomes large enough for several big suitcases.</p>
+
+<ul>
+  <li><strong>4 passengers:</strong> fold the last row, and 5 to 6 big bags usually fit.</li>
+  <li><strong>5 passengers:</strong> fold half of the last row.</li>
+  <li><strong>6 or 7 passengers:</strong> use the boot only, and keep soft bags.</li>
+</ul>
+
+<h3>Airport trips</h3>
+
+<ul>
+  <li>International travellers often carry two big suitcases each. For 4 people with 8 suitcases, book two cars or ask us about a bigger vehicle.</li>
+  <li>Tell us the number and size of bags when booking, not on the day.</li>
+  <li>Keep passports, medicines and valuables in a hand bag inside the cabin.</li>
+</ul>
+
+<p>See our guide to <a href="blog.php?slug=delhi-airport-pickup-for-foreign-guests-and-clients">airport pickups for foreign guests</a>.</p>
+
+<h3>Packing tips that save space</h3>
+
+<ul>
+  <li>Soft duffel bags squeeze into corners better than hard cases.</li>
+  <li>Keep one small bag per person for the journey, and the rest in the boot.</li>
+  <li>For hill trips, pack winter jackets in vacuum bags.</li>
+  <li>Ask for a roof carrier if you have extra bags on an outstation trip. A rain cover is used on roof luggage.</li>
+</ul>
+
+<h3>Which car to choose</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Group</th><th>Best choice</th></tr></thead>
+<tbody>
+<tr><td>4 adults, lots of luggage</td><td>7 seater with the last row folded</td></tr>
+<tr><td>6 adults, medium luggage</td><td>7 or 8 seater</td></tr>
+<tr><td>7 adults, light luggage</td><td>8 seater or HyCross</td></tr>
+<tr><td>7 adults with big suitcases</td><td>Two cars, or a bigger vehicle</td></tr>
+</tbody>
+</table></div>
+
+<p>Compare cars in our <a href="blog.php?slug=innova-crysta-vs-hycross-7-seater-vs-8-seater">Crysta vs HyCross guide</a>. Day fares start at ₹5,800 (7 seater), ₹6,000 (8 seater) and ₹6,500 (HyCross) with 250 km, fuel, toll and driver included; GST is extra.</p>
+
+<p>Call or WhatsApp +91 7290885949 with your group size and bags, and we will suggest the right car.</p>'
+    ],
+    [
+        'id' => 127,
+        'slug' => 'dehradun-mussoorie-2-days-by-innova-crysta',
+        'guide' => true,
+        'facts' => ['Total distance' => 'About 560 km', 'Trip length' => '2 days', 'Best time' => 'October to June'],
+        'from_city' => 'Delhi',
+        'to_city' => 'Mountains & Hills',
+        'route_title' => 'Dehradun and Mussoorie in 2 Days by Innova Crysta: Weekend Plan',
+        'category' => 'Mountains & Hills',
+        'category_slug' => 'mountains',
+        'image' => 'images/blogs/dehradun-mussoorie-2-days.jpg',
+        'distance' => 'About 560 km',
+        'duration' => '2 days',
+        'highway' => '',
+        'best_time' => 'October to June',
+        'read_time' => '4 min read',
+        'date' => 'January 2027',
+        'author' => 'Innova Travel Desk',
+        'short_desc' => 'A 2-day weekend from Delhi: Dehradun\'s caves, springs and FRI, then Mussoorie\'s Mall Road and Kempty Falls. Distances, day plan and Innova Crysta fare.',
+        'highlights' => [
+            'Two hill towns in one weekend',
+            'About 250 km to Dehradun',
+            '7 seater about ₹12,680',
+            'Cold evenings in winter'
+        ],
+        'content' => '<p class="lead">Dehradun and Mussoorie make a neat weekend pair. Dehradun has caves, springs and grand old buildings, and Mussoorie sits just 35 km above it with cool air and views of the Doon valley. In an Innova Crysta, the family travels in comfort, and the driver handles the hill road up to Mussoorie.</p>
+
+<h3>Distance and drive time</h3>
+
+<p>Delhi to Dehradun is about 250 km via Meerut, Muzaffarnagar and Roorkee, usually 5 to 6 hours depending on traffic. Dehradun to Mussoorie is about 35 km, around 1 to 1.5 hours uphill. The full trip with local driving is about 560 km.</p>
+
+<h3>Day by day</h3>
+
+<div class="ba-table"><table>
+<thead><tr><th>Time</th><th>Day 1: Dehradun</th><th>Day 2: Mussoorie</th></tr></thead>
+<tbody>
+<tr><td>Morning</td><td>Leave Delhi by 6 AM, breakfast on the way</td><td>Drive up to Mussoorie after breakfast</td></tr>
+<tr><td>Afternoon</td><td>Robber\'s Cave and Tapkeshwar Temple</td><td>Kempty Falls, lunch on Mall Road</td></tr>
+<tr><td>Evening</td><td>Forest Research Institute or Paltan Bazaar</td><td>Camel\'s Back Road or Gun Hill views, then start back</td></tr>
+<tr><td>Night</td><td>Stay in Dehradun</td><td>Home in Delhi by about 11 PM</td></tr>
+</tbody>
+</table></div>
+
+<h3>Fare for 2 days</h3>
+
+<p>The day fare includes 250 km, so 2 days cover 500 km. This trip is about 560 km.</p>
+
+<div class="ba-table"><table>
+<thead><tr><th>Car</th><th>2-day fare (500 km)</th><th>Approx. total for 560 km</th></tr></thead>
+<tbody>
+<tr><td>7 seater Innova Crysta</td><td>₹11,600</td><td>About ₹12,680</td></tr>
+<tr><td>8 seater Innova Crysta</td><td>₹12,000</td><td>Plus extra km</td></tr>
+<tr><td>Luxury Innova HyCross</td><td>₹13,000</td><td>Plus extra km</td></tr>
+</tbody>
+</table></div>
+
+<p>Fuel, toll and driver are included. Extra km is charged per km (₹18 for the 7 seater). GST is extra.</p>
+
+<h3>Tips</h3>
+
+<ul>
+  <li>Leave Delhi early to beat traffic at the city border.</li>
+  <li>In winter, Mussoorie evenings are very cold. Carry jackets, caps and gloves.</li>
+  <li>Mussoorie\'s Mall Road has limited parking. The driver will drop you at a point and wait.</li>
+  <li>Weekends are busy in Mussoorie. A weekday trip is calmer.</li>
+  <li>Stay in Dehradun for better hotel rates, or in Mussoorie for the views.</li>
+</ul>
+
+<h3>Make it longer</h3>
+
+<ul>
+  <li><strong>3 days:</strong> add Rishikesh and Haridwar. See our <a href="blog.php?slug=rishikesh-mussoorie-winter-weekend-innova-crysta-3-days">Rishikesh and Mussoorie winter plan</a>.</li>
+  <li><strong>Quieter hills:</strong> Dhanaulti and Chakrata are 2 to 3 hours from Dehradun. See our <a href="blog.php?slug=delhi-to-dhanaulti-road-trip-guide">Dhanaulti guide</a>.</li>
+  <li><strong>Only Mussoorie:</strong> read our <a href="blog.php?slug=delhi-to-mussoorie-road-trip-guide">Delhi to Mussoorie guide</a>.</li>
+</ul>
+
+<p>Call or WhatsApp +91 7290885949 for a quote. We pick up from Rohini, Pitampura, Dwarka, Gurgaon, Noida and all of Delhi NCR.</p>'
+    ],
+    [
         'id' => 112,
         'slug' => 'winter-heritage-staycations-near-delhi-by-innova-crysta',
         'guide' => true,

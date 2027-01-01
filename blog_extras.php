@@ -2720,4 +2720,49 @@ $blog_extras = [
             ['q' => 'Can the driver help with luggage?', 'a' => 'Yes. The driver helps load and unload suitcases.'],
         ],
     ],
+    'innova-crysta-on-rent-in-rohini-north-delhi' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Is there an Innova Crysta rental office near Rohini?', 'a' => 'Yes. Our office is at Begumpur, opposite Rohini Sector 22, so we serve Rohini, Pitampura and all of North Delhi quickly.'],
+            ['q' => 'What is the Innova Crysta rent per day in Rohini?', 'a' => 'The 7 seater Crysta is ₹5,800 a day with 250 km, fuel, toll and driver included. The 8 seater is ₹6,000 and the HyCross is ₹6,500 a day. GST is extra.'],
+            ['q' => 'Can I book an Innova for an early morning airport drop from Rohini?', 'a' => 'Yes. We run 24 hours. Book a day ahead and share your flight time, and the driver will reach early.'],
+        ],
+    ],
+    'agra-mathura-vrindavan-2-days-family-trip-innova-crysta' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Can we cover Agra, Mathura and Vrindavan in 2 days?', 'a' => 'Yes. See Agra on day one and stay the night, then visit Mathura and Vrindavan on day two and return to Delhi by night.'],
+            ['q' => 'What is the Innova Crysta fare for an Agra Mathura Vrindavan trip?', 'a' => 'For about 520 km over 2 days, the 7 seater Crysta costs about ₹11,960 with fuel, toll and driver included. GST is extra.'],
+            ['q' => 'Which day should we avoid for this trip?', 'a' => 'Avoid starting on a Friday, because the Taj Mahal is closed on Fridays. Weekdays are also less crowded in Vrindavan.'],
+        ],
+    ],
+    'innova-crysta-for-hospital-visits-patient-travel-delhi' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Can I book an Innova Crysta for a full day at the hospital?', 'a' => 'Yes. Book a full-day local rental, and the car will wait at the hospital while you finish the OPD visit and tests.'],
+            ['q' => 'Will a wheelchair fit in an Innova Crysta?', 'a' => 'A folding wheelchair usually fits in the boot when the last row is folded. Tell us when booking so we plan seating.'],
+            ['q' => 'Is an Innova Crysta a replacement for an ambulance?', 'a' => 'No. It is a comfortable car with a driver, not an ambulance. For emergencies or patients who must lie flat, call an ambulance.'],
+        ],
+    ],
+    'innova-crysta-hycross-luggage-how-many-bags-fit' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'How many bags fit in an Innova Crysta 7 seater?', 'a' => 'With all seats full, about 4 medium suitcases plus small bags. With fewer passengers, the last row folds and more bags fit.'],
+            ['q' => 'Is the Innova HyCross boot bigger?', 'a' => 'With all seats used, the HyCross and 8 seater Crysta fit about 5 medium bags. Folding the last row gives much more space in both.'],
+            ['q' => 'What if our luggage does not fit?', 'a' => 'Book two cars or ask for a roof carrier on outstation trips. Always tell us the number of bags when booking.'],
+        ],
+    ],
+    'dehradun-mussoorie-2-days-by-innova-crysta' => [
+        'route_page' => null,
+        'itinerary' => [], 'stops' => [], 'tips' => [],
+        'faqs' => [
+            ['q' => 'Can we do Dehradun and Mussoorie in 2 days from Delhi?', 'a' => 'Yes. See Dehradun on day one and stay the night, then go up to Mussoorie on day two and return to Delhi at night.'],
+            ['q' => 'What is the Innova Crysta fare for a Dehradun Mussoorie trip?', 'a' => 'For about 560 km over 2 days, the 7 seater Crysta costs about ₹12,680 with fuel, toll and driver included. GST is extra.'],
+            ['q' => 'How far is Mussoorie from Dehradun?', 'a' => 'About 35 km uphill, which takes around 1 to 1.5 hours by car.'],
+        ],
+    ],
 ];
